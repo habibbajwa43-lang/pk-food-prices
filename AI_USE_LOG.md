@@ -24,5 +24,10 @@ based on our proposal and Assignment 1 outputs.
   the results charts (`src/results_charts.py`), the Streamlit dashboard (`app.py`), the tests,
   the results summary (`reports/8_model_results.md`) and CLEANING.md entries 6–10.
 The tables in the results summary are copied from the script outputs.
+**2026-12-15.** Used Claude to check our model against the Week 10 lecture (Forecasting) and to add what
+was missing: ETS and ARIMA (orders chosen by AIC on pre-2026 weeks), an Eid/Ramadan calendar test, the ADF
+test, ACF chart and Ljung-Box residual check (`src/stationarity.py`), updated charts, the "Model checks"
+dashboard tab and an updated `reports/8_model_results.md`. Eid dates were taken from Pakistani news
+reports of the Ruet-e-Hilal announcements. All numbers are copied from the script outputs.
 [What we checked ourselves: write here, e.g. re-ran the pipeline, compared a few prices with the
 PBS Excel files on the website, opened every dashboard tab, read the results summary.]

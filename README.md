@@ -21,12 +21,14 @@ https://www.pbs.gov.pk/price-statistics/ (51 items, 50 markets, 17 cities).
 Raw files are kept unchanged in `data/raw/`.
 
 ## Results in one paragraph
-On a rolling-origin backtest over 43 weeks of 2026, the naive forecast ("same as last week")
-had the lowest error across all 51 items at every horizon. For the 8 staple foods, linear
-regression on recent price changes had 2.6% (1 week ahead) to 6.3% (4 weeks ahead) lower
-rupee error, mostly thanks to wheat flour; XGBoost and "same week last year" did worse.
-Only the naive model's 80% price ranges were close to honest, and sudden >5% rises were
-mostly not predictable. Details: `reports/8_model_results.md`.
+Six methods were compared on a rolling-origin backtest over 43 weeks of 2026: naive ("same as
+last week"), seasonal naive, ETS, ARIMA, linear regression and XGBoost. For the 8 staple foods,
+ARIMA had the lowest error, 4–7% below naive at 1–4 weeks ahead (most of the gain comes from
+wheat flour); across all 51 items it was level with naive one week ahead and slightly better
+2–4 weeks ahead. XGBoost and "same week last year" did worse. Naive and ARIMA gave close-to-honest
+80% price ranges; sudden >5% rises were mostly not predictable. Eid/Ramadan flags were tested and
+did not help yet (only one earlier Eid of each kind in the data). Prices are not steady but their
+weekly changes are (ADF test), so all models work on log changes. Details: `reports/8_model_results.md`.
 
 ## Dashboard
 `app.py` (Streamlit): overview and price-rise watch, two-year price history, 4-week forecasts
@@ -41,8 +43,9 @@ python src/parse_reports.py      # Report files + extract -> data/clean/spi_nati
 python src/checks.py > reports/checks_output_v2.txt   # six-things check on the full data
 python src/eda_charts.py         # Assignment 1 EDA charts (pinned to the original 19 weeks)
 python src/confounder_check.py
-python src/forecast.py           # models, backtest, ranges, alerts -> reports/model_outputs/
+python src/forecast.py           # 6 models, backtest, Eid test, ranges, alerts -> reports/model_outputs/ (~2 min)
 python src/results_charts.py     # results charts -> reports/figures/results_*.png
+python src/stationarity.py       # ADF, ACF and residual checks -> results_5 chart, stationarity.csv
 python -m pytest -q              # 7 sanity tests
 streamlit run app.py             # dashboard at http://localhost:8501
 ```

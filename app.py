@@ -22,10 +22,11 @@ OUT = ROOT / "reports" / "model_outputs"
 RETRIEVED = "12 November 2026"
 STAPLES = ["Onions", "Tomatoes", "Potatoes", "Sugar Refined", "Wheat Flour Bag",
            "Eggs Hen (Farm)", "Chicken Farm Broiler (Live)", "Pulse Masoor (Washed)"]
-NAME = {"naive": "Naive (same as last week)", "linear_lags": "Linear regression",
-        "xgboost_lags": "XGBoost", "seasonal_naive": "Seasonal naive (same week last year)"}
-COL = {"naive": "#2a78d6", "linear_lags": "#eb6834", "xgboost_lags": "#1baf7a",
-       "seasonal_naive": "#eda100"}
+NAME = {"naive": "Naive (same as last week)", "arima": "ARIMA", "ets": "ETS (exponential smoothing)",
+        "linear_lags": "Linear regression", "xgboost_lags": "XGBoost",
+        "seasonal_naive": "Seasonal naive (same week last year)"}
+COL = {"naive": "#2a78d6", "arima": "#8a5cd6", "ets": "#d6457f", "linear_lags": "#eb6834",
+       "xgboost_lags": "#1baf7a", "seasonal_naive": "#eda100"}
 INK = "#14213D"
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
@@ -44,6 +45,8 @@ def load():
         "fc": r("forecast_next_weeks.csv", parse_dates=["forecast_week", "last_week"]),
         "alerts": r("alerts_next_week.csv"), "shap": r("feature_importance.csv"),
         "pred": r("item_predictability.csv"), "season": r("seasonality.csv"),
+        "adf": r("stationarity.csv"), "lb": r("residual_check.csv"),
+        "abl": r("calendar_ablation.csv"), "orders": r("arima_orders.csv"),
     }
 
 
@@ -61,9 +64,11 @@ st.sidebar.header("Settings")
 items = sorted(nat.item.unique())
 item = st.sidebar.selectbox("Item", items, index=items.index("Tomatoes"))
 unit = nat.loc[nat.item == item, "unit"].iloc[0]
-model = st.sidebar.radio("Forecast model", list(NAME)[:3], format_func=NAME.get, index=1,
-                         help="Linear regression had the lowest error for the 8 staples; "
-                              "the naive model was best across all 51 items.")
+model = st.sidebar.radio("Forecast model", list(NAME)[:5], format_func=NAME.get, index=1,
+                         help="ARIMA had the lowest error for the 8 staples 1–3 weeks ahead (linear regression was "
+                              "level with it at 4 weeks); "
+                              "across all 51 items it was level with the naive model one week ahead "
+                              "and slightly better 2–4 weeks ahead.")
 st.sidebar.caption(f"Prices are Rs per **{unit}**.")
 st.sidebar.divider()
 st.sidebar.caption("Source: Pakistan Bureau of Statistics, Weekly Sensitive Price Indicator "
@@ -72,11 +77,11 @@ st.sidebar.caption("Source: Pakistan Bureau of Statistics, Weekly Sensitive Pric
 
 st.title("🧅 Pakistan Food Price Forecasts")
 st.write("Can last week’s prices predict next week’s? Two years of official weekly prices "
-         "for 51 essential items, four forecasting models, and an honest check of how well they work.")
+         "for 51 essential items, six forecasting methods, and an honest check of how well they work.")
 
-t_over, t_hist, t_fc, t_eval, t_ins, t_city, t_about = st.tabs(
+t_over, t_hist, t_fc, t_eval, t_chk, t_ins, t_city, t_about = st.tabs(
     ["🏠 Overview", "📈 Price history", "🔮 Forecast", "✅ How good are the models?",
-     "💡 Insights", "🏙️ Cities", "ℹ️ About"])
+     "🧪 Model checks", "💡 Insights", "🏙️ Cities", "ℹ️ About"])
 
 # ---------------- Overview ----------------
 with t_over:
@@ -86,8 +91,8 @@ with t_over:
     c1.metric("Weeks of data", nat.week_ending.nunique(),
               help=f"{nat.week_ending.min().date()} to {last_wk.date()}")
     c2.metric("Items tracked", nat.item.nunique())
-    c3.metric("Lowest rupee error, 8 staples", "Linear reg.",
-              f"{st1.loc['linear_lags', 'MAE_vs_naive_%']:+.1f}% error vs naive", delta_color="inverse")
+    c3.metric("Lowest error, 8 staples", "ARIMA",
+              f"{st1.loc['arima', 'MAE_vs_naive_%']:+.1f}% error vs naive", delta_color="inverse")
     tom = D["pred"].set_index("item").loc["Tomatoes", "weekly_change_sd_pct"]
     c4.metric("Most unpredictable item", "Tomatoes", f"±{tom:.0f}% in a typical week", delta_color="off")
 
@@ -106,15 +111,21 @@ with t_over:
                  hide_index=True, width="stretch")
 
     st.subheader("Key findings")
+    sa = s[s.scope != "8 staples"].set_index(["model", "h"])["MAE_vs_naive_%"]
+    sst = s[s.scope == "8 staples"].set_index(["model", "h"])["MAE_vs_naive_%"]
+    cvi = D["cov"].set_index(["model", "h"])["coverage_%"]
     st.markdown(f"""
-1. **“Same as last week” is very hard to beat.** Across all 51 items the naive forecast had the lowest error.
-2. **For the 8 staples, linear regression wins narrowly in rupees**: {abs(st1.loc['linear_lags', 'MAE_vs_naive_%']):.1f}% lower error one week ahead and
-   {abs(s[(s.scope == '8 staples') & (s.model == 'linear_lags') & (s.h == 4)]['MAE_vs_naive_%'].iloc[0]):.1f}% four weeks ahead. Most of that gain comes from wheat flour,
-   the most expensive staple; in percent terms (MAPE) the two are level, and naive is still best for onions, tomatoes and chicken.
-3. **XGBoost did worse than the simple models**, and “same week last year” was far worse, because prices changed so much between years.
-4. **Tomatoes are the hardest item**: a typical weekly move of ±{tom:.0f}%, more than twice any other item.
-5. **The naive model’s 80% price ranges are honest** (they held the real price
-   {D['cov'].set_index(['model','h']).loc[('naive',1),'coverage_%']:.0f}% of the time); the other models’ ranges were too narrow.
+1. **“Same as last week” is very hard to beat.** It is the baseline every method has to beat.
+2. **ARIMA beats it for the 8 staples at every horizon**: {abs(sst[('arima', 1)]):.1f}% lower error
+   one week ahead and {abs(sst[('arima', 4)]):.1f}% four weeks ahead (lowest of all methods 1–3 weeks ahead).
+   Most of the rupee gain comes from wheat flour, the costliest staple; naive is still best for chicken, onions and tomatoes. Across all 51 items it is level one week ahead
+   ({sa[('arima', 1)]:+.1f}%) and {abs(sa[('arima', 4)]):.1f}% better four weeks ahead.
+3. **Linear regression also beats it for staples** ({sst[('linear_lags', 1)]:+.1f}% one week ahead, {sst[('linear_lags', 4)]:+.1f}% four weeks ahead),
+   mostly thanks to wheat flour, but is worse across all items ({sa[('linear_lags', 1)]:+.1f}%). **ETS** is close to naive; **XGBoost** is worse; “same week last year” is far worse.
+4. **Eid/Ramadan flags did not help**: with only one earlier Eid of each kind in the data, the models could not learn the effect yet.
+5. **Tomatoes are the hardest item**: a typical weekly move of ±{tom:.0f}%, more than twice any other item.
+6. **Naive and ARIMA give honest 80% ranges** ({cvi[('naive', 1)]:.0f}% and {cvi[('arima', 1)]:.0f}% of real prices inside, one week ahead);
+   linear regression’s range is too narrow ({cvi[('linear_lags', 1)]:.0f}%).
 """)
 
 # ---------------- History ----------------
@@ -179,7 +190,7 @@ with t_eval:
     act = b[b.model == "naive"].sort_values("target_week")
     fig.add_trace(go.Scatter(x=act.target_week, y=act.actual, name="Actual PBS price", mode="lines+markers",
                              line=dict(color=INK, width=3)))
-    for m in ["naive", "linear_lags", "xgboost_lags", "seasonal_naive"]:
+    for m in ["naive", "arima", "ets", "linear_lags", "xgboost_lags", "seasonal_naive"]:
         pm = b[b.model == m].sort_values("target_week")
         fig.add_trace(go.Scatter(x=pm.target_week, y=pm.predicted, name=f"Forecast: {NAME[m]}",
                                  mode="lines", line=dict(color=COL[m], dash="dash", width=2),
@@ -208,7 +219,8 @@ with t_eval:
     with c1:
         cov = D["cov"][D["cov"].model != "seasonal_naive"]
         fig = go.Figure([go.Bar(x=[f"{h} wk" for h in g.h], y=g["coverage_%"], name=NAME[m], marker_color=COL[m])
-                         for m, g in cov.groupby("model")])
+                         for m in ["naive", "arima", "ets", "linear_lags", "xgboost_lags"]
+                         for g in [cov[cov.model == m].sort_values("h")]])
         fig.add_hline(y=80, line_dash="dash", annotation_text="target 80%")
         fig.update_layout(title="Did the 80% range hold the real price?", yaxis_title="% of weeks",
                           barmode="group", height=360, yaxis_range=[0, 100])
@@ -226,6 +238,60 @@ with t_eval:
 **Metrics.** **MAE** (Mean Absolute Error) is the average miss in rupees, our main score.
 **RMSE** (Root Mean Squared Error) punishes big misses more. **MAPE** (Mean Absolute Percentage Error)
 is the average miss in percent, so cheap and expensive items can be compared.
+""")
+
+# ---------------- Model checks (Week 10 lecture) ----------------
+with t_chk:
+    st.subheader("The checks a forecast must pass before we trust it")
+    st.write("Following the Week 10 lecture: is the series steady, do the misses look random, "
+             "does the calendar (Eid, Ramadan) help, and is every input known on the forecast date?")
+
+    st.markdown("**1. Is the series steady (stationary)? ADF test and ACF**")
+    img = ROOT / "reports/figures/results_5_stationarity_acf.png"
+    if img.exists():
+        st.image(str(img), width="stretch")
+    adf = D["adf"].dropna(subset=["adf_p_log_price"])
+    c1, c2, c3 = st.columns(3)
+    c1.metric("Items whose price level is steady", f"{(adf.adf_p_log_price < 0.05).sum()} of {len(adf)}")
+    c2.metric("Items whose weekly change is steady", f"{(adf.adf_p_weekly_change < 0.05).sum()} of {len(adf)}")
+    r = D["adf"].set_index("item").loc[item]
+    c3.metric(f"{item}: ADF p, level → change",
+              "price never changed" if pd.isna(r.adf_p_log_price)
+              else f"{r.adf_p_log_price:.3f} → {r.adf_p_weekly_change:.3f}")
+    st.caption("ADF = Augmented Dickey-Fuller test; a small p-value (< 0.05) means steady. Prices drift, "
+               "so every model works on the weekly log change (log first, then difference once), and ARIMA uses d = 1. "
+               f"{len(D['adf']) - len(adf)} items (e.g. telephone charges) never changed price in two years.")
+
+    st.markdown("**2. Do the misses look random? (Ljung-Box test on one-week-ahead errors)**")
+    lb = D["lb"].groupby("model").ljung_box_p.apply(lambda p: (p > 0.05).mean() * 100).round(0)
+    lb.index = lb.index.map(NAME)
+    st.dataframe(lb.rename("Items whose misses look random (%)").sort_values(ascending=False).to_frame(),
+                 width="stretch")
+    st.caption("If misses follow a pattern, the model has left something predictable on the table. "
+               "ARIMA leaves the least pattern; linear regression the most.")
+
+    st.markdown("**3. Do Eid and Ramadan flags help?** (moving dates that a month number cannot capture)")
+    ab = D["abl"][D["abl"].h == 1].copy()
+    ab["model"] = ab.model.map(NAME)
+    pv = ab.pivot_table(index=["scope", "model"], columns="features", values="MAE").round(2)
+    st.dataframe(pv, width="stretch")
+    st.caption("MAE in rupees, one week ahead, same backtest. The flags mark Ramadan days and the week before each "
+               "Eid, from a calendar table known in advance. They did not lower the error, because the data has only "
+               "one earlier Eid ul Fitr and one Eid ul Adha to learn from, so the main models leave them out "
+               "(the simplest method that beats the baseline).")
+
+    st.markdown("**4. How ARIMA was set up**")
+    oc = D["orders"].arima_order.value_counts().rename("items").to_frame()
+    oc.index.name = "ARIMA (p, d, q)"
+    c1, c2 = st.columns([1, 2])
+    c1.dataframe(oc, width="stretch")
+    c2.markdown(f"""
+- One ARIMA per item on the log price, with **d = 1** (one difference makes it steady, see check 1).
+- **p and q chosen by AIC** using only weeks before the test period (before January 2026), so the test stays honest.
+- Refitted every week of the backtest on the data up to that week.
+- **{item}** uses ARIMA{D['orders'].set_index('item').loc[item, 'arima_order']}.
+- **ETS**: Holt’s exponential smoothing with a damped trend, no season (two years is too short for a yearly season).
+- **Inputs known in advance**: all features are past prices or calendar dates, so nothing from the future is used.
 """)
 
 # ---------------- Insights ----------------
@@ -295,10 +361,12 @@ groups watching prices.
 ({nat.week_ending.min().date()} to {last_wk.date()}) from all 52 SPI Report Excel files in PBS’s archive,
 including each report’s “same week last year” column. City prices from the weekly Annexure files.
 
-**Models.** (1) Naive: next week = this week. (2) Seasonal naive: next week = same week last year.
-(3) Linear regression and (4) XGBoost on the last four weekly price changes, recent volatility,
-the calendar month and a perishable-item flag (XGBoost also sees the change versus a year ago).
-Models 3–4 predict the percentage change, so all 51 items share one model.
+**Models.** Baselines: (1) Naive: next week = this week. (2) Seasonal naive: next week = same week last year.
+One series at a time: (3) ETS, exponential smoothing with a damped trend, and (4) ARIMA(p,1,q) with
+p and q chosen by AIC, both on the log price of each item. Pooled machine learning: (5) Linear regression and
+(6) XGBoost on the last four weekly price changes, recent volatility, the calendar month and a perishable-item
+flag (XGBoost also sees the change versus a year ago). Models 5–6 predict the percentage change, so all 51
+items share one model. Eid and Ramadan flags were tested and left out because they did not help.
 
 **Validation.** Rolling-origin backtest, 43 test weeks (Jan–Nov 2026), horizons 1–4 weeks.
 Rows are never shuffled; every input uses only earlier weeks.
@@ -307,7 +375,8 @@ Rows are never shuffled; every input uses only earlier weeks.
 - 17 urban cities only; rural households are not covered.
 - PBS does not document how the 50 markets were chosen.
 - Past prices can predict but cannot explain why prices move (floods, fuel, imports are not in the data).
-- Two years is short for learning seasonal patterns.
+- Two years is short for learning seasonal patterns: only one earlier Eid of each kind to learn from.
+- The 80% ranges cover normal ups and downs, not shocks the models have never seen (floods, tax changes).
 - PBS prices are official averages, not what every household pays.
 
 Code and data: github.com/habibbajwa43-lang/pk-food-prices

@@ -48,3 +48,9 @@ One row = one item in one city in one week.
 | feature_importance.csv | feature | mean_abs_shap (XGBoost, 1 week ahead) |
 | item_predictability.csv | item | weekly_change_sd_pct, naive_MAPE_% |
 | seasonality.csv | item × calendar month | avg_weekly_change_pct |
+| arima_orders.csv | item | arima_order (p, d, q), chosen by AIC on weeks before 2026 |
+| calendar_ablation.csv | scope × horizon × model × features | MAE, RMSE, MAPE_% with and without the Eid/Ramadan flags |
+| stationarity.csv (src/stationarity.py) | item | adf_p_log_price, adf_p_weekly_change (ADF p-values; < 0.05 = steady) |
+| residual_check.csv (src/stationarity.py) | model × item | ljung_box_p (4 lags, 1-week-ahead errors; > 0.05 = misses look random) |
+
+Model names in these files: naive, seasonal_naive, ets, arima, linear_lags, xgboost_lags.

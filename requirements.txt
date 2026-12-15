@@ -8,3 +8,4 @@ xgboost>=2.0
 streamlit>=1.40
 plotly>=5.20
 pytest>=8.0
+statsmodels>=0.14
