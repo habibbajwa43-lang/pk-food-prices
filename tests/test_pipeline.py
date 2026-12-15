@@ -55,3 +55,11 @@ def test_forecasts_are_after_last_observed_week():
     f = pd.read_csv(OUT / "forecast_next_weeks.csv", parse_dates=["forecast_week"])
     last = pd.read_csv(NAT, parse_dates=["week_ending"]).week_ending.max()
     assert (f.forecast_week > last).all()
+
+
+def test_all_six_models_in_backtest_with_positive_predictions():
+    p = pd.read_csv(OUT / "backtest_predictions.csv")
+    assert set(p.model) == {"naive", "seasonal_naive", "ets", "arima", "linear_lags", "xgboost_lags"}
+    for m in ["ets", "arima"]:
+        d = p[p.model == m]
+        assert d.predicted.notna().all() and (d.predicted > 0).all()
