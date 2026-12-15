@@ -37,6 +37,7 @@ against the real prices (`src/live_check.py`), and generate the results report f
 (`src/write_results_report.py`).
 **2026-12-16 (website).** Used Claude to design and build the static website in `web/` (for Vercel)
 and the export script `src/export_web.py`. The website only displays the pipeline's outputs.
+Also used Claude to restyle the Streamlit dashboard (`app.py`, `.streamlit/config.toml`, fonts in `static/`) to match it.
 
 [What we checked ourselves: write here, e.g. re-ran the pipeline, compared a few prices with the
 PBS Excel files on the website, opened every dashboard tab, read the results summary.]
