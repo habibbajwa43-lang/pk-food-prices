@@ -1,11 +1,13 @@
-# 8. Model results (produced by `src/forecast.py` and `src/stationarity.py`)
+# 8. Model results (written by `src/write_results_report.py`)
 
 All numbers are copied from `reports/model_outputs/`; re-running the pipeline reproduces them.
-Charts: `reports/figures/results_1` to `results_5`. Updated 15-12-2026 to follow the Week 10
-lecture (Forecasting): ETS and ARIMA added, Eid/Ramadan flags tested, ADF/ACF and residual checks added.
+Charts: `reports/figures/results_1` to `results_5`. Follows the Week 10 lecture (Forecasting):
+baselines, ETS, ARIMA and machine learning on lags, compared on one honest walk-forward test,
+with ranges, stationarity checks, residual checks, a calendar (Eid) test and an after-launch check.
 
 ## Set-up
-- **Data:** national average prices of all 51 SPI items, 102 weeks (24-10-2024 to 05-11-2026).
+- **Data:** national average prices of all 51 SPI items, 107 weeks
+  (24-10-2024 to 10-12-2026).
 - **Target:** the price 1, 2, 3 and 4 published weeks ahead (Rs per unit).
 - **Models**, from simplest to most flexible (lecture slide 8):
   1. **Naive**: same as last week. 2. **Seasonal naive**: same week last year.
@@ -18,8 +20,9 @@ lecture (Forecasting): ETS and ARIMA added, Eid/Ramadan flags tested, ADF/ACF an
      log-changes, recent volatility (8-week s.d.), calendar month (sin/cos) and a perishable flag;
      XGBoost also gets the change versus a year earlier. They predict the log change (a tree cannot
      forecast a level it has never seen, lecture slide 11) and are pooled across all 51 items.
-- **Validation:** rolling-origin (walk-forward) backtest, 43 forecast origins with targets from January
-  to November 2026. At each origin every model uses only data already observed. Nothing is shuffled.
+- **Validation:** rolling-origin (walk-forward) backtest, 48 forecast origins with targets from January
+  to December 2026. At each origin every model uses only data already observed
+  (2,754 training rows in the first fold, 5,151 in the last). Nothing is shuffled.
 - **80% ranges:** 10th–90th percentile of each item's earlier backtest errors, using only errors
   whose target week had already been observed.
 
@@ -29,74 +32,75 @@ lecture (Forecasting): ETS and ARIMA added, Eid/Ramadan flags tested, ADF/ACF an
 
 | Weeks ahead | Naive | ARIMA | ETS | Linear regression | XGBoost | Seasonal naive |
 |---|---:|---:|---:|---:|---:|---:|
-| 1 | 12.71 | **12.16** | 12.62 | 12.38 | 16.07 | 132.74 |
-| 2 | 20.82 | **19.98** | 20.80 | 20.48 | 25.09 | 132.74 |
-| 3 | 27.91 | **25.92** | 27.30 | 26.37 | 33.76 | 132.74 |
-| 4 | 34.39 | 32.34 | 33.06 | **32.22** | 39.00 | 132.74 |
+| 1 | 13.48 | **12.81** | 13.18 | 13.06 | 16.55 | 135.75 |
+| 2 | 22.42 | **21.55** | 21.99 | 22.01 | 25.46 | 135.75 |
+| 3 | 30.15 | **28.38** | 29.21 | 28.90 | 34.65 | 135.75 |
+| 4 | 36.45 | 35.00 | 34.90 | **34.66** | 40.17 | 135.75 |
 
 Error compared with naive (negative = better than "same as last week"):
 
 | Weeks ahead | ARIMA | ETS | Linear regression | XGBoost |
 |---|---:|---:|---:|---:|
-| 1 | -4.3% | -0.7% | -2.6% | +26.4% |
-| 2 | -4.0% | -0.1% | -1.6% | +20.5% |
-| 3 | -7.1% | -2.2% | -5.5% | +20.9% |
-| 4 | -6.0% | -3.9% | -6.3% | +13.4% |
+| 1 | -4.9% | -2.2% | -3.1% | +22.8% |
+| 2 | -3.9% | -2.0% | -1.8% | +13.6% |
+| 3 | -5.9% | -3.1% | -4.2% | +14.9% |
+| 4 | -4.0% | -4.2% | -4.9% | +10.2% |
 
 **All 51 items**, MAE in Rs per unit:
 
 | Weeks ahead | Naive | ARIMA | ETS | Linear regression | XGBoost | Seasonal naive |
 |---|---:|---:|---:|---:|---:|---:|
-| 1 | 7.56 | **7.52** | 8.07 | 8.53 | 8.99 | 89.73 |
-| 2 | 12.49 | **12.27** | 13.42 | 13.95 | 13.56 | 89.73 |
-| 3 | 16.75 | **16.17** | 18.12 | 19.06 | 18.98 | 89.73 |
-| 4 | 19.80 | **19.06** | 21.45 | 22.87 | 22.60 | 89.73 |
+| 1 | 7.70 | **7.63** | 8.15 | 8.48 | 8.96 | 91.65 |
+| 2 | 12.92 | **12.68** | 13.75 | 14.29 | 14.08 | 91.65 |
+| 3 | 17.31 | **16.73** | 18.57 | 19.21 | 19.21 | 91.65 |
+| 4 | 20.81 | **20.16** | 22.40 | 23.60 | 23.55 | 91.65 |
 
 | Weeks ahead | ARIMA | ETS | Linear regression | XGBoost |
 |---|---:|---:|---:|---:|
-| 1 | -0.5% | +6.8% | +12.8% | +18.9% |
-| 2 | -1.8% | +7.4% | +11.7% | +8.6% |
-| 3 | -3.5% | +8.2% | +13.8% | +13.3% |
-| 4 | -3.7% | +8.3% | +15.5% | +14.2% |
+| 1 | -0.9% | +5.8% | +10.1% | +16.4% |
+| 2 | -1.9% | +6.4% | +10.6% | +9.0% |
+| 3 | -3.3% | +7.3% | +11.0% | +11.0% |
+| 4 | -3.1% | +7.6% | +13.4% | +13.2% |
 
-MAPE one week ahead: staples naive 4.52%, ARIMA 4.53%, linear 4.62%;
-all items naive 1.20%, ARIMA 1.21%.
+MAPE one week ahead: staples naive 4.70%, ARIMA 4.60%,
+linear 4.69%; all items naive 1.22%, ARIMA 1.21%.
 
 **Staples one week ahead, MAE per item (Rs):**
 
 | Item | Naive | ARIMA | ETS | Linear regression | XGBoost | Seasonal naive |
 |---|---:|---:|---:|---:|---:|---:|
-| Chicken Farm Broiler (Live) | **20.95** | 21.72 | 21.05 | 22.92 | 25.83 | 68.03 |
-| Eggs Hen (Farm) | 7.80 | 7.90 | 8.55 | **7.36** | 8.15 | 52.18 |
-| Onions | **6.76** | 7.09 | 7.25 | 7.02 | 10.52 | 47.99 |
-| Potatoes | 1.56 | 1.42 | **1.35** | 1.41 | 1.43 | 31.56 |
-| Pulse Masoor (Washed) | 1.16 | 1.16 | **1.15** | 1.22 | 1.18 | 33.09 |
-| Sugar Refined | 0.56 | **0.43** | 0.45 | 0.75 | 0.58 | 26.59 |
-| Tomatoes | **22.89** | 24.20 | 23.06 | 24.76 | 23.38 | 70.57 |
-| Wheat Flour Bag | 39.98 | **33.33** | 38.08 | 33.57 | 57.45 | 731.94 |
+| Chicken Farm Broiler (Live) | **20.55** | 21.32 | 20.64 | 22.17 | 24.96 | 69.40 |
+| Eggs Hen (Farm) | 8.81 | 8.18 | 8.52 | **8.17** | 8.23 | 51.28 |
+| Onions | 7.65 | **7.61** | 7.69 | 7.63 | 10.68 | 44.92 |
+| Potatoes | 1.65 | 1.58 | **1.48** | 1.53 | 1.62 | 29.97 |
+| Pulse Masoor (Washed) | **1.14** | 1.14 | 1.15 | 1.16 | 1.15 | 31.66 |
+| Sugar Refined | 0.60 | **0.46** | 0.47 | 0.75 | 0.63 | 28.64 |
+| Tomatoes | **23.55** | 24.05 | 23.70 | 24.61 | 25.44 | 67.03 |
+| Wheat Flour Bag | 43.86 | **38.18** | 41.74 | 38.49 | 59.67 | 763.10 |
 
-Across all 51 items, the one-week MAE was lower than naive for 13 items with ARIMA,
-15 with ETS, 6 with linear regression and 14 with XGBoost.
+Across all 51 items, the one-week MAE was lower than naive for 16 items with ARIMA,
+17 with ETS, 7 with linear regression and 15 with XGBoost
+(many items barely move, so naive is often exact).
 
 ## 2. How honest are the 80% price ranges? (target: 80%)
 
 | Weeks ahead | Naive | ARIMA | ETS | Linear regression | XGBoost |
 |---|---:|---:|---:|---:|---:|
-| 1 | 83.1% | 77.8% | 72.2% | 63.6% | 69.4% |
-| 2 | 78.9% | 76.8% | 70.4% | 58.0% | 67.5% |
-| 3 | 75.5% | 73.7% | 70.1% | 52.7% | 62.1% |
-| 4 | 70.8% | 70.9% | 67.5% | 48.9% | 58.8% |
+| 1 | 83.0% | 78.2% | 73.0% | 66.3% | 69.9% |
+| 2 | 78.8% | 77.2% | 71.3% | 61.0% | 67.8% |
+| 3 | 75.6% | 74.0% | 71.1% | 56.1% | 63.9% |
+| 4 | 71.3% | 71.3% | 68.9% | 53.0% | 60.8% |
 
 ## 3. ">5% rise next week" alerts (alert when estimated chance ≥ 50%)
 
 | Model | Alerts | Real >5% rises | Correct alerts | Right when raised | Rises caught |
 |---|---:|---:|---:|---:|---:|
-| Naive | 13.0 | 66.0 | 5.0 | 38.5% | 7.6% |
-| ARIMA | 27.0 | 66.0 | 10.0 | 37.0% | 15.2% |
-| ETS | 34.0 | 66.0 | 8.0 | 23.5% | 12.1% |
-| Linear regression | 21.0 | 66.0 | 7.0 | 33.3% | 10.6% |
-| XGBoost | 46.0 | 66.0 | 12.0 | 26.1% | 18.2% |
-| Seasonal naive | 168.0 | 66.0 | 15.0 | 8.9% | 22.7% |
+| Naive | 13.0 | 74.0 | 5.0 | 38.5% | 6.8% |
+| ARIMA | 28.0 | 74.0 | 11.0 | 39.3% | 14.9% |
+| ETS | 35.0 | 74.0 | 8.0 | 22.9% | 10.8% |
+| Linear regression | 22.0 | 74.0 | 8.0 | 36.4% | 10.8% |
+| XGBoost | 52.0 | 74.0 | 13.0 | 25.0% | 17.6% |
+| Seasonal naive | 207.0 | 74.0 | 17.0 | 8.2% | 23.0% |
 
 ## 4. Do Eid and Ramadan flags help? (lecture slides 6 and 18)
 
@@ -108,12 +112,12 @@ Same backtest, one week ahead:
 
 | Items | Model | MAE with Eid/Ramadan flags | MAE without |
 |---|---|---:|---:|
-| 8 staples | Linear regression | 12.43 | 12.38 |
-| 8 staples | XGBoost | 15.87 | 16.07 |
+| 8 staples | Linear regression | 13.11 | 13.06 |
+| 8 staples | XGBoost | 16.39 | 16.55 |
 | 8 staples (Eid weeks only) | Linear regression | 9.48 | 9.37 |
 | 8 staples (Eid weeks only) | XGBoost | 10.95 | 11.01 |
-| all items | Linear regression | 8.77 | 8.53 |
-| all items | XGBoost | 8.86 | 8.99 |
+| all items | Linear regression | 8.70 | 8.48 |
+| all items | XGBoost | 8.92 | 8.96 |
 | all items (Eid weeks only) | Linear regression | 11.01 | 9.75 |
 | all items (Eid weeks only) | XGBoost | 9.01 | 8.79 |
 
@@ -126,36 +130,61 @@ models leave the flags out. They are worth re-testing once a third year of data 
 ## 5. Checks before trusting a forecast (lecture slides 9, 10, 16)
 
 - **Is the series steady? (ADF test, small p = steady.)** Of the 49 items whose price changed at all
-  (2 never changed in two years), the **price level** is steady for only 5, but the
-  **weekly log change** is steady for 42. Example: wheat flour level p = 0.89, change p < 0.001.
+  (2 never changed in two years), the **price level** is steady for only
+  5, but the **weekly log change** is steady for 44.
+  Example: wheat flour level p = 0.95, change p < 0.001.
   So every model works on log changes (log first, then one difference), and ARIMA uses d = 1. The
   items whose changes are not steady are mostly packaged goods whose price moves in rare steps.
 - **ACF** (`results_5_stationarity_acf.png`): the price level stays similar for months (slowly fading
-  bars), while weekly changes are close to zero after one week — no strong yearly pattern can be seen
-  in two years.
+  bars), while weekly changes are close to zero after one week; no yearly pattern can be seen in two years.
 - **ARIMA orders chosen:** (0, 1, 0) for 15, (1, 1, 0) for 10, (2, 1, 0) for 7, (1, 1, 1) for 6, (1, 1, 2) for 5, (2, 1, 1) for 3, (0, 1, 2) for 2, (0, 1, 1) for 2, (2, 1, 2) for 1 items.
 - **Do the misses look random?** Ljung-Box test (4 lags) on each item's one-week-ahead errors; share of
-  items with p > 0.05 (no pattern left): ARIMA 90%, ETS 88%, XGBoost 84%, Naive 65%, Linear regression 35%.
-  ARIMA leaves the least pattern in its misses.
+  items with p > 0.05 (no pattern left): ARIMA 84%, ETS 88%, XGBoost 82%, Naive 56%, Linear regression 35%.
 - **Every input is known on the forecast date:** past prices and calendar dates only.
-- **Structural breaks:** the ranges cover normal ups and downs, not shocks such as floods or tax changes.
+
+## 6. After launch: the forecasts made on 05-11-2026 (lecture slides 15 and 16)
+
+The dashboard went live with forecasts from the week ending 05-11-2026. They were saved
+(`model_outputs/archive/forecast_made_2026-11-05.csv`) before PBS published the next weeks, and are now
+scored against the real prices (`src/live_check.py`). 8 staples, MAE in Rs:
+
+| Weeks ahead | Naive | ARIMA | ETS | Linear regression | XGBoost | Seasonal naive |
+|---|---:|---:|---:|---:|---:|---:|
+| 1 (2026-11-12) | 9.8 | 9.0 | 8.6 | **8.4** | 15.4 | 142.2 |
+| 2 (2026-11-19) | 36.0 | 40.6 | 33.8 | 36.5 | **28.1** | 157.3 |
+| 3 (2026-11-26) | 71.0 | 76.4 | 68.3 | 74.0 | **60.7** | 176.6 |
+| 4 (2026-12-03) | 74.1 | 80.2 | 70.8 | 77.6 | **52.7** | 170.7 |
+
+Real price inside the 80% range (8 staples):
+
+| Weeks ahead | Naive | ARIMA | ETS | Linear regression | XGBoost |
+|---|---:|---:|---:|---:|---:|
+| 1 (2026-11-12) | 75% | 75% | 100% | 75% | 62% |
+| 2 (2026-11-19) | 75% | 50% | 88% | 62% | 62% |
+| 3 (2026-11-26) | 50% | 38% | 50% | 50% | 50% |
+| 4 (2026-12-03) | 50% | 38% | 50% | 50% | 62% |
+
+One week ahead, ARIMA, ETS and linear regression all beat naive. Three and four weeks ahead every method
+missed badly: in November tomatoes fell by about half from their mid-November high and wheat flour rose
+about 11%. This is a shock, not normal noise, so the 80% ranges held only about half of the staple prices.
+XGBoost, the weakest model in the backtest, happened to do best 2–4 weeks ahead on this single date, which
+shows how noisy one forecast date is; the 48-week backtest is the fairer comparison.
 
 ## What the numbers show
 1. **"Same as last week" is the baseline to beat**, and it is hard to beat. "Same week last year" is far
    worse, because prices moved a lot between the two years.
-2. **ARIMA is the best method for the 8 staples**: 4.3% lower error than naive one week ahead
-   and 6.0% four weeks ahead, the lowest of all methods 1–3 weeks ahead (linear regression is
-   level at 4 weeks, -6.3%). Across all 51 items ARIMA is level with naive one week ahead
-   (-0.5%) and better 2–4 weeks ahead (-3.7% at 4 weeks). In percentage terms (MAPE)
-   ARIMA and naive are level one week ahead. **As with linear regression, most of the rupee gain comes from
-   wheat flour** (Rs 39.98 → 33.33); ARIMA also helps sugar and potatoes, while naive stays best for
-   chicken, onions and tomatoes.
-3. **Linear regression helps for staples mainly through wheat flour**, the costliest staple, and is worse
-   than naive across all items. **ETS** is close to naive. **XGBoost** is worse than the simple models:
-   with about 5,000 noisy training rows the extra flexibility does not pay off.
+2. **ARIMA is the best method for the 8 staples 1–3 weeks ahead**: 4.9% lower error than
+   naive one week ahead and 4.0% four weeks ahead (at 4 weeks Linear regression is slightly lower,
+   -4.9%). Across all 51 items ARIMA is -0.9% one week ahead and
+   -3.1% four weeks ahead. In percentage terms (MAPE) ARIMA and naive are close.
+   **Most of the rupee gain comes from wheat flour** (Rs 43.86 → 38.18);
+   naive is still best for chicken, masoor and tomatoes.
+3. **Linear regression helps for staples mainly through wheat flour** and is worse than naive across all
+   items. **ETS** is close to ARIMA for staples but worse across all items. **XGBoost** is worse than the
+   simple models in the backtest.
 4. **Naive and ARIMA ranges are close to honest** (83% and 78% one week ahead);
-   linear regression's are too narrow (64%), so its range should not be trusted.
-5. **Sudden >5% rises are mostly not predictable from past prices**: even the best alert is right only
-   about a third of the time and catches a small share of real rises.
-6. **Recommendation for the household user:** use ARIMA for staples, read the 80% range, and treat
-   rise alerts as a heads-up only. Re-check the error against naive every month and retrain weekly.
+   linear regression's are too narrow (66%).
+5. **Sudden >5% rises and shocks are mostly not predictable from past prices** (section 3 and section 6).
+6. **Recommendation for the household user:** use ARIMA for staples one or two weeks ahead, read the 80%
+   range, treat rise alerts as a heads-up only, and expect bigger misses further ahead. Keep checking
+   the error against naive after every new PBS week and refit weekly.

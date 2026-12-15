@@ -1,6 +1,6 @@
 === SHAPE ===
 city table: 5202 rows, 6 weeks, 17 cities, 51 items
-national table: 5202 rows, 102 weeks, 51 item names
+national table: 5457 rows, 107 weeks, 51 item names
 
 === 1. MISSING ===
 city table: 18 of 5202 item-city-weeks not priced (PBS wrote 0)
@@ -61,5 +61,5 @@ city names: ['Bahawalpur', 'Bannu', 'Faisalabad', 'Gujranwala', 'Hyderabad', 'Is
 === 6. DRIFT ===
 item names not present in every week (national):
 Series([], )
-weekday of week_ending: {'Thursday': 96, 'Wednesday': 6}
+weekday of week_ending: {'Thursday': 101, 'Wednesday': 6}
 non-Thursday weeks: ['2025-06-04', '2025-08-13', '2025-12-24', '2026-02-04', '2026-03-11', '2026-03-18']
