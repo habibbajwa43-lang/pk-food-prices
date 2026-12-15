@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bazaar Rates: Pakistan food price forecasts</title>
+<meta name="description" content="Weekly prices of 51 essential items in urban Pakistan (PBS SPI), with honest 1–4 week forecasts and a record of how well they worked.">
+<link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316233A'/%3E%3Ctext x='16' y='23' font-size='18' text-anchor='middle' fill='%23E3A21A' font-family='Arial' font-weight='700'%3ERs%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#rates"><span class="brand-mark">Rs</span><span>Bazaar Rates</span></a>
+    <nav aria-label="Sections">
+      <a href="#explore">Explore an item</a>
+      <a href="#accuracy">How accurate?</a>
+      <a href="#launch">After launch</a>
+      <a href="#checks">Checks</a>
+      <a href="#patterns">Patterns</a>
+      <a href="#method">Method</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section id="rates" class="hero wrap">
+    <div class="hero-copy">
+      <h1>What will staples cost next week?</h1>
+      <p class="lede">Official weekly prices from the Pakistan Bureau of Statistics for 17 cities, a forecast for the
+        coming weeks, and an honest record of how often those forecasts were right.</p>
+      <dl class="facts" id="facts"></dl>
+      <p class="small">Forecasts are model estimates, not PBS prices. The board uses ARIMA, the method with the
+        lowest error for staples in testing.</p>
+    </div>
+    <div class="board" id="board" aria-label="Staple prices this week and next-week forecast">
+      <div class="board-head">
+        <span id="board-title">This week’s rates</span>
+        <span id="board-date"></span>
+      </div>
+      <table class="board-table">
+        <thead><tr><th scope="col">Item</th><th scope="col" class="num">This week</th><th scope="col" class="num">vs last week</th><th scope="col" class="num">Next week, likely</th></tr></thead>
+        <tbody id="board-body"></tbody>
+      </table>
+      <p class="board-foot">Rupees, national average of 17 cities. “Likely” = 80% range.</p>
+    </div>
+  </section>
+
+  <section id="explore" class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Explore an item</h2>
+        <p>Pick any of the 51 items and a forecasting method. The dark line is the official price; the dashed line and band are the forecast.</p>
+      </div>
+      <div class="controls">
+        <label class="field">Item
+          <select id="item-select"></select>
+        </label>
+        <div class="field">Method
+          <div class="seg" id="model-seg" role="radiogroup" aria-label="Forecasting method"></div>
+        </div>
+      </div>
+      <div class="explore-grid">
+        <div class="panel">
+          <h3 id="hist-title"></h3>
+          <div class="chart" id="chart-hist" role="img"></div>
+        </div>
+        <aside class="panel stats" id="item-stats"></aside>
+      </div>
+      <div class="panel">
+        <div class="panel-head">
+          <h3 id="bt-title">Forecast vs what happened</h3>
+          <div class="seg seg-small" id="h-seg" role="radiogroup" aria-label="Weeks ahead"></div>
+        </div>
+        <p class="note" id="bt-note"></p>
+        <div class="chart" id="chart-bt" role="img"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="accuracy" class="wrap section">
+    <div class="sec-head">
+      <h2>How accurate are the forecasts?</h2>
+      <p id="acc-intro"></p>
+    </div>
+    <div class="two">
+      <div class="panel">
+        <div class="panel-head">
+          <h3>Error compared with “same as last week”</h3>
+          <div class="seg seg-small" id="scope-seg" role="radiogroup" aria-label="Items"></div>
+        </div>
+        <p class="note">Below zero means the method beat the simple guess. Bars show the change in average rupee error (MAE).</p>
+        <div class="chart" id="chart-acc" role="img"></div>
+      </div>
+      <div class="panel">
+        <h3>Did the 80% range hold the real price?</h3>
+        <p class="note">An honest 80% range should contain the real price about 8 times in 10.</p>
+        <div class="chart" id="chart-cov" role="img"></div>
+      </div>
+    </div>
+    <div class="panel">
+      <h3>Average error in rupees (MAE), all methods</h3>
+      <div class="table-wrap"><table class="data" id="mae-table"></table></div>
+      <p class="note">MAE = average miss in rupees per unit. Lowest in each row in bold. Seasonal naive (“same week last year”) is shown for completeness.</p>
+    </div>
+  </section>
+
+  <section id="launch" class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>After launch: were the 5 November forecasts right?</h2>
+        <p>The dashboard first went live with forecasts made from the week ending 5 November 2026. They were saved before PBS published the next weeks. Here they are against the real prices.</p>
+      </div>
+      <div class="two">
+        <div class="panel">
+          <h3>8 staples, average error by week (Rs)</h3>
+          <div class="chart" id="chart-live" role="img"></div>
+        </div>
+        <div class="panel">
+          <h3 id="live-item-title"></h3>
+          <div class="table-wrap"><table class="data" id="live-table"></table></div>
+          <p class="note" id="live-note"></p>
+        </div>
+      </div>
+      <p class="callout">One week ahead, ARIMA, ETS and linear regression all beat “same as last week”. Three and four weeks
+        ahead every method missed badly: in November tomatoes fell by about half from their mid-month high and wheat flour
+        rose about 11%. A forecast range covers normal ups and downs, not shocks, which is why the error is checked every week.</p>
+    </div>
+  </section>
+
+  <section id="checks" class="wrap section">
+    <div class="sec-head">
+      <h2>Checks before trusting a forecast</h2>
+      <p>The tests a forecast has to pass, following the course’s forecasting lecture.</p>
+    </div>
+    <div class="checks">
+      <article class="check">
+        <h3>Is the series steady?</h3>
+        <p id="chk-adf"></p>
+      </article>
+      <article class="check">
+        <h3>Do the misses look random?</h3>
+        <div id="chk-lb"></div>
+      </article>
+      <article class="check">
+        <h3>Do Eid and Ramadan flags help?</h3>
+        <p id="chk-eid"></p>
+      </article>
+      <article class="check">
+        <h3>Is every input known in advance?</h3>
+        <p>Yes. The models use only past prices and calendar dates, so nothing from the future leaks into a forecast. The test is walk-forward: each week the models are refitted on earlier weeks only, and nothing is shuffled.</p>
+      </article>
+    </div>
+    <figure class="panel figure">
+      <img src="data/results_5_stationarity_acf.png" alt="Wheat flour and tomato prices drift over two years, but their weekly changes stay near zero, as the ACF bars show." loading="lazy">
+      <figcaption>Prices drift, weekly changes don’t: why every model works on weekly percentage changes.</figcaption>
+    </figure>
+  </section>
+
+  <section id="patterns" class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Patterns</h2>
+        <p>Which prices jump the most, when the selected item usually rises, and how it varies between cities.</p>
+      </div>
+      <div class="two">
+        <div class="panel">
+          <h3>Typical weekly price move</h3>
+          <div class="chart tall" id="chart-vol" role="img"></div>
+        </div>
+        <div class="panel">
+          <h3 id="season-title"></h3>
+          <p class="note">Average weekly change in each calendar month. Two years only, so a hint rather than a rule.</p>
+          <div class="chart" id="chart-season" role="img"></div>
+          <h3 id="city-title" class="mt"></h3>
+          <div class="chart" id="chart-city" role="img"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="method" class="wrap section method">
+    <div class="sec-head"><h2>Method and limits</h2></div>
+    <div class="cols">
+      <div>
+        <h3>Data</h3>
+        <p id="m-data"></p>
+        <h3>Methods compared</h3>
+        <ul>
+          <li><b>Naive:</b> next week = this week. The baseline every method must beat.</li>
+          <li><b>Seasonal naive:</b> same week last year.</li>
+          <li><b>ETS:</b> exponential smoothing with a damped trend, one per item.</li>
+          <li><b>ARIMA (p,1,q):</b> one per item; p and q chosen by AIC on data before the test period.</li>
+          <li><b>Linear regression</b> and <b>XGBoost</b> on recent weekly changes, volatility, month and a fresh-food flag, shared across all items.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>How it was tested</h3>
+        <p id="m-test"></p>
+        <h3>Limits</h3>
+        <ul>
+          <li>17 urban cities only; rural households are not covered.</li>
+          <li>Two years of data: one earlier Eid of each kind, too short for a yearly season.</li>
+          <li>Past prices can predict but not explain: floods, fuel and import changes are not in the data.</li>
+          <li>Ranges cover normal ups and downs, not shocks the models have never seen.</li>
+          <li>PBS prices are official averages, not what every household pays.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>Source: Pakistan Bureau of Statistics, Weekly Sensitive Price Indicator (SPI). <span id="f-date"></span></p>
+    <p>Made by Laiba Amir and Habib Javaid Bajwa for Problem Solving with Data Science, ITU, Fall 2026.</p>
+    <p><a href="https://github.com/habibbajwa43-lang/pk-food-prices">Code and data on GitHub</a></p>
+  </div>
+</footer>
+
+<script src="vendor/echarts.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
