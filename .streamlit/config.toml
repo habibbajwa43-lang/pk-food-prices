@@ -1,0 +1,44 @@
+[server]
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#16233a"
+backgroundColor = "#eef1f4"
+secondaryBackgroundColor = "#e2e8ef"
+textColor = "#182230"
+linkColor = "#2a78d6"
+borderColor = "#d7dde5"
+baseRadius = "8px"
+font = "Public Sans, sans-serif"
+headingFont = "Bricolage Grotesque, sans-serif"
+codeFont = "monospace"
+
+[[theme.fontFaces]]
+family = "Bricolage Grotesque"
+url = "app/static/bricolage.woff2"
+weight = "200 800"
+
+[[theme.fontFaces]]
+family = "Public Sans"
+url = "app/static/public-sans-400.woff2"
+weight = 400
+
+[[theme.fontFaces]]
+family = "Public Sans"
+url = "app/static/public-sans-500.woff2"
+weight = 500
+
+[[theme.fontFaces]]
+family = "Public Sans"
+url = "app/static/public-sans-600.woff2"
+weight = "600 700"
+
+[theme.sidebar]
+backgroundColor = "#16233a"
+textColor = "#e9edf3"
+secondaryBackgroundColor = "#22324f"
+borderColor = "#2a3a56"
