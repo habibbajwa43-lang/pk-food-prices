@@ -101,6 +101,108 @@ Tomatoes,seasonal_naive,33.33333333333333
 Vegetable Ghee DALDA/HABIB 2.5 kg Tin,seasonal_naive,0.0
 Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,seasonal_naive,0.0
 Wheat Flour Bag,seasonal_naive,35.714285714285715
+Bananas (Kela) Local,ets,2.3255813953488373
+Beef with Bone (Average Quality),ets,0.0
+Bread plain (Small Size),ets,0.0
+Chicken Farm Broiler (Live),ets,25.581395348837212
+Chilies Powder NATIONAL 200 gm Packet,ets,0.0
+Cigarettes Capstan 20'S Packet,ets,0.0
+Cooked Beef at Average Hotel,ets,0.0
+Cooked Daal at Average Hotel,ets,0.0
+"Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",ets,0.0
+Curd (Dahi) Loose,ets,0.0
+Eggs Hen (Farm),ets,13.953488372093023
+Electricity Charges for Q1,ets,6.976744186046512
+Energy Saver Philips 14 Watt,ets,0.0
+Firewood Whole,ets,0.0
+Garlic (Lehsun),ets,6.976744186046512
+Gas Charges for Q1,ets,0.0
+Gents Sandal Bata,ets,0.0
+Gents Sponge Chappal Bata,ets,4.651162790697675
+Georgette (Average Quality),ets,0.0
+Gur (Average Quality),ets,0.0
+Hi-Speed Diesel,ets,20.930232558139537
+LPG 11.67 kg Cylinder,ets,18.6046511627907
+Ladies Sandal Bata,ets,4.651162790697675
+Lawn Printed Gul Ahmed/Al Karam,ets,0.0
+"Long Cloth 57"" Gul Ahmed/Al Karam",ets,0.0
+Match Box,ets,0.0
+Milk fresh (Un-boiled),ets,0.0
+Mustard Oil (Average Quality),ets,0.0
+Mutton (Average Quality),ets,0.0
+Onions,ets,27.906976744186046
+Petrol Super,ets,13.953488372093023
+Potatoes,ets,13.953488372093023
+Powdered Milk NIDO 390 gm Polybag,ets,0.0
+Pulse Gram,ets,0.0
+Pulse Mash (Washed),ets,0.0
+Pulse Masoor (Washed),ets,0.0
+Pulse Moong (Washed),ets,0.0
+Rice Basmati Broken (Average Quality),ets,0.0
+Rice IRRI-6/9 (Sindh/Punjab),ets,0.0
+Salt Powdered (NATIONAL/SHAN) 800 gm Packet,ets,0.0
+Shirting (Average Quality),ets,0.0
+Sufi Washing Soap 250 gm Cake,ets,0.0
+Sugar Refined,ets,0.0
+Tea Lipton Yellow Label 190 gm Packet,ets,0.0
+Tea Prepared Ordinary,ets,0.0
+Telephone Call Charges,ets,0.0
+Toilet Soap LIFEBUOY 115 gm,ets,0.0
+Tomatoes,ets,41.86046511627907
+Vegetable Ghee DALDA/HABIB 2.5 kg Tin,ets,0.0
+Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,ets,0.0
+Wheat Flour Bag,ets,6.976744186046512
+Bananas (Kela) Local,arima,4.651162790697675
+Beef with Bone (Average Quality),arima,0.0
+Bread plain (Small Size),arima,0.0
+Chicken Farm Broiler (Live),arima,13.953488372093023
+Chilies Powder NATIONAL 200 gm Packet,arima,0.0
+Cigarettes Capstan 20'S Packet,arima,0.0
+Cooked Beef at Average Hotel,arima,0.0
+Cooked Daal at Average Hotel,arima,0.0
+"Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",arima,0.0
+Curd (Dahi) Loose,arima,0.0
+Eggs Hen (Farm),arima,11.627906976744185
+Electricity Charges for Q1,arima,6.976744186046512
+Energy Saver Philips 14 Watt,arima,0.0
+Firewood Whole,arima,0.0
+Garlic (Lehsun),arima,11.627906976744185
+Gas Charges for Q1,arima,0.0
+Gents Sandal Bata,arima,0.0
+Gents Sponge Chappal Bata,arima,2.3255813953488373
+Georgette (Average Quality),arima,0.0
+Gur (Average Quality),arima,0.0
+Hi-Speed Diesel,arima,18.6046511627907
+LPG 11.67 kg Cylinder,arima,20.930232558139537
+Ladies Sandal Bata,arima,2.3255813953488373
+Lawn Printed Gul Ahmed/Al Karam,arima,0.0
+"Long Cloth 57"" Gul Ahmed/Al Karam",arima,0.0
+Match Box,arima,0.0
+Milk fresh (Un-boiled),arima,0.0
+Mustard Oil (Average Quality),arima,0.0
+Mutton (Average Quality),arima,0.0
+Onions,arima,27.906976744186046
+Petrol Super,arima,13.953488372093023
+Potatoes,arima,16.27906976744186
+Powdered Milk NIDO 390 gm Polybag,arima,0.0
+Pulse Gram,arima,0.0
+Pulse Mash (Washed),arima,0.0
+Pulse Masoor (Washed),arima,0.0
+Pulse Moong (Washed),arima,0.0
+Rice Basmati Broken (Average Quality),arima,0.0
+Rice IRRI-6/9 (Sindh/Punjab),arima,0.0
+Salt Powdered (NATIONAL/SHAN) 800 gm Packet,arima,0.0
+Shirting (Average Quality),arima,0.0
+Sufi Washing Soap 250 gm Cake,arima,0.0
+Sugar Refined,arima,0.0
+Tea Lipton Yellow Label 190 gm Packet,arima,0.0
+Tea Prepared Ordinary,arima,0.0
+Telephone Call Charges,arima,0.0
+Toilet Soap LIFEBUOY 115 gm,arima,0.0
+Tomatoes,arima,62.7906976744186
+Vegetable Ghee DALDA/HABIB 2.5 kg Tin,arima,0.0
+Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,arima,0.0
+Wheat Flour Bag,arima,4.651162790697675
 Bananas (Kela) Local,linear_lags,6.976744186046512
 Beef with Bone (Average Quality),linear_lags,0.0
 Bread plain (Small Size),linear_lags,0.0
