@@ -1,0 +1,766 @@
+source_file,role,week_ending,item,unit,price_avg
+SPI Report 03-12-2026,current,03-12-2026,Potatoes,1 Kg,63.25
+SPI Report 03-12-2026,previous,26-11-2026,Potatoes,1 Kg,58.17
+SPI Report 03-12-2026,year_ago,04-12-2025,Potatoes,1 Kg,70.35
+SPI Report 03-12-2026,current,03-12-2026,Eggs Hen (Farm),1 Dozen,329.33
+SPI Report 03-12-2026,previous,26-11-2026,Eggs Hen (Farm),1 Dozen,309.96
+SPI Report 03-12-2026,year_ago,04-12-2025,Eggs Hen (Farm),1 Dozen,354.22
+SPI Report 03-12-2026,current,03-12-2026,Garlic (Lehsun),1 Kg,429.42
+SPI Report 03-12-2026,previous,26-11-2026,Garlic (Lehsun),1 Kg,424.51
+SPI Report 03-12-2026,year_ago,04-12-2025,Garlic (Lehsun),1 Kg,424.40
+SPI Report 03-12-2026,current,03-12-2026,"Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",Each,3131.41
+SPI Report 03-12-2026,previous,26-11-2026,"Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",Each,3111.04
+SPI Report 03-12-2026,year_ago,04-12-2025,"Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",Each,2996.25
+SPI Report 03-12-2026,current,03-12-2026,Sufi Washing Soap 250 gm Cake,Each,145.33
+SPI Report 03-12-2026,previous,26-11-2026,Sufi Washing Soap 250 gm Cake,Each,144.69
+SPI Report 03-12-2026,year_ago,04-12-2025,Sufi Washing Soap 250 gm Cake,Each,133.24
+SPI Report 03-12-2026,current,03-12-2026,Bread plain (Small Size),Each,125.47
+SPI Report 03-12-2026,previous,26-11-2026,Bread plain (Small Size),Each,124.96
+SPI Report 03-12-2026,year_ago,04-12-2025,Bread plain (Small Size),Each,111.36
+SPI Report 03-12-2026,current,03-12-2026,Vegetable Ghee DALDA/HABIB 2.5 kg Tin,Each,1602.98
+SPI Report 03-12-2026,previous,26-11-2026,Vegetable Ghee DALDA/HABIB 2.5 kg Tin,Each,1597.39
+SPI Report 03-12-2026,year_ago,04-12-2025,Vegetable Ghee DALDA/HABIB 2.5 kg Tin,Each,1513.03
+SPI Report 03-12-2026,current,03-12-2026,Firewood Whole,40 Kg,1573.38
+SPI Report 03-12-2026,previous,26-11-2026,Firewood Whole,40 Kg,1568.15
+SPI Report 03-12-2026,year_ago,04-12-2025,Firewood Whole,40 Kg,1430.97
+SPI Report 03-12-2026,current,03-12-2026,Pulse Gram,1 Kg,302.79
+SPI Report 03-12-2026,previous,26-11-2026,Pulse Gram,1 Kg,302.06
+SPI Report 03-12-2026,year_ago,04-12-2025,Pulse Gram,1 Kg,271.30
+SPI Report 03-12-2026,current,03-12-2026,Pulse Mash (Washed),1 Kg,473.97
+SPI Report 03-12-2026,previous,26-11-2026,Pulse Mash (Washed),1 Kg,473.03
+SPI Report 03-12-2026,year_ago,04-12-2025,Pulse Mash (Washed),1 Kg,440.46
+SPI Report 03-12-2026,current,03-12-2026,Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,Each,625.77
+SPI Report 03-12-2026,previous,26-11-2026,Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,Each,625.18
+SPI Report 03-12-2026,year_ago,04-12-2025,Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,Each,588.12
+SPI Report 03-12-2026,current,03-12-2026,Cooked Daal at Average Hotel,Per Plate,179.20
+SPI Report 03-12-2026,previous,26-11-2026,Cooked Daal at Average Hotel,Per Plate,179.16
+SPI Report 03-12-2026,year_ago,04-12-2025,Cooked Daal at Average Hotel,Per Plate,167.79
+SPI Report 03-12-2026,current,03-12-2026,Onions,1 Kg,119.61
+SPI Report 03-12-2026,previous,26-11-2026,Onions,1 Kg,132.28
+SPI Report 03-12-2026,year_ago,04-12-2025,Onions,1 Kg,106.67
+SPI Report 03-12-2026,current,03-12-2026,Tomatoes,1 Kg,110.31
+SPI Report 03-12-2026,previous,26-11-2026,Tomatoes,1 Kg,114.76
+SPI Report 03-12-2026,year_ago,04-12-2025,Tomatoes,1 Kg,95.38
+SPI Report 03-12-2026,current,03-12-2026,Chicken Farm Broiler (Live),1 Kg,454.07
+SPI Report 03-12-2026,previous,26-11-2026,Chicken Farm Broiler (Live),1 Kg,465.73
+SPI Report 03-12-2026,year_ago,04-12-2025,Chicken Farm Broiler (Live),1 Kg,342.04
+SPI Report 03-12-2026,current,03-12-2026,Hi-Speed Diesel,Per Litre,342.23
+SPI Report 03-12-2026,previous,26-11-2026,Hi-Speed Diesel,Per Litre,350.20
+SPI Report 03-12-2026,year_ago,04-12-2025,Hi-Speed Diesel,Per Litre,281.42
+SPI Report 03-12-2026,current,03-12-2026,LPG 11.67 kg Cylinder,Each,5511.36
+SPI Report 03-12-2026,previous,26-11-2026,LPG 11.67 kg Cylinder,Each,5621.58
+SPI Report 03-12-2026,year_ago,04-12-2025,LPG 11.67 kg Cylinder,Each,3473.94
+SPI Report 03-12-2026,current,03-12-2026,Petrol Super,Per Litre,314.11
+SPI Report 03-12-2026,previous,26-11-2026,Petrol Super,Per Litre,316.14
+SPI Report 03-12-2026,year_ago,04-12-2025,Petrol Super,Per Litre,265.19
+SPI Report 03-12-2026,current,03-12-2026,Bananas (Kela) Local,1 Dozen,126.07
+SPI Report 03-12-2026,previous,26-11-2026,Bananas (Kela) Local,1 Dozen,126.82
+SPI Report 03-12-2026,year_ago,04-12-2025,Bananas (Kela) Local,1 Dozen,131.27
+SPI Report 03-12-2026,current,03-12-2026,Sugar Refined,1 Kg,138.85
+SPI Report 03-12-2026,previous,26-11-2026,Sugar Refined,1 Kg,139.52
+SPI Report 03-12-2026,year_ago,04-12-2025,Sugar Refined,1 Kg,183.70
+SPI Report 03-12-2026,current,03-12-2026,Powdered Milk NIDO 390 gm Polybag,Each,1127.03
+SPI Report 03-12-2026,previous,26-11-2026,Powdered Milk NIDO 390 gm Polybag,Each,1131.69
+SPI Report 03-12-2026,year_ago,04-12-2025,Powdered Milk NIDO 390 gm Polybag,Each,1128.41
+SPI Report 03-12-2026,current,03-12-2026,Pulse Moong (Washed),1 Kg,350.07
+SPI Report 03-12-2026,previous,26-11-2026,Pulse Moong (Washed),1 Kg,351.20
+SPI Report 03-12-2026,year_ago,04-12-2025,Pulse Moong (Washed),1 Kg,379.39
+SPI Report 03-12-2026,current,03-12-2026,Pulse Masoor (Washed),1 Kg,267.62
+SPI Report 03-12-2026,previous,26-11-2026,Pulse Masoor (Washed),1 Kg,268.42
+SPI Report 03-12-2026,year_ago,04-12-2025,Pulse Masoor (Washed),1 Kg,285.67
+SPI Report 03-12-2026,current,03-12-2026,Gur (Average Quality),1 Kg,225.97
+SPI Report 03-12-2026,previous,26-11-2026,Gur (Average Quality),1 Kg,226.61
+SPI Report 03-12-2026,year_ago,04-12-2025,Gur (Average Quality),1 Kg,237.92
+SPI Report 03-12-2026,current,03-12-2026,Rice Basmati Broken (Average Quality),1 Kg,217.64
+SPI Report 03-12-2026,previous,26-11-2026,Rice Basmati Broken (Average Quality),1 Kg,218.24
+SPI Report 03-12-2026,year_ago,04-12-2025,Rice Basmati Broken (Average Quality),1 Kg,214.81
+SPI Report 03-12-2026,current,03-12-2026,Wheat Flour Bag,20 Kg,3271.33
+SPI Report 03-12-2026,previous,26-11-2026,Wheat Flour Bag,20 Kg,3277.56
+SPI Report 03-12-2026,year_ago,04-12-2025,Wheat Flour Bag,20 Kg,2140.73
+SPI Report 03-12-2026,current,03-12-2026,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,154.40
+SPI Report 03-12-2026,previous,26-11-2026,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,154.40
+SPI Report 03-12-2026,year_ago,04-12-2025,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,156.75
+SPI Report 03-12-2026,current,03-12-2026,Beef with Bone (Average Quality),1 Kg,1285.66
+SPI Report 03-12-2026,previous,26-11-2026,Beef with Bone (Average Quality),1 Kg,1285.66
+SPI Report 03-12-2026,year_ago,04-12-2025,Beef with Bone (Average Quality),1 Kg,1157.64
+SPI Report 03-12-2026,current,03-12-2026,Mutton (Average Quality),1 Kg,2407.54
+SPI Report 03-12-2026,previous,26-11-2026,Mutton (Average Quality),1 Kg,2407.54
+SPI Report 03-12-2026,year_ago,04-12-2025,Mutton (Average Quality),1 Kg,2100.99
+SPI Report 03-12-2026,current,03-12-2026,Milk fresh (Un-boiled),1 Ltr,221.11
+SPI Report 03-12-2026,previous,26-11-2026,Milk fresh (Un-boiled),1 Ltr,221.11
+SPI Report 03-12-2026,year_ago,04-12-2025,Milk fresh (Un-boiled),1 Ltr,202.96
+SPI Report 03-12-2026,current,03-12-2026,Curd (Dahi) Loose,1 Kg,259.63
+SPI Report 03-12-2026,previous,26-11-2026,Curd (Dahi) Loose,1 Kg,259.63
+SPI Report 03-12-2026,year_ago,04-12-2025,Curd (Dahi) Loose,1 Kg,238.55
+SPI Report 03-12-2026,current,03-12-2026,Mustard Oil (Average Quality),1 Kg,572.41
+SPI Report 03-12-2026,previous,26-11-2026,Mustard Oil (Average Quality),1 Kg,572.41
+SPI Report 03-12-2026,year_ago,04-12-2025,Mustard Oil (Average Quality),1 Kg,539.95
+SPI Report 03-12-2026,current,03-12-2026,Salt Powdered (NATIONAL/SHAN) 800 gm Packet,Each,62.43
+SPI Report 03-12-2026,previous,26-11-2026,Salt Powdered (NATIONAL/SHAN) 800 gm Packet,Each,62.43
+SPI Report 03-12-2026,year_ago,04-12-2025,Salt Powdered (NATIONAL/SHAN) 800 gm Packet,Each,67.83
+SPI Report 03-12-2026,current,03-12-2026,Chilies Powder NATIONAL 200 gm Packet,Each,372.39
+SPI Report 03-12-2026,previous,26-11-2026,Chilies Powder NATIONAL 200 gm Packet,Each,372.39
+SPI Report 03-12-2026,year_ago,04-12-2025,Chilies Powder NATIONAL 200 gm Packet,Each,322.29
+SPI Report 03-12-2026,current,03-12-2026,Tea Lipton Yellow Label 190 gm Packet,Each,465.35
+SPI Report 03-12-2026,previous,26-11-2026,Tea Lipton Yellow Label 190 gm Packet,Each,465.35
+SPI Report 03-12-2026,year_ago,04-12-2025,Tea Lipton Yellow Label 190 gm Packet,Each,447.06
+SPI Report 03-12-2026,current,03-12-2026,Cooked Beef at Average Hotel,Per Plate,325.93
+SPI Report 03-12-2026,previous,26-11-2026,Cooked Beef at Average Hotel,Per Plate,325.93
+SPI Report 03-12-2026,year_ago,04-12-2025,Cooked Beef at Average Hotel,Per Plate,315.49
+SPI Report 03-12-2026,current,03-12-2026,Tea Prepared Ordinary,Per Cup,67.33
+SPI Report 03-12-2026,previous,26-11-2026,Tea Prepared Ordinary,Per Cup,67.33
+SPI Report 03-12-2026,year_ago,04-12-2025,Tea Prepared Ordinary,Per Cup,62.65
+SPI Report 03-12-2026,current,03-12-2026,Cigarettes Capstan 20'S Packet,Each,253.27
+SPI Report 03-12-2026,previous,26-11-2026,Cigarettes Capstan 20'S Packet,Each,253.27
+SPI Report 03-12-2026,year_ago,04-12-2025,Cigarettes Capstan 20'S Packet,Each,244.43
+SPI Report 03-12-2026,current,03-12-2026,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,691.45
+SPI Report 03-12-2026,previous,26-11-2026,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,691.45
+SPI Report 03-12-2026,year_ago,04-12-2025,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,660.47
+SPI Report 03-12-2026,current,03-12-2026,Shirting (Average Quality),1 mtr,563.89
+SPI Report 03-12-2026,previous,26-11-2026,Shirting (Average Quality),1 mtr,563.89
+SPI Report 03-12-2026,year_ago,04-12-2025,Shirting (Average Quality),1 mtr,506.60
+SPI Report 03-12-2026,current,03-12-2026,Lawn Printed Gul Ahmed/Al Karam,1 mtr,682.96
+SPI Report 03-12-2026,previous,26-11-2026,Lawn Printed Gul Ahmed/Al Karam,1 mtr,682.96
+SPI Report 03-12-2026,year_ago,04-12-2025,Lawn Printed Gul Ahmed/Al Karam,1 mtr,662.54
+SPI Report 03-12-2026,current,03-12-2026,Georgette (Average Quality),1 mtr,324.62
+SPI Report 03-12-2026,previous,26-11-2026,Georgette (Average Quality),1 mtr,324.62
+SPI Report 03-12-2026,year_ago,04-12-2025,Georgette (Average Quality),1 mtr,306.83
+SPI Report 03-12-2026,current,03-12-2026,Gents Sandal Bata,Pair,2499.00
+SPI Report 03-12-2026,previous,26-11-2026,Gents Sandal Bata,Pair,2499.00
+SPI Report 03-12-2026,year_ago,04-12-2025,Gents Sandal Bata,Pair,2499.00
+SPI Report 03-12-2026,current,03-12-2026,Gents Sponge Chappal Bata,Pair,699.00
+SPI Report 03-12-2026,previous,26-11-2026,Gents Sponge Chappal Bata,Pair,699.00
+SPI Report 03-12-2026,year_ago,04-12-2025,Gents Sponge Chappal Bata,Pair,599.00
+SPI Report 03-12-2026,current,03-12-2026,Ladies Sandal Bata,Pair,1499.00
+SPI Report 03-12-2026,previous,26-11-2026,Ladies Sandal Bata,Pair,1499.00
+SPI Report 03-12-2026,year_ago,04-12-2025,Ladies Sandal Bata,Pair,1399.00
+SPI Report 03-12-2026,current,03-12-2026,Electricity Charges for Q1,Per Unit,7.76
+SPI Report 03-12-2026,previous,26-11-2026,Electricity Charges for Q1,Per Unit,7.76
+SPI Report 03-12-2026,year_ago,04-12-2025,Electricity Charges for Q1,Per Unit,6.00
+SPI Report 03-12-2026,current,03-12-2026,Gas Charges for Q1,MMBTU,2566.50
+SPI Report 03-12-2026,previous,26-11-2026,Gas Charges for Q1,MMBTU,2566.50
+SPI Report 03-12-2026,year_ago,04-12-2025,Gas Charges for Q1,MMBTU,2566.50
+SPI Report 03-12-2026,current,03-12-2026,Energy Saver Philips 14 Watt,Each,402.11
+SPI Report 03-12-2026,previous,26-11-2026,Energy Saver Philips 14 Watt,Each,402.11
+SPI Report 03-12-2026,year_ago,04-12-2025,Energy Saver Philips 14 Watt,Each,397.24
+SPI Report 03-12-2026,current,03-12-2026,Match Box,Each,6.35
+SPI Report 03-12-2026,previous,26-11-2026,Match Box,Each,6.35
+SPI Report 03-12-2026,year_ago,04-12-2025,Match Box,Each,6.24
+SPI Report 03-12-2026,current,03-12-2026,Telephone Call Charges,Per Minute,1.79
+SPI Report 03-12-2026,previous,26-11-2026,Telephone Call Charges,Per Minute,1.79
+SPI Report 03-12-2026,year_ago,04-12-2025,Telephone Call Charges,Per Minute,1.79
+SPI Report 03-12-2026,current,03-12-2026,Toilet Soap LIFEBUOY 115 gm,Each,133.27
+SPI Report 03-12-2026,previous,26-11-2026,Toilet Soap LIFEBUOY 115 gm,Each,133.27
+SPI Report 03-12-2026,year_ago,04-12-2025,Toilet Soap LIFEBUOY 115 gm,Each,115.66
+SPI Report 10-12-2026,current,10-12-2026,Eggs Hen (Farm),1 Dozen,345.06
+SPI Report 10-12-2026,previous,03-12-2026,Eggs Hen (Farm),1 Dozen,329.33
+SPI Report 10-12-2026,year_ago,11-12-2025,Eggs Hen (Farm),1 Dozen,357.51
+SPI Report 10-12-2026,current,10-12-2026,Match Box,Each,6.64
+SPI Report 10-12-2026,previous,03-12-2026,Match Box,Each,6.35
+SPI Report 10-12-2026,year_ago,11-12-2025,Match Box,Each,6.24
+SPI Report 10-12-2026,current,10-12-2026,LPG 11.67 kg Cylinder,Each,5619.54
+SPI Report 10-12-2026,previous,03-12-2026,LPG 11.67 kg Cylinder,Each,5511.36
+SPI Report 10-12-2026,year_ago,11-12-2025,LPG 11.67 kg Cylinder,Each,3471.28
+SPI Report 10-12-2026,current,10-12-2026,Salt Powdered (NATIONAL/SHAN) 800 gm Packet,Each,63.58
+SPI Report 10-12-2026,previous,03-12-2026,Salt Powdered (NATIONAL/SHAN) 800 gm Packet,Each,62.43
+SPI Report 10-12-2026,year_ago,11-12-2025,Salt Powdered (NATIONAL/SHAN) 800 gm Packet,Each,67.83
+SPI Report 10-12-2026,current,10-12-2026,Bananas (Kela) Local,1 Dozen,127.76
+SPI Report 10-12-2026,previous,03-12-2026,Bananas (Kela) Local,1 Dozen,126.07
+SPI Report 10-12-2026,year_ago,11-12-2025,Bananas (Kela) Local,1 Dozen,129.94
+SPI Report 10-12-2026,current,10-12-2026,Wheat Flour Bag,20 Kg,3314.63
+SPI Report 10-12-2026,previous,03-12-2026,Wheat Flour Bag,20 Kg,3271.33
+SPI Report 10-12-2026,year_ago,11-12-2025,Wheat Flour Bag,20 Kg,2202.31
+SPI Report 10-12-2026,current,10-12-2026,Garlic (Lehsun),1 Kg,434.34
+SPI Report 10-12-2026,previous,03-12-2026,Garlic (Lehsun),1 Kg,429.42
+SPI Report 10-12-2026,year_ago,11-12-2025,Garlic (Lehsun),1 Kg,424.87
+SPI Report 10-12-2026,current,10-12-2026,Petrol Super,Per Litre,317.10
+SPI Report 10-12-2026,previous,03-12-2026,Petrol Super,Per Litre,314.11
+SPI Report 10-12-2026,year_ago,11-12-2025,Petrol Super,Per Litre,265.19
+SPI Report 10-12-2026,current,10-12-2026,Vegetable Ghee DALDA/HABIB 2.5 kg Tin,Each,1612.09
+SPI Report 10-12-2026,previous,03-12-2026,Vegetable Ghee DALDA/HABIB 2.5 kg Tin,Each,1602.98
+SPI Report 10-12-2026,year_ago,11-12-2025,Vegetable Ghee DALDA/HABIB 2.5 kg Tin,Each,1523.63
+SPI Report 10-12-2026,current,10-12-2026,"Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",Each,3148.04
+SPI Report 10-12-2026,previous,03-12-2026,"Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",Each,3131.41
+SPI Report 10-12-2026,year_ago,11-12-2025,"Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",Each,3017.85
+SPI Report 10-12-2026,current,10-12-2026,Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,Each,629.04
+SPI Report 10-12-2026,previous,03-12-2026,Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,Each,625.77
+SPI Report 10-12-2026,year_ago,11-12-2025,Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,Each,588.66
+SPI Report 10-12-2026,current,10-12-2026,Pulse Mash (Washed),1 Kg,476.37
+SPI Report 10-12-2026,previous,03-12-2026,Pulse Mash (Washed),1 Kg,473.97
+SPI Report 10-12-2026,year_ago,11-12-2025,Pulse Mash (Washed),1 Kg,440.30
+SPI Report 10-12-2026,current,10-12-2026,Firewood Whole,40 Kg,1579.13
+SPI Report 10-12-2026,previous,03-12-2026,Firewood Whole,40 Kg,1573.38
+SPI Report 10-12-2026,year_ago,11-12-2025,Firewood Whole,40 Kg,1432.18
+SPI Report 10-12-2026,current,10-12-2026,Tea Prepared Ordinary,Per Cup,67.42
+SPI Report 10-12-2026,previous,03-12-2026,Tea Prepared Ordinary,Per Cup,67.33
+SPI Report 10-12-2026,year_ago,11-12-2025,Tea Prepared Ordinary,Per Cup,63.00
+SPI Report 10-12-2026,current,10-12-2026,Curd (Dahi) Loose,1 Kg,259.84
+SPI Report 10-12-2026,previous,03-12-2026,Curd (Dahi) Loose,1 Kg,259.63
+SPI Report 10-12-2026,year_ago,11-12-2025,Curd (Dahi) Loose,1 Kg,238.55
+SPI Report 10-12-2026,current,10-12-2026,Mustard Oil (Average Quality),1 Kg,572.55
+SPI Report 10-12-2026,previous,03-12-2026,Mustard Oil (Average Quality),1 Kg,572.41
+SPI Report 10-12-2026,year_ago,11-12-2025,Mustard Oil (Average Quality),1 Kg,539.95
+SPI Report 10-12-2026,current,10-12-2026,Tomatoes,1 Kg,94.33
+SPI Report 10-12-2026,previous,03-12-2026,Tomatoes,1 Kg,110.31
+SPI Report 10-12-2026,year_ago,11-12-2025,Tomatoes,1 Kg,79.95
+SPI Report 10-12-2026,current,10-12-2026,Chicken Farm Broiler (Live),1 Kg,417.57
+SPI Report 10-12-2026,previous,03-12-2026,Chicken Farm Broiler (Live),1 Kg,454.07
+SPI Report 10-12-2026,year_ago,11-12-2025,Chicken Farm Broiler (Live),1 Kg,363.21
+SPI Report 10-12-2026,current,10-12-2026,Onions,1 Kg,111.44
+SPI Report 10-12-2026,previous,03-12-2026,Onions,1 Kg,119.61
+SPI Report 10-12-2026,year_ago,11-12-2025,Onions,1 Kg,102.32
+SPI Report 10-12-2026,current,10-12-2026,Sugar Refined,1 Kg,136.03
+SPI Report 10-12-2026,previous,03-12-2026,Sugar Refined,1 Kg,138.85
+SPI Report 10-12-2026,year_ago,11-12-2025,Sugar Refined,1 Kg,174.68
+SPI Report 10-12-2026,current,10-12-2026,Hi-Speed Diesel,Per Litre,337.20
+SPI Report 10-12-2026,previous,03-12-2026,Hi-Speed Diesel,Per Litre,342.23
+SPI Report 10-12-2026,year_ago,11-12-2025,Hi-Speed Diesel,Per Litre,281.42
+SPI Report 10-12-2026,current,10-12-2026,Potatoes,1 Kg,62.49
+SPI Report 10-12-2026,previous,03-12-2026,Potatoes,1 Kg,63.25
+SPI Report 10-12-2026,year_ago,11-12-2025,Potatoes,1 Kg,69.15
+SPI Report 10-12-2026,current,10-12-2026,Rice Basmati Broken (Average Quality),1 Kg,216.13
+SPI Report 10-12-2026,previous,03-12-2026,Rice Basmati Broken (Average Quality),1 Kg,217.64
+SPI Report 10-12-2026,year_ago,11-12-2025,Rice Basmati Broken (Average Quality),1 Kg,214.81
+SPI Report 10-12-2026,current,10-12-2026,Gur (Average Quality),1 Kg,224.85
+SPI Report 10-12-2026,previous,03-12-2026,Gur (Average Quality),1 Kg,225.97
+SPI Report 10-12-2026,year_ago,11-12-2025,Gur (Average Quality),1 Kg,237.74
+SPI Report 10-12-2026,current,10-12-2026,Pulse Moong (Washed),1 Kg,349.25
+SPI Report 10-12-2026,previous,03-12-2026,Pulse Moong (Washed),1 Kg,350.07
+SPI Report 10-12-2026,year_ago,11-12-2025,Pulse Moong (Washed),1 Kg,380.80
+SPI Report 10-12-2026,current,10-12-2026,Pulse Masoor (Washed),1 Kg,267.35
+SPI Report 10-12-2026,previous,03-12-2026,Pulse Masoor (Washed),1 Kg,267.62
+SPI Report 10-12-2026,year_ago,11-12-2025,Pulse Masoor (Washed),1 Kg,285.38
+SPI Report 10-12-2026,current,10-12-2026,Pulse Gram,1 Kg,302.66
+SPI Report 10-12-2026,previous,03-12-2026,Pulse Gram,1 Kg,302.79
+SPI Report 10-12-2026,year_ago,11-12-2025,Pulse Gram,1 Kg,270.32
+SPI Report 10-12-2026,current,10-12-2026,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,154.40
+SPI Report 10-12-2026,previous,03-12-2026,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,154.40
+SPI Report 10-12-2026,year_ago,11-12-2025,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,156.75
+SPI Report 10-12-2026,current,10-12-2026,Bread plain (Small Size),Each,125.47
+SPI Report 10-12-2026,previous,03-12-2026,Bread plain (Small Size),Each,125.47
+SPI Report 10-12-2026,year_ago,11-12-2025,Bread plain (Small Size),Each,111.36
+SPI Report 10-12-2026,current,10-12-2026,Beef with Bone (Average Quality),1 Kg,1285.66
+SPI Report 10-12-2026,previous,03-12-2026,Beef with Bone (Average Quality),1 Kg,1285.66
+SPI Report 10-12-2026,year_ago,11-12-2025,Beef with Bone (Average Quality),1 Kg,1157.64
+SPI Report 10-12-2026,current,10-12-2026,Mutton (Average Quality),1 Kg,2407.54
+SPI Report 10-12-2026,previous,03-12-2026,Mutton (Average Quality),1 Kg,2407.54
+SPI Report 10-12-2026,year_ago,11-12-2025,Mutton (Average Quality),1 Kg,2100.99
+SPI Report 10-12-2026,current,10-12-2026,Milk fresh (Un-boiled),1 Ltr,221.11
+SPI Report 10-12-2026,previous,03-12-2026,Milk fresh (Un-boiled),1 Ltr,221.11
+SPI Report 10-12-2026,year_ago,11-12-2025,Milk fresh (Un-boiled),1 Ltr,202.96
+SPI Report 10-12-2026,current,10-12-2026,Powdered Milk NIDO 390 gm Polybag,Each,1127.03
+SPI Report 10-12-2026,previous,03-12-2026,Powdered Milk NIDO 390 gm Polybag,Each,1127.03
+SPI Report 10-12-2026,year_ago,11-12-2025,Powdered Milk NIDO 390 gm Polybag,Each,1132.84
+SPI Report 10-12-2026,current,10-12-2026,Chilies Powder NATIONAL 200 gm Packet,Each,372.39
+SPI Report 10-12-2026,previous,03-12-2026,Chilies Powder NATIONAL 200 gm Packet,Each,372.39
+SPI Report 10-12-2026,year_ago,11-12-2025,Chilies Powder NATIONAL 200 gm Packet,Each,322.29
+SPI Report 10-12-2026,current,10-12-2026,Tea Lipton Yellow Label 190 gm Packet,Each,465.35
+SPI Report 10-12-2026,previous,03-12-2026,Tea Lipton Yellow Label 190 gm Packet,Each,465.35
+SPI Report 10-12-2026,year_ago,11-12-2025,Tea Lipton Yellow Label 190 gm Packet,Each,447.06
+SPI Report 10-12-2026,current,10-12-2026,Cooked Beef at Average Hotel,Per Plate,325.93
+SPI Report 10-12-2026,previous,03-12-2026,Cooked Beef at Average Hotel,Per Plate,325.93
+SPI Report 10-12-2026,year_ago,11-12-2025,Cooked Beef at Average Hotel,Per Plate,315.49
+SPI Report 10-12-2026,current,10-12-2026,Cooked Daal at Average Hotel,Per Plate,179.20
+SPI Report 10-12-2026,previous,03-12-2026,Cooked Daal at Average Hotel,Per Plate,179.20
+SPI Report 10-12-2026,year_ago,11-12-2025,Cooked Daal at Average Hotel,Per Plate,167.79
+SPI Report 10-12-2026,current,10-12-2026,Cigarettes Capstan 20'S Packet,Each,253.27
+SPI Report 10-12-2026,previous,03-12-2026,Cigarettes Capstan 20'S Packet,Each,253.27
+SPI Report 10-12-2026,year_ago,11-12-2025,Cigarettes Capstan 20'S Packet,Each,244.43
+SPI Report 10-12-2026,current,10-12-2026,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,691.45
+SPI Report 10-12-2026,previous,03-12-2026,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,691.45
+SPI Report 10-12-2026,year_ago,11-12-2025,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,660.47
+SPI Report 10-12-2026,current,10-12-2026,Shirting (Average Quality),1 mtr,563.89
+SPI Report 10-12-2026,previous,03-12-2026,Shirting (Average Quality),1 mtr,563.89
+SPI Report 10-12-2026,year_ago,11-12-2025,Shirting (Average Quality),1 mtr,506.60
+SPI Report 10-12-2026,current,10-12-2026,Lawn Printed Gul Ahmed/Al Karam,1 mtr,682.96
+SPI Report 10-12-2026,previous,03-12-2026,Lawn Printed Gul Ahmed/Al Karam,1 mtr,682.96
+SPI Report 10-12-2026,year_ago,11-12-2025,Lawn Printed Gul Ahmed/Al Karam,1 mtr,662.54
+SPI Report 10-12-2026,current,10-12-2026,Georgette (Average Quality),1 mtr,324.62
+SPI Report 10-12-2026,previous,03-12-2026,Georgette (Average Quality),1 mtr,324.62
+SPI Report 10-12-2026,year_ago,11-12-2025,Georgette (Average Quality),1 mtr,306.83
+SPI Report 10-12-2026,current,10-12-2026,Gents Sandal Bata,Pair,2499.00
+SPI Report 10-12-2026,previous,03-12-2026,Gents Sandal Bata,Pair,2499.00
+SPI Report 10-12-2026,year_ago,11-12-2025,Gents Sandal Bata,Pair,2499.00
+SPI Report 10-12-2026,current,10-12-2026,Gents Sponge Chappal Bata,Pair,699.00
+SPI Report 10-12-2026,previous,03-12-2026,Gents Sponge Chappal Bata,Pair,699.00
+SPI Report 10-12-2026,year_ago,11-12-2025,Gents Sponge Chappal Bata,Pair,599.00
+SPI Report 10-12-2026,current,10-12-2026,Ladies Sandal Bata,Pair,1499.00
+SPI Report 10-12-2026,previous,03-12-2026,Ladies Sandal Bata,Pair,1499.00
+SPI Report 10-12-2026,year_ago,11-12-2025,Ladies Sandal Bata,Pair,1399.00
+SPI Report 10-12-2026,current,10-12-2026,Electricity Charges for Q1,Per Unit,7.76
+SPI Report 10-12-2026,previous,03-12-2026,Electricity Charges for Q1,Per Unit,7.76
+SPI Report 10-12-2026,year_ago,11-12-2025,Electricity Charges for Q1,Per Unit,6.00
+SPI Report 10-12-2026,current,10-12-2026,Gas Charges upto 3.3719 MMBTU,MMBTU,2566.50
+SPI Report 10-12-2026,previous,03-12-2026,Gas Charges upto 3.3719 MMBTU,MMBTU,2566.50
+SPI Report 10-12-2026,year_ago,11-12-2025,Gas Charges upto 3.3719 MMBTU,MMBTU,2566.50
+SPI Report 10-12-2026,current,10-12-2026,Energy Saver Philips 14 Watt,Each,402.11
+SPI Report 10-12-2026,previous,03-12-2026,Energy Saver Philips 14 Watt,Each,402.11
+SPI Report 10-12-2026,year_ago,11-12-2025,Energy Saver Philips 14 Watt,Each,397.24
+SPI Report 10-12-2026,current,10-12-2026,Sufi Washing Soap 250 gm Cake,Each,145.33
+SPI Report 10-12-2026,previous,03-12-2026,Sufi Washing Soap 250 gm Cake,Each,145.33
+SPI Report 10-12-2026,year_ago,11-12-2025,Sufi Washing Soap 250 gm Cake,Each,133.51
+SPI Report 10-12-2026,current,10-12-2026,Telephone Call Charges,Per Minute,1.79
+SPI Report 10-12-2026,previous,03-12-2026,Telephone Call Charges,Per Minute,1.79
+SPI Report 10-12-2026,year_ago,11-12-2025,Telephone Call Charges,Per Minute,1.79
+SPI Report 10-12-2026,current,10-12-2026,Toilet Soap LIFEBUOY 115 gm,Each,133.27
+SPI Report 10-12-2026,previous,03-12-2026,Toilet Soap LIFEBUOY 115 gm,Each,133.27
+SPI Report 10-12-2026,year_ago,11-12-2025,Toilet Soap LIFEBUOY 115 gm,Each,115.66
+SPI Report 12-11-2026,current,12-11-2026,Tomatoes,1 Kg,217.18
+SPI Report 12-11-2026,previous,05-11-2026,Tomatoes,1 Kg,193.81
+SPI Report 12-11-2026,year_ago,13-11-2025,Tomatoes,1 Kg,121.37
+SPI Report 12-11-2026,current,12-11-2026,Eggs Hen (Farm),1 Dozen,272.89
+SPI Report 12-11-2026,previous,05-11-2026,Eggs Hen (Farm),1 Dozen,257.48
+SPI Report 12-11-2026,year_ago,13-11-2025,Eggs Hen (Farm),1 Dozen,355.73
+SPI Report 12-11-2026,current,12-11-2026,Potatoes,1 Kg,53.41
+SPI Report 12-11-2026,previous,05-11-2026,Potatoes,1 Kg,52.15
+SPI Report 12-11-2026,year_ago,13-11-2025,Potatoes,1 Kg,83.99
+SPI Report 12-11-2026,current,12-11-2026,Garlic (Lehsun),1 Kg,415.51
+SPI Report 12-11-2026,previous,05-11-2026,Garlic (Lehsun),1 Kg,408.31
+SPI Report 12-11-2026,year_ago,13-11-2025,Garlic (Lehsun),1 Kg,410.63
+SPI Report 12-11-2026,current,12-11-2026,Chicken Farm Broiler (Live),1 Kg,434.17
+SPI Report 12-11-2026,previous,05-11-2026,Chicken Farm Broiler (Live),1 Kg,428.53
+SPI Report 12-11-2026,year_ago,13-11-2025,Chicken Farm Broiler (Live),1 Kg,391.21
+SPI Report 12-11-2026,current,12-11-2026,Firewood Whole,40 Kg,1559.24
+SPI Report 12-11-2026,previous,05-11-2026,Firewood Whole,40 Kg,1542.26
+SPI Report 12-11-2026,year_ago,13-11-2025,Firewood Whole,40 Kg,1424.43
+SPI Report 12-11-2026,current,12-11-2026,Wheat Flour Bag,20 Kg,2968.92
+SPI Report 12-11-2026,previous,05-11-2026,Wheat Flour Bag,20 Kg,2941.34
+SPI Report 12-11-2026,year_ago,13-11-2025,Wheat Flour Bag,20 Kg,2180.74
+SPI Report 12-11-2026,current,12-11-2026,Pulse Masoor (Washed),1 Kg,270.10
+SPI Report 12-11-2026,previous,05-11-2026,Pulse Masoor (Washed),1 Kg,268.38
+SPI Report 12-11-2026,year_ago,13-11-2025,Pulse Masoor (Washed),1 Kg,291.09
+SPI Report 12-11-2026,current,12-11-2026,Beef with Bone (Average Quality),1 Kg,1285.66
+SPI Report 12-11-2026,previous,05-11-2026,Beef with Bone (Average Quality),1 Kg,1279.62
+SPI Report 12-11-2026,year_ago,13-11-2025,Beef with Bone (Average Quality),1 Kg,1155.16
+SPI Report 12-11-2026,current,12-11-2026,Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,Each,621.73
+SPI Report 12-11-2026,previous,05-11-2026,Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,Each,618.90
+SPI Report 12-11-2026,year_ago,13-11-2025,Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,Each,582.32
+SPI Report 12-11-2026,current,12-11-2026,Vegetable Ghee DALDA/HABIB 2.5 kg Tin,Each,1584.55
+SPI Report 12-11-2026,previous,05-11-2026,Vegetable Ghee DALDA/HABIB 2.5 kg Tin,Each,1578.69
+SPI Report 12-11-2026,year_ago,13-11-2025,Vegetable Ghee DALDA/HABIB 2.5 kg Tin,Each,1492.75
+SPI Report 12-11-2026,current,12-11-2026,LPG 11.67 kg Cylinder,Each,6517.08
+SPI Report 12-11-2026,previous,05-11-2026,LPG 11.67 kg Cylinder,Each,6497.89
+SPI Report 12-11-2026,year_ago,13-11-2025,LPG 11.67 kg Cylinder,Each,3083.59
+SPI Report 12-11-2026,current,12-11-2026,Rice Basmati Broken (Average Quality),1 Kg,216.11
+SPI Report 12-11-2026,previous,05-11-2026,Rice Basmati Broken (Average Quality),1 Kg,215.63
+SPI Report 12-11-2026,year_ago,13-11-2025,Rice Basmati Broken (Average Quality),1 Kg,215.98
+SPI Report 12-11-2026,current,12-11-2026,Mutton (Average Quality),1 Kg,2406.48
+SPI Report 12-11-2026,previous,05-11-2026,Mutton (Average Quality),1 Kg,2402.08
+SPI Report 12-11-2026,year_ago,13-11-2025,Mutton (Average Quality),1 Kg,2098.57
+SPI Report 12-11-2026,current,12-11-2026,"Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",Each,3101.17
+SPI Report 12-11-2026,previous,05-11-2026,"Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",Each,3095.81
+SPI Report 12-11-2026,year_ago,13-11-2025,"Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",Each,2931.76
+SPI Report 12-11-2026,current,12-11-2026,Cooked Beef at Average Hotel,Per Plate,324.44
+SPI Report 12-11-2026,previous,05-11-2026,Cooked Beef at Average Hotel,Per Plate,323.93
+SPI Report 12-11-2026,year_ago,13-11-2025,Cooked Beef at Average Hotel,Per Plate,315.49
+SPI Report 12-11-2026,current,12-11-2026,Mustard Oil (Average Quality),1 Kg,571.48
+SPI Report 12-11-2026,previous,05-11-2026,Mustard Oil (Average Quality),1 Kg,570.82
+SPI Report 12-11-2026,year_ago,13-11-2025,Mustard Oil (Average Quality),1 Kg,540.21
+SPI Report 12-11-2026,current,12-11-2026,Pulse Mash (Washed),1 Kg,472.50
+SPI Report 12-11-2026,previous,05-11-2026,Pulse Mash (Washed),1 Kg,472.20
+SPI Report 12-11-2026,year_ago,13-11-2025,Pulse Mash (Washed),1 Kg,443.34
+SPI Report 12-11-2026,current,12-11-2026,Tea Prepared Ordinary,Per Cup,66.98
+SPI Report 12-11-2026,previous,05-11-2026,Tea Prepared Ordinary,Per Cup,66.95
+SPI Report 12-11-2026,year_ago,13-11-2025,Tea Prepared Ordinary,Per Cup,62.28
+SPI Report 12-11-2026,current,12-11-2026,Petrol Super,Per Litre,337.22
+SPI Report 12-11-2026,previous,05-11-2026,Petrol Super,Per Litre,364.23
+SPI Report 12-11-2026,year_ago,13-11-2025,Petrol Super,Per Litre,267.15
+SPI Report 12-11-2026,current,12-11-2026,Hi-Speed Diesel,Per Litre,366.33
+SPI Report 12-11-2026,previous,05-11-2026,Hi-Speed Diesel,Per Litre,390.13
+SPI Report 12-11-2026,year_ago,13-11-2025,Hi-Speed Diesel,Per Litre,280.13
+SPI Report 12-11-2026,current,12-11-2026,Onions,1 Kg,184.99
+SPI Report 12-11-2026,previous,05-11-2026,Onions,1 Kg,188.18
+SPI Report 12-11-2026,year_ago,13-11-2025,Onions,1 Kg,154.58
+SPI Report 12-11-2026,current,12-11-2026,Bananas (Kela) Local,1 Dozen,124.80
+SPI Report 12-11-2026,previous,05-11-2026,Bananas (Kela) Local,1 Dozen,126.10
+SPI Report 12-11-2026,year_ago,13-11-2025,Bananas (Kela) Local,1 Dozen,129.13
+SPI Report 12-11-2026,current,12-11-2026,Gur (Average Quality),1 Kg,226.38
+SPI Report 12-11-2026,previous,05-11-2026,Gur (Average Quality),1 Kg,227.72
+SPI Report 12-11-2026,year_ago,13-11-2025,Gur (Average Quality),1 Kg,242.45
+SPI Report 12-11-2026,current,12-11-2026,Sugar Refined,1 Kg,139.95
+SPI Report 12-11-2026,previous,05-11-2026,Sugar Refined,1 Kg,140.55
+SPI Report 12-11-2026,year_ago,13-11-2025,Sugar Refined,1 Kg,185.47
+SPI Report 12-11-2026,current,12-11-2026,Powdered Milk NIDO 390 gm Polybag,Each,1131.69
+SPI Report 12-11-2026,previous,05-11-2026,Powdered Milk NIDO 390 gm Polybag,Each,1135.80
+SPI Report 12-11-2026,year_ago,13-11-2025,Powdered Milk NIDO 390 gm Polybag,Each,1118.45
+SPI Report 12-11-2026,current,12-11-2026,Pulse Moong (Washed),1 Kg,353.03
+SPI Report 12-11-2026,previous,05-11-2026,Pulse Moong (Washed),1 Kg,354.15
+SPI Report 12-11-2026,year_ago,13-11-2025,Pulse Moong (Washed),1 Kg,378.92
+SPI Report 12-11-2026,current,12-11-2026,Pulse Gram,1 Kg,300.24
+SPI Report 12-11-2026,previous,05-11-2026,Pulse Gram,1 Kg,300.49
+SPI Report 12-11-2026,year_ago,13-11-2025,Pulse Gram,1 Kg,281.13
+SPI Report 12-11-2026,current,12-11-2026,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,154.40
+SPI Report 12-11-2026,previous,05-11-2026,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,154.40
+SPI Report 12-11-2026,year_ago,13-11-2025,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,157.10
+SPI Report 12-11-2026,current,12-11-2026,Bread plain (Small Size),Each,124.41
+SPI Report 12-11-2026,previous,05-11-2026,Bread plain (Small Size),Each,124.41
+SPI Report 12-11-2026,year_ago,13-11-2025,Bread plain (Small Size),Each,110.73
+SPI Report 12-11-2026,current,12-11-2026,Milk fresh (Un-boiled),1 Ltr,221.05
+SPI Report 12-11-2026,previous,05-11-2026,Milk fresh (Un-boiled),1 Ltr,221.05
+SPI Report 12-11-2026,year_ago,13-11-2025,Milk fresh (Un-boiled),1 Ltr,202.93
+SPI Report 12-11-2026,current,12-11-2026,Curd (Dahi) Loose,1 Kg,259.30
+SPI Report 12-11-2026,previous,05-11-2026,Curd (Dahi) Loose,1 Kg,259.30
+SPI Report 12-11-2026,year_ago,13-11-2025,Curd (Dahi) Loose,1 Kg,238.55
+SPI Report 12-11-2026,current,12-11-2026,Salt Powdered (NATIONAL/SHAN) 800 gm Packet,Each,62.43
+SPI Report 12-11-2026,previous,05-11-2026,Salt Powdered (NATIONAL/SHAN) 800 gm Packet,Each,62.43
+SPI Report 12-11-2026,year_ago,13-11-2025,Salt Powdered (NATIONAL/SHAN) 800 gm Packet,Each,71.36
+SPI Report 12-11-2026,current,12-11-2026,Chilies Powder NATIONAL 200 gm Packet,Each,372.39
+SPI Report 12-11-2026,previous,05-11-2026,Chilies Powder NATIONAL 200 gm Packet,Each,372.39
+SPI Report 12-11-2026,year_ago,13-11-2025,Chilies Powder NATIONAL 200 gm Packet,Each,322.29
+SPI Report 12-11-2026,current,12-11-2026,Tea Lipton Yellow Label 190 gm Packet,Each,465.35
+SPI Report 12-11-2026,previous,05-11-2026,Tea Lipton Yellow Label 190 gm Packet,Each,465.35
+SPI Report 12-11-2026,year_ago,13-11-2025,Tea Lipton Yellow Label 190 gm Packet,Each,447.06
+SPI Report 12-11-2026,current,12-11-2026,Cooked Daal at Average Hotel,Per Plate,178.73
+SPI Report 12-11-2026,previous,05-11-2026,Cooked Daal at Average Hotel,Per Plate,178.73
+SPI Report 12-11-2026,year_ago,13-11-2025,Cooked Daal at Average Hotel,Per Plate,167.79
+SPI Report 12-11-2026,current,12-11-2026,Cigarettes Capstan 20'S Packet,Each,253.27
+SPI Report 12-11-2026,previous,05-11-2026,Cigarettes Capstan 20'S Packet,Each,253.27
+SPI Report 12-11-2026,year_ago,13-11-2025,Cigarettes Capstan 20'S Packet,Each,243.20
+SPI Report 12-11-2026,current,12-11-2026,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,691.45
+SPI Report 12-11-2026,previous,05-11-2026,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,691.45
+SPI Report 12-11-2026,year_ago,13-11-2025,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,660.47
+SPI Report 12-11-2026,current,12-11-2026,Shirting (Average Quality),1 mtr,559.63
+SPI Report 12-11-2026,previous,05-11-2026,Shirting (Average Quality),1 mtr,559.63
+SPI Report 12-11-2026,year_ago,13-11-2025,Shirting (Average Quality),1 mtr,504.81
+SPI Report 12-11-2026,current,12-11-2026,Lawn Printed Gul Ahmed/Al Karam,1 mtr,682.96
+SPI Report 12-11-2026,previous,05-11-2026,Lawn Printed Gul Ahmed/Al Karam,1 mtr,682.96
+SPI Report 12-11-2026,year_ago,13-11-2025,Lawn Printed Gul Ahmed/Al Karam,1 mtr,662.54
+SPI Report 12-11-2026,current,12-11-2026,Georgette (Average Quality),1 mtr,320.14
+SPI Report 12-11-2026,previous,05-11-2026,Georgette (Average Quality),1 mtr,320.14
+SPI Report 12-11-2026,year_ago,13-11-2025,Georgette (Average Quality),1 mtr,304.40
+SPI Report 12-11-2026,current,12-11-2026,Gents Sandal Bata,Pair,2499.00
+SPI Report 12-11-2026,previous,05-11-2026,Gents Sandal Bata,Pair,2499.00
+SPI Report 12-11-2026,year_ago,13-11-2025,Gents Sandal Bata,Pair,2499.00
+SPI Report 12-11-2026,current,12-11-2026,Gents Sponge Chappal Bata,Pair,699.00
+SPI Report 12-11-2026,previous,05-11-2026,Gents Sponge Chappal Bata,Pair,699.00
+SPI Report 12-11-2026,year_ago,13-11-2025,Gents Sponge Chappal Bata,Pair,599.00
+SPI Report 12-11-2026,current,12-11-2026,Ladies Sandal Bata,Pair,1499.00
+SPI Report 12-11-2026,previous,05-11-2026,Ladies Sandal Bata,Pair,1499.00
+SPI Report 12-11-2026,year_ago,13-11-2025,Ladies Sandal Bata,Pair,1399.00
+SPI Report 12-11-2026,current,12-11-2026,Electricity Charges for Q1,Per Unit,7.36
+SPI Report 12-11-2026,previous,05-11-2026,Electricity Charges for Q1,Per Unit,7.36
+SPI Report 12-11-2026,year_ago,13-11-2025,Electricity Charges for Q1,Per Unit,4.83
+SPI Report 12-11-2026,current,12-11-2026,Gas Charges for Q1,MMBTU,2566.50
+SPI Report 12-11-2026,previous,05-11-2026,Gas Charges for Q1,MMBTU,2566.50
+SPI Report 12-11-2026,year_ago,13-11-2025,Gas Charges for Q1,MMBTU,2566.50
+SPI Report 12-11-2026,current,12-11-2026,Energy Saver Philips 14 Watt,Each,402.11
+SPI Report 12-11-2026,previous,05-11-2026,Energy Saver Philips 14 Watt,Each,402.11
+SPI Report 12-11-2026,year_ago,13-11-2025,Energy Saver Philips 14 Watt,Each,397.24
+SPI Report 12-11-2026,current,12-11-2026,Sufi Washing Soap 250 gm Cake,Each,144.42
+SPI Report 12-11-2026,previous,05-11-2026,Sufi Washing Soap 250 gm Cake,Each,144.42
+SPI Report 12-11-2026,year_ago,13-11-2025,Sufi Washing Soap 250 gm Cake,Each,133.24
+SPI Report 12-11-2026,current,12-11-2026,Match Box,Each,6.32
+SPI Report 12-11-2026,previous,05-11-2026,Match Box,Each,6.32
+SPI Report 12-11-2026,year_ago,13-11-2025,Match Box,Each,6.24
+SPI Report 12-11-2026,current,12-11-2026,Telephone Call Charges,Per Minute,1.79
+SPI Report 12-11-2026,previous,05-11-2026,Telephone Call Charges,Per Minute,1.79
+SPI Report 12-11-2026,year_ago,13-11-2025,Telephone Call Charges,Per Minute,1.79
+SPI Report 12-11-2026,current,12-11-2026,Toilet Soap LIFEBUOY 115 gm,Each,133.27
+SPI Report 12-11-2026,previous,05-11-2026,Toilet Soap LIFEBUOY 115 gm,Each,133.27
+SPI Report 12-11-2026,year_ago,13-11-2025,Toilet Soap LIFEBUOY 115 gm,Each,115.66
+SPI Report 19-11-2026,current,19-11-2026,Eggs Hen (Farm),1 Dozen,297.01
+SPI Report 19-11-2026,previous,12-11-2026,Eggs Hen (Farm),1 Dozen,272.89
+SPI Report 19-11-2026,year_ago,20-11-2025,Eggs Hen (Farm),1 Dozen,354.01
+SPI Report 19-11-2026,current,19-11-2026,Potatoes,1 Kg,57.72
+SPI Report 19-11-2026,previous,12-11-2026,Potatoes,1 Kg,53.41
+SPI Report 19-11-2026,year_ago,20-11-2025,Potatoes,1 Kg,79.21
+SPI Report 19-11-2026,current,19-11-2026,Wheat Flour Bag,20 Kg,3100.19
+SPI Report 19-11-2026,previous,12-11-2026,Wheat Flour Bag,20 Kg,2968.92
+SPI Report 19-11-2026,year_ago,20-11-2025,Wheat Flour Bag,20 Kg,2149.93
+SPI Report 19-11-2026,current,19-11-2026,Chicken Farm Broiler (Live),1 Kg,447.23
+SPI Report 19-11-2026,previous,12-11-2026,Chicken Farm Broiler (Live),1 Kg,434.17
+SPI Report 19-11-2026,year_ago,20-11-2025,Chicken Farm Broiler (Live),1 Kg,359.65
+SPI Report 19-11-2026,current,19-11-2026,Bananas (Kela) Local,1 Dozen,126.97
+SPI Report 19-11-2026,previous,12-11-2026,Bananas (Kela) Local,1 Dozen,124.80
+SPI Report 19-11-2026,year_ago,20-11-2025,Bananas (Kela) Local,1 Dozen,130.06
+SPI Report 19-11-2026,current,19-11-2026,Georgette (Average Quality),1 mtr,324.62
+SPI Report 19-11-2026,previous,12-11-2026,Georgette (Average Quality),1 mtr,320.14
+SPI Report 19-11-2026,year_ago,20-11-2025,Georgette (Average Quality),1 mtr,306.83
+SPI Report 19-11-2026,current,19-11-2026,Shirting (Average Quality),1 mtr,563.89
+SPI Report 19-11-2026,previous,12-11-2026,Shirting (Average Quality),1 mtr,559.63
+SPI Report 19-11-2026,year_ago,20-11-2025,Shirting (Average Quality),1 mtr,506.07
+SPI Report 19-11-2026,current,19-11-2026,Garlic (Lehsun),1 Kg,418.07
+SPI Report 19-11-2026,previous,12-11-2026,Garlic (Lehsun),1 Kg,415.51
+SPI Report 19-11-2026,year_ago,20-11-2025,Garlic (Lehsun),1 Kg,421.36
+SPI Report 19-11-2026,current,19-11-2026,Vegetable Ghee DALDA/HABIB 2.5 kg Tin,Each,1593.12
+SPI Report 19-11-2026,previous,12-11-2026,Vegetable Ghee DALDA/HABIB 2.5 kg Tin,Each,1584.55
+SPI Report 19-11-2026,year_ago,20-11-2025,Vegetable Ghee DALDA/HABIB 2.5 kg Tin,Each,1492.75
+SPI Report 19-11-2026,current,19-11-2026,Cooked Beef at Average Hotel,Per Plate,325.93
+SPI Report 19-11-2026,previous,12-11-2026,Cooked Beef at Average Hotel,Per Plate,324.44
+SPI Report 19-11-2026,year_ago,20-11-2025,Cooked Beef at Average Hotel,Per Plate,315.49
+SPI Report 19-11-2026,current,19-11-2026,Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,Each,624.51
+SPI Report 19-11-2026,previous,12-11-2026,Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,Each,621.73
+SPI Report 19-11-2026,year_ago,20-11-2025,Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,Each,583.54
+SPI Report 19-11-2026,current,19-11-2026,Firewood Whole,40 Kg,1564.47
+SPI Report 19-11-2026,previous,12-11-2026,Firewood Whole,40 Kg,1559.24
+SPI Report 19-11-2026,year_ago,20-11-2025,Firewood Whole,40 Kg,1428.07
+SPI Report 19-11-2026,current,19-11-2026,Tea Prepared Ordinary,Per Cup,67.18
+SPI Report 19-11-2026,previous,12-11-2026,Tea Prepared Ordinary,Per Cup,66.98
+SPI Report 19-11-2026,year_ago,20-11-2025,Tea Prepared Ordinary,Per Cup,62.65
+SPI Report 19-11-2026,current,19-11-2026,Cooked Daal at Average Hotel,Per Plate,179.16
+SPI Report 19-11-2026,previous,12-11-2026,Cooked Daal at Average Hotel,Per Plate,178.73
+SPI Report 19-11-2026,year_ago,20-11-2025,Cooked Daal at Average Hotel,Per Plate,167.79
+SPI Report 19-11-2026,current,19-11-2026,Pulse Mash (Washed),1 Kg,473.62
+SPI Report 19-11-2026,previous,12-11-2026,Pulse Mash (Washed),1 Kg,472.50
+SPI Report 19-11-2026,year_ago,20-11-2025,Pulse Mash (Washed),1 Kg,442.66
+SPI Report 19-11-2026,current,19-11-2026,Rice Basmati Broken (Average Quality),1 Kg,216.53
+SPI Report 19-11-2026,previous,12-11-2026,Rice Basmati Broken (Average Quality),1 Kg,216.11
+SPI Report 19-11-2026,year_ago,20-11-2025,Rice Basmati Broken (Average Quality),1 Kg,215.78
+SPI Report 19-11-2026,current,19-11-2026,"Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",Each,3103.58
+SPI Report 19-11-2026,previous,12-11-2026,"Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",Each,3101.17
+SPI Report 19-11-2026,year_ago,20-11-2025,"Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",Each,2932.01
+SPI Report 19-11-2026,current,19-11-2026,Pulse Masoor (Washed),1 Kg,270.26
+SPI Report 19-11-2026,previous,12-11-2026,Pulse Masoor (Washed),1 Kg,270.10
+SPI Report 19-11-2026,year_ago,20-11-2025,Pulse Masoor (Washed),1 Kg,290.28
+SPI Report 19-11-2026,current,19-11-2026,Mustard Oil (Average Quality),1 Kg,571.84
+SPI Report 19-11-2026,previous,12-11-2026,Mustard Oil (Average Quality),1 Kg,571.48
+SPI Report 19-11-2026,year_ago,20-11-2025,Mustard Oil (Average Quality),1 Kg,540.89
+SPI Report 19-11-2026,current,19-11-2026,Curd (Dahi) Loose,1 Kg,259.42
+SPI Report 19-11-2026,previous,12-11-2026,Curd (Dahi) Loose,1 Kg,259.30
+SPI Report 19-11-2026,year_ago,20-11-2025,Curd (Dahi) Loose,1 Kg,238.55
+SPI Report 19-11-2026,current,19-11-2026,Pulse Gram,1 Kg,300.36
+SPI Report 19-11-2026,previous,12-11-2026,Pulse Gram,1 Kg,300.24
+SPI Report 19-11-2026,year_ago,20-11-2025,Pulse Gram,1 Kg,278.86
+SPI Report 19-11-2026,current,19-11-2026,Mutton (Average Quality),1 Kg,2407.54
+SPI Report 19-11-2026,previous,12-11-2026,Mutton (Average Quality),1 Kg,2406.48
+SPI Report 19-11-2026,year_ago,20-11-2025,Mutton (Average Quality),1 Kg,2100.83
+SPI Report 19-11-2026,current,19-11-2026,Milk fresh (Un-boiled),1 Ltr,221.11
+SPI Report 19-11-2026,previous,12-11-2026,Milk fresh (Un-boiled),1 Ltr,221.05
+SPI Report 19-11-2026,year_ago,20-11-2025,Milk fresh (Un-boiled),1 Ltr,202.93
+SPI Report 19-11-2026,current,19-11-2026,Tomatoes,1 Kg,150.84
+SPI Report 19-11-2026,previous,12-11-2026,Tomatoes,1 Kg,217.18
+SPI Report 19-11-2026,year_ago,20-11-2025,Tomatoes,1 Kg,190.59
+SPI Report 19-11-2026,current,19-11-2026,Onions,1 Kg,168.02
+SPI Report 19-11-2026,previous,12-11-2026,Onions,1 Kg,184.99
+SPI Report 19-11-2026,year_ago,20-11-2025,Onions,1 Kg,135.45
+SPI Report 19-11-2026,current,19-11-2026,LPG 11.67 kg Cylinder,Each,6095.87
+SPI Report 19-11-2026,previous,12-11-2026,LPG 11.67 kg Cylinder,Each,6517.08
+SPI Report 19-11-2026,year_ago,20-11-2025,LPG 11.67 kg Cylinder,Each,3242.61
+SPI Report 19-11-2026,current,19-11-2026,Petrol Super,Per Litre,324.18
+SPI Report 19-11-2026,previous,12-11-2026,Petrol Super,Per Litre,337.22
+SPI Report 19-11-2026,year_ago,20-11-2025,Petrol Super,Per Litre,267.15
+SPI Report 19-11-2026,current,19-11-2026,Hi-Speed Diesel,Per Litre,357.30
+SPI Report 19-11-2026,previous,12-11-2026,Hi-Speed Diesel,Per Litre,366.33
+SPI Report 19-11-2026,year_ago,20-11-2025,Hi-Speed Diesel,Per Litre,286.20
+SPI Report 19-11-2026,current,19-11-2026,Pulse Moong (Washed),1 Kg,351.13
+SPI Report 19-11-2026,previous,12-11-2026,Pulse Moong (Washed),1 Kg,353.03
+SPI Report 19-11-2026,year_ago,20-11-2025,Pulse Moong (Washed),1 Kg,372.80
+SPI Report 19-11-2026,current,19-11-2026,Gur (Average Quality),1 Kg,226.20
+SPI Report 19-11-2026,previous,12-11-2026,Gur (Average Quality),1 Kg,226.38
+SPI Report 19-11-2026,year_ago,20-11-2025,Gur (Average Quality),1 Kg,241.98
+SPI Report 19-11-2026,current,19-11-2026,Sugar Refined,1 Kg,139.85
+SPI Report 19-11-2026,previous,12-11-2026,Sugar Refined,1 Kg,139.95
+SPI Report 19-11-2026,year_ago,20-11-2025,Sugar Refined,1 Kg,189.61
+SPI Report 19-11-2026,current,19-11-2026,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,154.40
+SPI Report 19-11-2026,previous,12-11-2026,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,154.40
+SPI Report 19-11-2026,year_ago,20-11-2025,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,156.75
+SPI Report 19-11-2026,current,19-11-2026,Bread plain (Small Size),Each,124.41
+SPI Report 19-11-2026,previous,12-11-2026,Bread plain (Small Size),Each,124.41
+SPI Report 19-11-2026,year_ago,20-11-2025,Bread plain (Small Size),Each,110.73
+SPI Report 19-11-2026,current,19-11-2026,Beef with Bone (Average Quality),1 Kg,1285.66
+SPI Report 19-11-2026,previous,12-11-2026,Beef with Bone (Average Quality),1 Kg,1285.66
+SPI Report 19-11-2026,year_ago,20-11-2025,Beef with Bone (Average Quality),1 Kg,1157.17
+SPI Report 19-11-2026,current,19-11-2026,Powdered Milk NIDO 390 gm Polybag,Each,1131.69
+SPI Report 19-11-2026,previous,12-11-2026,Powdered Milk NIDO 390 gm Polybag,Each,1131.69
+SPI Report 19-11-2026,year_ago,20-11-2025,Powdered Milk NIDO 390 gm Polybag,Each,1119.52
+SPI Report 19-11-2026,current,19-11-2026,Salt Powdered (NATIONAL/SHAN) 800 gm Packet,Each,62.43
+SPI Report 19-11-2026,previous,12-11-2026,Salt Powdered (NATIONAL/SHAN) 800 gm Packet,Each,62.43
+SPI Report 19-11-2026,year_ago,20-11-2025,Salt Powdered (NATIONAL/SHAN) 800 gm Packet,Each,70.17
+SPI Report 19-11-2026,current,19-11-2026,Chilies Powder NATIONAL 200 gm Packet,Each,372.39
+SPI Report 19-11-2026,previous,12-11-2026,Chilies Powder NATIONAL 200 gm Packet,Each,372.39
+SPI Report 19-11-2026,year_ago,20-11-2025,Chilies Powder NATIONAL 200 gm Packet,Each,322.29
+SPI Report 19-11-2026,current,19-11-2026,Tea Lipton Yellow Label 190 gm Packet,Each,465.35
+SPI Report 19-11-2026,previous,12-11-2026,Tea Lipton Yellow Label 190 gm Packet,Each,465.35
+SPI Report 19-11-2026,year_ago,20-11-2025,Tea Lipton Yellow Label 190 gm Packet,Each,447.06
+SPI Report 19-11-2026,current,19-11-2026,Cigarettes Capstan 20'S Packet,Each,253.27
+SPI Report 19-11-2026,previous,12-11-2026,Cigarettes Capstan 20'S Packet,Each,253.27
+SPI Report 19-11-2026,year_ago,20-11-2025,Cigarettes Capstan 20'S Packet,Each,243.20
+SPI Report 19-11-2026,current,19-11-2026,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,691.45
+SPI Report 19-11-2026,previous,12-11-2026,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,691.45
+SPI Report 19-11-2026,year_ago,20-11-2025,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,660.47
+SPI Report 19-11-2026,current,19-11-2026,Lawn Printed Gul Ahmed/Al Karam,1 mtr,682.96
+SPI Report 19-11-2026,previous,12-11-2026,Lawn Printed Gul Ahmed/Al Karam,1 mtr,682.96
+SPI Report 19-11-2026,year_ago,20-11-2025,Lawn Printed Gul Ahmed/Al Karam,1 mtr,662.54
+SPI Report 19-11-2026,current,19-11-2026,Gents Sandal Bata,Pair,2499.00
+SPI Report 19-11-2026,previous,12-11-2026,Gents Sandal Bata,Pair,2499.00
+SPI Report 19-11-2026,year_ago,20-11-2025,Gents Sandal Bata,Pair,2499.00
+SPI Report 19-11-2026,current,19-11-2026,Gents Sponge Chappal Bata,Pair,699.00
+SPI Report 19-11-2026,previous,12-11-2026,Gents Sponge Chappal Bata,Pair,699.00
+SPI Report 19-11-2026,year_ago,20-11-2025,Gents Sponge Chappal Bata,Pair,599.00
+SPI Report 19-11-2026,current,19-11-2026,Ladies Sandal Bata,Pair,1499.00
+SPI Report 19-11-2026,previous,12-11-2026,Ladies Sandal Bata,Pair,1499.00
+SPI Report 19-11-2026,year_ago,20-11-2025,Ladies Sandal Bata,Pair,1399.00
+SPI Report 19-11-2026,current,19-11-2026,Electricity Charges for Q1,Per Unit,7.36
+SPI Report 19-11-2026,previous,12-11-2026,Electricity Charges for Q1,Per Unit,7.36
+SPI Report 19-11-2026,year_ago,20-11-2025,Electricity Charges for Q1,Per Unit,5.40
+SPI Report 19-11-2026,current,19-11-2026,Gas Charges for Q1,MMBTU,2566.50
+SPI Report 19-11-2026,previous,12-11-2026,Gas Charges for Q1,MMBTU,2566.50
+SPI Report 19-11-2026,year_ago,20-11-2025,Gas Charges for Q1,MMBTU,2566.50
+SPI Report 19-11-2026,current,19-11-2026,Energy Saver Philips 14 Watt,Each,402.11
+SPI Report 19-11-2026,previous,12-11-2026,Energy Saver Philips 14 Watt,Each,402.11
+SPI Report 19-11-2026,year_ago,20-11-2025,Energy Saver Philips 14 Watt,Each,397.24
+SPI Report 19-11-2026,current,19-11-2026,Sufi Washing Soap 250 gm Cake,Each,144.42
+SPI Report 19-11-2026,previous,12-11-2026,Sufi Washing Soap 250 gm Cake,Each,144.42
+SPI Report 19-11-2026,year_ago,20-11-2025,Sufi Washing Soap 250 gm Cake,Each,133.24
+SPI Report 19-11-2026,current,19-11-2026,Match Box,Each,6.32
+SPI Report 19-11-2026,previous,12-11-2026,Match Box,Each,6.32
+SPI Report 19-11-2026,year_ago,20-11-2025,Match Box,Each,6.24
+SPI Report 19-11-2026,current,19-11-2026,Telephone Call Charges,Per Minute,1.79
+SPI Report 19-11-2026,previous,12-11-2026,Telephone Call Charges,Per Minute,1.79
+SPI Report 19-11-2026,year_ago,20-11-2025,Telephone Call Charges,Per Minute,1.79
+SPI Report 19-11-2026,current,19-11-2026,Toilet Soap LIFEBUOY 115 gm,Each,133.27
+SPI Report 19-11-2026,previous,12-11-2026,Toilet Soap LIFEBUOY 115 gm,Each,133.27
+SPI Report 19-11-2026,year_ago,20-11-2025,Toilet Soap LIFEBUOY 115 gm,Each,115.66
+SPI Report 26-11-2026,current,26-11-2026,Wheat Flour Bag,20 Kg,3277.56
+SPI Report 26-11-2026,previous,19-11-2026,Wheat Flour Bag,20 Kg,3100.19
+SPI Report 26-11-2026,year_ago,27-11-2025,Wheat Flour Bag,20 Kg,2134.85
+SPI Report 26-11-2026,current,26-11-2026,Electricity Charges for Q1,Per Unit,7.76
+SPI Report 26-11-2026,previous,19-11-2026,Electricity Charges for Q1,Per Unit,7.36
+SPI Report 26-11-2026,year_ago,27-11-2025,Electricity Charges for Q1,Per Unit,6.00
+SPI Report 26-11-2026,current,26-11-2026,Eggs Hen (Farm),1 Dozen,309.96
+SPI Report 26-11-2026,previous,19-11-2026,Eggs Hen (Farm),1 Dozen,297.01
+SPI Report 26-11-2026,year_ago,27-11-2025,Eggs Hen (Farm),1 Dozen,351.36
+SPI Report 26-11-2026,current,26-11-2026,Chicken Farm Broiler (Live),1 Kg,465.73
+SPI Report 26-11-2026,previous,19-11-2026,Chicken Farm Broiler (Live),1 Kg,447.23
+SPI Report 26-11-2026,year_ago,27-11-2025,Chicken Farm Broiler (Live),1 Kg,357.99
+SPI Report 26-11-2026,current,26-11-2026,Garlic (Lehsun),1 Kg,424.51
+SPI Report 26-11-2026,previous,19-11-2026,Garlic (Lehsun),1 Kg,418.07
+SPI Report 26-11-2026,year_ago,27-11-2025,Garlic (Lehsun),1 Kg,416.64
+SPI Report 26-11-2026,current,26-11-2026,Rice Basmati Broken (Average Quality),1 Kg,218.24
+SPI Report 26-11-2026,previous,19-11-2026,Rice Basmati Broken (Average Quality),1 Kg,216.53
+SPI Report 26-11-2026,year_ago,27-11-2025,Rice Basmati Broken (Average Quality),1 Kg,215.78
+SPI Report 26-11-2026,current,26-11-2026,Potatoes,1 Kg,58.17
+SPI Report 26-11-2026,previous,19-11-2026,Potatoes,1 Kg,57.72
+SPI Report 26-11-2026,year_ago,27-11-2025,Potatoes,1 Kg,75.58
+SPI Report 26-11-2026,current,26-11-2026,Pulse Gram,1 Kg,302.06
+SPI Report 26-11-2026,previous,19-11-2026,Pulse Gram,1 Kg,300.36
+SPI Report 26-11-2026,year_ago,27-11-2025,Pulse Gram,1 Kg,275.56
+SPI Report 26-11-2026,current,26-11-2026,Match Box,Each,6.35
+SPI Report 26-11-2026,previous,19-11-2026,Match Box,Each,6.32
+SPI Report 26-11-2026,year_ago,27-11-2025,Match Box,Each,6.24
+SPI Report 26-11-2026,current,26-11-2026,Bread plain (Small Size),Each,124.96
+SPI Report 26-11-2026,previous,19-11-2026,Bread plain (Small Size),Each,124.41
+SPI Report 26-11-2026,year_ago,27-11-2025,Bread plain (Small Size),Each,110.73
+SPI Report 26-11-2026,current,26-11-2026,Vegetable Ghee DALDA/HABIB 2.5 kg Tin,Each,1597.39
+SPI Report 26-11-2026,previous,19-11-2026,Vegetable Ghee DALDA/HABIB 2.5 kg Tin,Each,1593.12
+SPI Report 26-11-2026,year_ago,27-11-2025,Vegetable Ghee DALDA/HABIB 2.5 kg Tin,Each,1509.40
+SPI Report 26-11-2026,current,26-11-2026,Firewood Whole,40 Kg,1568.15
+SPI Report 26-11-2026,previous,19-11-2026,Firewood Whole,40 Kg,1564.47
+SPI Report 26-11-2026,year_ago,27-11-2025,Firewood Whole,40 Kg,1430.97
+SPI Report 26-11-2026,current,26-11-2026,"Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",Each,3111.04
+SPI Report 26-11-2026,previous,19-11-2026,"Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",Each,3103.58
+SPI Report 26-11-2026,year_ago,27-11-2025,"Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",Each,2950.80
+SPI Report 26-11-2026,current,26-11-2026,Tea Prepared Ordinary,Per Cup,67.33
+SPI Report 26-11-2026,previous,19-11-2026,Tea Prepared Ordinary,Per Cup,67.18
+SPI Report 26-11-2026,year_ago,27-11-2025,Tea Prepared Ordinary,Per Cup,62.65
+SPI Report 26-11-2026,current,26-11-2026,Sufi Washing Soap 250 gm Cake,Each,144.69
+SPI Report 26-11-2026,previous,19-11-2026,Sufi Washing Soap 250 gm Cake,Each,144.42
+SPI Report 26-11-2026,year_ago,27-11-2025,Sufi Washing Soap 250 gm Cake,Each,133.24
+SPI Report 26-11-2026,current,26-11-2026,Gur (Average Quality),1 Kg,226.61
+SPI Report 26-11-2026,previous,19-11-2026,Gur (Average Quality),1 Kg,226.20
+SPI Report 26-11-2026,year_ago,27-11-2025,Gur (Average Quality),1 Kg,240.33
+SPI Report 26-11-2026,current,26-11-2026,Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,Each,625.18
+SPI Report 26-11-2026,previous,19-11-2026,Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,Each,624.51
+SPI Report 26-11-2026,year_ago,27-11-2025,Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,Each,585.77
+SPI Report 26-11-2026,current,26-11-2026,Mustard Oil (Average Quality),1 Kg,572.41
+SPI Report 26-11-2026,previous,19-11-2026,Mustard Oil (Average Quality),1 Kg,571.84
+SPI Report 26-11-2026,year_ago,27-11-2025,Mustard Oil (Average Quality),1 Kg,540.89
+SPI Report 26-11-2026,current,26-11-2026,Curd (Dahi) Loose,1 Kg,259.63
+SPI Report 26-11-2026,previous,19-11-2026,Curd (Dahi) Loose,1 Kg,259.42
+SPI Report 26-11-2026,year_ago,27-11-2025,Curd (Dahi) Loose,1 Kg,238.55
+SPI Report 26-11-2026,current,26-11-2026,Pulse Moong (Washed),1 Kg,351.20
+SPI Report 26-11-2026,previous,19-11-2026,Pulse Moong (Washed),1 Kg,351.13
+SPI Report 26-11-2026,year_ago,27-11-2025,Pulse Moong (Washed),1 Kg,379.97
+SPI Report 26-11-2026,current,26-11-2026,Tomatoes,1 Kg,114.76
+SPI Report 26-11-2026,previous,19-11-2026,Tomatoes,1 Kg,150.84
+SPI Report 26-11-2026,year_ago,27-11-2025,Tomatoes,1 Kg,136.48
+SPI Report 26-11-2026,current,26-11-2026,Onions,1 Kg,132.28
+SPI Report 26-11-2026,previous,19-11-2026,Onions,1 Kg,168.02
+SPI Report 26-11-2026,year_ago,27-11-2025,Onions,1 Kg,121.79
+SPI Report 26-11-2026,current,26-11-2026,LPG 11.67 kg Cylinder,Each,5621.58
+SPI Report 26-11-2026,previous,19-11-2026,LPG 11.67 kg Cylinder,Each,6095.87
+SPI Report 26-11-2026,year_ago,27-11-2025,LPG 11.67 kg Cylinder,Each,3356.33
+SPI Report 26-11-2026,current,26-11-2026,Petrol Super,Per Litre,316.14
+SPI Report 26-11-2026,previous,19-11-2026,Petrol Super,Per Litre,324.18
+SPI Report 26-11-2026,year_ago,27-11-2025,Petrol Super,Per Litre,267.15
+SPI Report 26-11-2026,current,26-11-2026,Hi-Speed Diesel,Per Litre,350.20
+SPI Report 26-11-2026,previous,19-11-2026,Hi-Speed Diesel,Per Litre,357.30
+SPI Report 26-11-2026,year_ago,27-11-2025,Hi-Speed Diesel,Per Litre,286.20
+SPI Report 26-11-2026,current,26-11-2026,Pulse Masoor (Washed),1 Kg,268.42
+SPI Report 26-11-2026,previous,19-11-2026,Pulse Masoor (Washed),1 Kg,270.26
+SPI Report 26-11-2026,year_ago,27-11-2025,Pulse Masoor (Washed),1 Kg,289.53
+SPI Report 26-11-2026,current,26-11-2026,Sugar Refined,1 Kg,139.52
+SPI Report 26-11-2026,previous,19-11-2026,Sugar Refined,1 Kg,139.85
+SPI Report 26-11-2026,year_ago,27-11-2025,Sugar Refined,1 Kg,189.98
+SPI Report 26-11-2026,current,26-11-2026,Bananas (Kela) Local,1 Dozen,126.82
+SPI Report 26-11-2026,previous,19-11-2026,Bananas (Kela) Local,1 Dozen,126.97
+SPI Report 26-11-2026,year_ago,27-11-2025,Bananas (Kela) Local,1 Dozen,130.90
+SPI Report 26-11-2026,current,26-11-2026,Pulse Mash (Washed),1 Kg,473.03
+SPI Report 26-11-2026,previous,19-11-2026,Pulse Mash (Washed),1 Kg,473.62
+SPI Report 26-11-2026,year_ago,27-11-2025,Pulse Mash (Washed),1 Kg,441.93
+SPI Report 26-11-2026,current,26-11-2026,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,154.40
+SPI Report 26-11-2026,previous,19-11-2026,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,154.40
+SPI Report 26-11-2026,year_ago,27-11-2025,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,156.75
+SPI Report 26-11-2026,current,26-11-2026,Beef with Bone (Average Quality),1 Kg,1285.66
+SPI Report 26-11-2026,previous,19-11-2026,Beef with Bone (Average Quality),1 Kg,1285.66
+SPI Report 26-11-2026,year_ago,27-11-2025,Beef with Bone (Average Quality),1 Kg,1157.32
+SPI Report 26-11-2026,current,26-11-2026,Mutton (Average Quality),1 Kg,2407.54
+SPI Report 26-11-2026,previous,19-11-2026,Mutton (Average Quality),1 Kg,2407.54
+SPI Report 26-11-2026,year_ago,27-11-2025,Mutton (Average Quality),1 Kg,2100.99
+SPI Report 26-11-2026,current,26-11-2026,Milk fresh (Un-boiled),1 Ltr,221.11
+SPI Report 26-11-2026,previous,19-11-2026,Milk fresh (Un-boiled),1 Ltr,221.11
+SPI Report 26-11-2026,year_ago,27-11-2025,Milk fresh (Un-boiled),1 Ltr,202.93
+SPI Report 26-11-2026,current,26-11-2026,Powdered Milk NIDO 390 gm Polybag,Each,1131.69
+SPI Report 26-11-2026,previous,19-11-2026,Powdered Milk NIDO 390 gm Polybag,Each,1131.69
+SPI Report 26-11-2026,year_ago,27-11-2025,Powdered Milk NIDO 390 gm Polybag,Each,1124.33
+SPI Report 26-11-2026,current,26-11-2026,Salt Powdered (NATIONAL/SHAN) 800 gm Packet,Each,62.43
+SPI Report 26-11-2026,previous,19-11-2026,Salt Powdered (NATIONAL/SHAN) 800 gm Packet,Each,62.43
+SPI Report 26-11-2026,year_ago,27-11-2025,Salt Powdered (NATIONAL/SHAN) 800 gm Packet,Each,68.44
+SPI Report 26-11-2026,current,26-11-2026,Chilies Powder NATIONAL 200 gm Packet,Each,372.39
+SPI Report 26-11-2026,previous,19-11-2026,Chilies Powder NATIONAL 200 gm Packet,Each,372.39
+SPI Report 26-11-2026,year_ago,27-11-2025,Chilies Powder NATIONAL 200 gm Packet,Each,322.29
+SPI Report 26-11-2026,current,26-11-2026,Tea Lipton Yellow Label 190 gm Packet,Each,465.35
+SPI Report 26-11-2026,previous,19-11-2026,Tea Lipton Yellow Label 190 gm Packet,Each,465.35
+SPI Report 26-11-2026,year_ago,27-11-2025,Tea Lipton Yellow Label 190 gm Packet,Each,447.06
+SPI Report 26-11-2026,current,26-11-2026,Cooked Beef at Average Hotel,Per Plate,325.93
+SPI Report 26-11-2026,previous,19-11-2026,Cooked Beef at Average Hotel,Per Plate,325.93
+SPI Report 26-11-2026,year_ago,27-11-2025,Cooked Beef at Average Hotel,Per Plate,315.49
+SPI Report 26-11-2026,current,26-11-2026,Cooked Daal at Average Hotel,Per Plate,179.16
+SPI Report 26-11-2026,previous,19-11-2026,Cooked Daal at Average Hotel,Per Plate,179.16
+SPI Report 26-11-2026,year_ago,27-11-2025,Cooked Daal at Average Hotel,Per Plate,167.79
+SPI Report 26-11-2026,current,26-11-2026,Cigarettes Capstan 20'S Packet,Each,253.27
+SPI Report 26-11-2026,previous,19-11-2026,Cigarettes Capstan 20'S Packet,Each,253.27
+SPI Report 26-11-2026,year_ago,27-11-2025,Cigarettes Capstan 20'S Packet,Each,243.81
+SPI Report 26-11-2026,current,26-11-2026,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,691.45
+SPI Report 26-11-2026,previous,19-11-2026,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,691.45
+SPI Report 26-11-2026,year_ago,27-11-2025,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,660.47
+SPI Report 26-11-2026,current,26-11-2026,Shirting (Average Quality),1 mtr,563.89
+SPI Report 26-11-2026,previous,19-11-2026,Shirting (Average Quality),1 mtr,563.89
+SPI Report 26-11-2026,year_ago,27-11-2025,Shirting (Average Quality),1 mtr,506.60
+SPI Report 26-11-2026,current,26-11-2026,Lawn Printed Gul Ahmed/Al Karam,1 mtr,682.96
+SPI Report 26-11-2026,previous,19-11-2026,Lawn Printed Gul Ahmed/Al Karam,1 mtr,682.96
+SPI Report 26-11-2026,year_ago,27-11-2025,Lawn Printed Gul Ahmed/Al Karam,1 mtr,662.54
+SPI Report 26-11-2026,current,26-11-2026,Georgette (Average Quality),1 mtr,324.62
+SPI Report 26-11-2026,previous,19-11-2026,Georgette (Average Quality),1 mtr,324.62
+SPI Report 26-11-2026,year_ago,27-11-2025,Georgette (Average Quality),1 mtr,306.83
+SPI Report 26-11-2026,current,26-11-2026,Gents Sandal Bata,Pair,2499.00
+SPI Report 26-11-2026,previous,19-11-2026,Gents Sandal Bata,Pair,2499.00
+SPI Report 26-11-2026,year_ago,27-11-2025,Gents Sandal Bata,Pair,2499.00
+SPI Report 26-11-2026,current,26-11-2026,Gents Sponge Chappal Bata,Pair,699.00
+SPI Report 26-11-2026,previous,19-11-2026,Gents Sponge Chappal Bata,Pair,699.00
+SPI Report 26-11-2026,year_ago,27-11-2025,Gents Sponge Chappal Bata,Pair,599.00
+SPI Report 26-11-2026,current,26-11-2026,Ladies Sandal Bata,Pair,1499.00
+SPI Report 26-11-2026,previous,19-11-2026,Ladies Sandal Bata,Pair,1499.00
+SPI Report 26-11-2026,year_ago,27-11-2025,Ladies Sandal Bata,Pair,1399.00
+SPI Report 26-11-2026,current,26-11-2026,Gas Charges for Q1,MMBTU,2566.50
+SPI Report 26-11-2026,previous,19-11-2026,Gas Charges for Q1,MMBTU,2566.50
+SPI Report 26-11-2026,year_ago,27-11-2025,Gas Charges for Q1,MMBTU,2566.50
+SPI Report 26-11-2026,current,26-11-2026,Energy Saver Philips 14 Watt,Each,402.11
+SPI Report 26-11-2026,previous,19-11-2026,Energy Saver Philips 14 Watt,Each,402.11
+SPI Report 26-11-2026,year_ago,27-11-2025,Energy Saver Philips 14 Watt,Each,397.24
+SPI Report 26-11-2026,current,26-11-2026,Telephone Call Charges,Per Minute,1.79
+SPI Report 26-11-2026,previous,19-11-2026,Telephone Call Charges,Per Minute,1.79
+SPI Report 26-11-2026,year_ago,27-11-2025,Telephone Call Charges,Per Minute,1.79
+SPI Report 26-11-2026,current,26-11-2026,Toilet Soap LIFEBUOY 115 gm,Each,133.27
+SPI Report 26-11-2026,previous,19-11-2026,Toilet Soap LIFEBUOY 115 gm,Each,133.27
+SPI Report 26-11-2026,year_ago,27-11-2025,Toilet Soap LIFEBUOY 115 gm,Each,115.66
