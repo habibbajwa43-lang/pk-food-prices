@@ -31,6 +31,14 @@ wheat flour); across all 51 items it was level with naive one week ahead and sli
 did not help yet (only one earlier Eid of each kind in the data). Prices are not steady but their
 weekly changes are (ADF test), so all models work on log changes. Details: `reports/8_model_results.md`.
 
+## Website (Vercel)
+`web/` is a static website ("Bazaar Rates") with the same results: this week's staple prices and
+forecasts, an item explorer, accuracy, the after-launch check, the model checks and patterns. It does
+no modelling; `python src/export_web.py` packs the model outputs into `web/data/site.json`.
+Charts use ECharts and the fonts are Bricolage Grotesque and Public Sans (all stored in `web/`).
+To deploy: in Vercel, import this GitHub repository, set **Root Directory** to `web`, Framework
+"Other", no build command, and deploy. To view locally: `cd web && python -m http.server`.
+
 ## Dashboard
 `app.py` (Streamlit): overview and price-rise watch, two-year price history, 4-week forecasts
 with 80% ranges, backtest evaluation by horizon, insights (volatility, month pattern, SHAP),
@@ -49,6 +57,7 @@ python src/results_charts.py     # results charts -> reports/figures/results_*.p
 python src/stationarity.py       # ADF, ACF and residual checks -> results_5 chart, stationarity.csv
 python src/live_check.py         # scores the forecasts saved on 05-11-2026 against the real later weeks
 python src/write_results_report.py   # writes reports/8_model_results.md from the outputs
+python src/export_web.py         # packs the outputs into web/data/site.json for the website
 python -m pytest -q              # 7 sanity tests
 streamlit run app.py             # dashboard at http://localhost:8501
 ```

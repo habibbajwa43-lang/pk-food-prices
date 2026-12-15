@@ -35,5 +35,8 @@ browser and add them (`data/raw/pbs_report_extract_dec2026/`, checked by per-fil
 we already had), re-run all models on 107 weeks, score the forecasts the dashboard showed on 05-11-2026
 against the real prices (`src/live_check.py`), and generate the results report from the outputs
 (`src/write_results_report.py`).
+**2026-12-16 (website).** Used Claude to design and build the static website in `web/` (for Vercel)
+and the export script `src/export_web.py`. The website only displays the pipeline's outputs.
+
 [What we checked ourselves: write here, e.g. re-ran the pipeline, compared a few prices with the
 PBS Excel files on the website, opened every dashboard tab, read the results summary.]
