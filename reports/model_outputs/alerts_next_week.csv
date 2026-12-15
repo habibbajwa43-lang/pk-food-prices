@@ -1,36 +1,36 @@
 item,model,p_rise5_%
-Bananas (Kela) Local,naive,6.976744186046512
+Bananas (Kela) Local,naive,6.25
 Beef with Bone (Average Quality),naive,0.0
 Bread plain (Small Size),naive,0.0
-Chicken Farm Broiler (Live),naive,23.25581395348837
+Chicken Farm Broiler (Live),naive,20.833333333333336
 Chilies Powder NATIONAL 200 gm Packet,naive,0.0
 Cigarettes Capstan 20'S Packet,naive,0.0
 Cooked Beef at Average Hotel,naive,0.0
 Cooked Daal at Average Hotel,naive,0.0
 "Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",naive,0.0
 Curd (Dahi) Loose,naive,0.0
-Eggs Hen (Farm),naive,4.651162790697675
-Electricity Charges for Q1,naive,6.976744186046512
+Eggs Hen (Farm),naive,10.416666666666668
+Electricity Charges for Q1,naive,8.333333333333332
 Energy Saver Philips 14 Watt,naive,0.0
 Firewood Whole,naive,0.0
-Garlic (Lehsun),naive,4.651162790697675
+Garlic (Lehsun),naive,4.166666666666666
 Gas Charges for Q1,naive,0.0
 Gents Sandal Bata,naive,0.0
-Gents Sponge Chappal Bata,naive,2.3255813953488373
+Gents Sponge Chappal Bata,naive,2.083333333333333
 Georgette (Average Quality),naive,0.0
 Gur (Average Quality),naive,0.0
-Hi-Speed Diesel,naive,16.27906976744186
-LPG 11.67 kg Cylinder,naive,20.930232558139537
-Ladies Sandal Bata,naive,2.3255813953488373
+Hi-Speed Diesel,naive,14.583333333333334
+LPG 11.67 kg Cylinder,naive,18.75
+Ladies Sandal Bata,naive,2.083333333333333
 Lawn Printed Gul Ahmed/Al Karam,naive,0.0
 "Long Cloth 57"" Gul Ahmed/Al Karam",naive,0.0
 Match Box,naive,0.0
 Milk fresh (Un-boiled),naive,0.0
 Mustard Oil (Average Quality),naive,0.0
 Mutton (Average Quality),naive,0.0
-Onions,naive,25.581395348837212
-Petrol Super,naive,13.953488372093023
-Potatoes,naive,9.30232558139535
+Onions,naive,22.916666666666664
+Petrol Super,naive,12.5
+Potatoes,naive,12.5
 Powdered Milk NIDO 390 gm Polybag,naive,0.0
 Pulse Gram,naive,0.0
 Pulse Mash (Washed),naive,0.0
@@ -46,93 +46,93 @@ Tea Lipton Yellow Label 190 gm Packet,naive,0.0
 Tea Prepared Ordinary,naive,0.0
 Telephone Call Charges,naive,0.0
 Toilet Soap LIFEBUOY 115 gm,naive,0.0
-Tomatoes,naive,41.86046511627907
+Tomatoes,naive,39.58333333333333
 Vegetable Ghee DALDA/HABIB 2.5 kg Tin,naive,0.0
 Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,naive,0.0
-Wheat Flour Bag,naive,6.976744186046512
-Bananas (Kela) Local,seasonal_naive,90.47619047619048
+Wheat Flour Bag,naive,8.333333333333332
+Bananas (Kela) Local,seasonal_naive,78.72340425531915
 Beef with Bone (Average Quality),seasonal_naive,0.0
 Bread plain (Small Size),seasonal_naive,0.0
-Chicken Farm Broiler (Live),seasonal_naive,9.523809523809524
+Chicken Farm Broiler (Live),seasonal_naive,23.404255319148938
 Chilies Powder NATIONAL 200 gm Packet,seasonal_naive,0.0
 Cigarettes Capstan 20'S Packet,seasonal_naive,0.0
 Cooked Beef at Average Hotel,seasonal_naive,0.0
 Cooked Daal at Average Hotel,seasonal_naive,0.0
 "Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",seasonal_naive,0.0
 Curd (Dahi) Loose,seasonal_naive,0.0
-Eggs Hen (Farm),seasonal_naive,83.33333333333334
-Electricity Charges for Q1,seasonal_naive,0.0
+Eggs Hen (Farm),seasonal_naive,21.27659574468085
+Electricity Charges for Q1,seasonal_naive,40.42553191489361
 Energy Saver Philips 14 Watt,seasonal_naive,0.0
 Firewood Whole,seasonal_naive,0.0
-Garlic (Lehsun),seasonal_naive,19.047619047619047
-Gas Charges for Q1,seasonal_naive,61.904761904761905
+Garlic (Lehsun),seasonal_naive,14.893617021276595
+Gas Charges for Q1,seasonal_naive,55.319148936170215
 Gents Sandal Bata,seasonal_naive,0.0
 Gents Sponge Chappal Bata,seasonal_naive,0.0
 Georgette (Average Quality),seasonal_naive,0.0
-Gur (Average Quality),seasonal_naive,52.38095238095239
-Hi-Speed Diesel,seasonal_naive,21.428571428571427
-LPG 11.67 kg Cylinder,seasonal_naive,0.0
+Gur (Average Quality),seasonal_naive,42.5531914893617
+Hi-Speed Diesel,seasonal_naive,51.06382978723404
+LPG 11.67 kg Cylinder,seasonal_naive,12.76595744680851
 Ladies Sandal Bata,seasonal_naive,0.0
-Lawn Printed Gul Ahmed/Al Karam,seasonal_naive,26.190476190476193
+Lawn Printed Gul Ahmed/Al Karam,seasonal_naive,23.404255319148938
 "Long Cloth 57"" Gul Ahmed/Al Karam",seasonal_naive,0.0
 Match Box,seasonal_naive,0.0
 Milk fresh (Un-boiled),seasonal_naive,0.0
 Mustard Oil (Average Quality),seasonal_naive,0.0
 Mutton (Average Quality),seasonal_naive,0.0
-Onions,seasonal_naive,61.904761904761905
-Petrol Super,seasonal_naive,38.095238095238095
-Potatoes,seasonal_naive,16.666666666666664
-Powdered Milk NIDO 390 gm Polybag,seasonal_naive,64.28571428571429
+Onions,seasonal_naive,61.702127659574465
+Petrol Super,seasonal_naive,57.446808510638306
+Potatoes,seasonal_naive,0.0
+Powdered Milk NIDO 390 gm Polybag,seasonal_naive,78.72340425531915
 Pulse Gram,seasonal_naive,0.0
 Pulse Mash (Washed),seasonal_naive,0.0
 Pulse Masoor (Washed),seasonal_naive,0.0
-Pulse Moong (Washed),seasonal_naive,14.285714285714285
-Rice Basmati Broken (Average Quality),seasonal_naive,64.28571428571429
+Pulse Moong (Washed),seasonal_naive,34.04255319148936
+Rice Basmati Broken (Average Quality),seasonal_naive,42.5531914893617
 Rice IRRI-6/9 (Sindh/Punjab),seasonal_naive,0.0
-Salt Powdered (NATIONAL/SHAN) 800 gm Packet,seasonal_naive,7.142857142857142
+Salt Powdered (NATIONAL/SHAN) 800 gm Packet,seasonal_naive,0.0
 Shirting (Average Quality),seasonal_naive,0.0
 Sufi Washing Soap 250 gm Cake,seasonal_naive,0.0
-Sugar Refined,seasonal_naive,73.80952380952381
+Sugar Refined,seasonal_naive,38.297872340425535
 Tea Lipton Yellow Label 190 gm Packet,seasonal_naive,0.0
 Tea Prepared Ordinary,seasonal_naive,0.0
 Telephone Call Charges,seasonal_naive,0.0
 Toilet Soap LIFEBUOY 115 gm,seasonal_naive,0.0
-Tomatoes,seasonal_naive,33.33333333333333
+Tomatoes,seasonal_naive,36.17021276595745
 Vegetable Ghee DALDA/HABIB 2.5 kg Tin,seasonal_naive,0.0
 Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,seasonal_naive,0.0
-Wheat Flour Bag,seasonal_naive,35.714285714285715
-Bananas (Kela) Local,ets,2.3255813953488373
+Wheat Flour Bag,seasonal_naive,25.53191489361702
+Bananas (Kela) Local,ets,4.166666666666666
 Beef with Bone (Average Quality),ets,0.0
 Bread plain (Small Size),ets,0.0
-Chicken Farm Broiler (Live),ets,25.581395348837212
+Chicken Farm Broiler (Live),ets,22.916666666666664
 Chilies Powder NATIONAL 200 gm Packet,ets,0.0
 Cigarettes Capstan 20'S Packet,ets,0.0
 Cooked Beef at Average Hotel,ets,0.0
 Cooked Daal at Average Hotel,ets,0.0
 "Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",ets,0.0
 Curd (Dahi) Loose,ets,0.0
-Eggs Hen (Farm),ets,13.953488372093023
-Electricity Charges for Q1,ets,6.976744186046512
+Eggs Hen (Farm),ets,37.5
+Electricity Charges for Q1,ets,8.333333333333332
 Energy Saver Philips 14 Watt,ets,0.0
 Firewood Whole,ets,0.0
-Garlic (Lehsun),ets,6.976744186046512
+Garlic (Lehsun),ets,6.25
 Gas Charges for Q1,ets,0.0
 Gents Sandal Bata,ets,0.0
-Gents Sponge Chappal Bata,ets,4.651162790697675
+Gents Sponge Chappal Bata,ets,4.166666666666666
 Georgette (Average Quality),ets,0.0
 Gur (Average Quality),ets,0.0
-Hi-Speed Diesel,ets,20.930232558139537
-LPG 11.67 kg Cylinder,ets,18.6046511627907
-Ladies Sandal Bata,ets,4.651162790697675
+Hi-Speed Diesel,ets,18.75
+LPG 11.67 kg Cylinder,ets,16.666666666666664
+Ladies Sandal Bata,ets,4.166666666666666
 Lawn Printed Gul Ahmed/Al Karam,ets,0.0
 "Long Cloth 57"" Gul Ahmed/Al Karam",ets,0.0
-Match Box,ets,0.0
+Match Box,ets,2.083333333333333
 Milk fresh (Un-boiled),ets,0.0
 Mustard Oil (Average Quality),ets,0.0
 Mutton (Average Quality),ets,0.0
-Onions,ets,27.906976744186046
-Petrol Super,ets,13.953488372093023
-Potatoes,ets,13.953488372093023
+Onions,ets,12.5
+Petrol Super,ets,12.5
+Potatoes,ets,18.75
 Powdered Milk NIDO 390 gm Polybag,ets,0.0
 Pulse Gram,ets,0.0
 Pulse Mash (Washed),ets,0.0
@@ -148,42 +148,42 @@ Tea Lipton Yellow Label 190 gm Packet,ets,0.0
 Tea Prepared Ordinary,ets,0.0
 Telephone Call Charges,ets,0.0
 Toilet Soap LIFEBUOY 115 gm,ets,0.0
-Tomatoes,ets,41.86046511627907
+Tomatoes,ets,39.58333333333333
 Vegetable Ghee DALDA/HABIB 2.5 kg Tin,ets,0.0
 Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,ets,0.0
-Wheat Flour Bag,ets,6.976744186046512
-Bananas (Kela) Local,arima,4.651162790697675
+Wheat Flour Bag,ets,12.5
+Bananas (Kela) Local,arima,4.166666666666666
 Beef with Bone (Average Quality),arima,0.0
 Bread plain (Small Size),arima,0.0
-Chicken Farm Broiler (Live),arima,13.953488372093023
+Chicken Farm Broiler (Live),arima,12.5
 Chilies Powder NATIONAL 200 gm Packet,arima,0.0
 Cigarettes Capstan 20'S Packet,arima,0.0
 Cooked Beef at Average Hotel,arima,0.0
 Cooked Daal at Average Hotel,arima,0.0
 "Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",arima,0.0
 Curd (Dahi) Loose,arima,0.0
-Eggs Hen (Farm),arima,11.627906976744185
-Electricity Charges for Q1,arima,6.976744186046512
+Eggs Hen (Farm),arima,16.666666666666664
+Electricity Charges for Q1,arima,8.333333333333332
 Energy Saver Philips 14 Watt,arima,0.0
 Firewood Whole,arima,0.0
-Garlic (Lehsun),arima,11.627906976744185
+Garlic (Lehsun),arima,8.333333333333332
 Gas Charges for Q1,arima,0.0
 Gents Sandal Bata,arima,0.0
-Gents Sponge Chappal Bata,arima,2.3255813953488373
+Gents Sponge Chappal Bata,arima,2.083333333333333
 Georgette (Average Quality),arima,0.0
 Gur (Average Quality),arima,0.0
-Hi-Speed Diesel,arima,18.6046511627907
-LPG 11.67 kg Cylinder,arima,20.930232558139537
-Ladies Sandal Bata,arima,2.3255813953488373
+Hi-Speed Diesel,arima,18.75
+LPG 11.67 kg Cylinder,arima,18.75
+Ladies Sandal Bata,arima,2.083333333333333
 Lawn Printed Gul Ahmed/Al Karam,arima,0.0
 "Long Cloth 57"" Gul Ahmed/Al Karam",arima,0.0
 Match Box,arima,0.0
 Milk fresh (Un-boiled),arima,0.0
 Mustard Oil (Average Quality),arima,0.0
 Mutton (Average Quality),arima,0.0
-Onions,arima,27.906976744186046
-Petrol Super,arima,13.953488372093023
-Potatoes,arima,16.27906976744186
+Onions,arima,20.833333333333336
+Petrol Super,arima,12.5
+Potatoes,arima,12.5
 Powdered Milk NIDO 390 gm Polybag,arima,0.0
 Pulse Gram,arima,0.0
 Pulse Mash (Washed),arima,0.0
@@ -199,42 +199,42 @@ Tea Lipton Yellow Label 190 gm Packet,arima,0.0
 Tea Prepared Ordinary,arima,0.0
 Telephone Call Charges,arima,0.0
 Toilet Soap LIFEBUOY 115 gm,arima,0.0
-Tomatoes,arima,62.7906976744186
+Tomatoes,arima,27.083333333333332
 Vegetable Ghee DALDA/HABIB 2.5 kg Tin,arima,0.0
 Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,arima,0.0
-Wheat Flour Bag,arima,4.651162790697675
-Bananas (Kela) Local,linear_lags,6.976744186046512
+Wheat Flour Bag,arima,8.333333333333332
+Bananas (Kela) Local,linear_lags,8.333333333333332
 Beef with Bone (Average Quality),linear_lags,0.0
 Bread plain (Small Size),linear_lags,0.0
-Chicken Farm Broiler (Live),linear_lags,27.906976744186046
+Chicken Farm Broiler (Live),linear_lags,20.833333333333336
 Chilies Powder NATIONAL 200 gm Packet,linear_lags,0.0
 Cigarettes Capstan 20'S Packet,linear_lags,0.0
 Cooked Beef at Average Hotel,linear_lags,0.0
 Cooked Daal at Average Hotel,linear_lags,0.0
 "Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",linear_lags,0.0
 Curd (Dahi) Loose,linear_lags,0.0
-Eggs Hen (Farm),linear_lags,4.651162790697675
-Electricity Charges for Q1,linear_lags,6.976744186046512
+Eggs Hen (Farm),linear_lags,10.416666666666668
+Electricity Charges for Q1,linear_lags,8.333333333333332
 Energy Saver Philips 14 Watt,linear_lags,0.0
 Firewood Whole,linear_lags,0.0
-Garlic (Lehsun),linear_lags,6.976744186046512
+Garlic (Lehsun),linear_lags,6.25
 Gas Charges for Q1,linear_lags,0.0
 Gents Sandal Bata,linear_lags,0.0
-Gents Sponge Chappal Bata,linear_lags,2.3255813953488373
+Gents Sponge Chappal Bata,linear_lags,2.083333333333333
 Georgette (Average Quality),linear_lags,0.0
 Gur (Average Quality),linear_lags,0.0
-Hi-Speed Diesel,linear_lags,13.953488372093023
-LPG 11.67 kg Cylinder,linear_lags,27.906976744186046
-Ladies Sandal Bata,linear_lags,2.3255813953488373
+Hi-Speed Diesel,linear_lags,14.583333333333334
+LPG 11.67 kg Cylinder,linear_lags,18.75
+Ladies Sandal Bata,linear_lags,2.083333333333333
 Lawn Printed Gul Ahmed/Al Karam,linear_lags,0.0
 "Long Cloth 57"" Gul Ahmed/Al Karam",linear_lags,0.0
-Match Box,linear_lags,0.0
+Match Box,linear_lags,2.083333333333333
 Milk fresh (Un-boiled),linear_lags,0.0
 Mustard Oil (Average Quality),linear_lags,0.0
 Mutton (Average Quality),linear_lags,0.0
-Onions,linear_lags,32.55813953488372
-Petrol Super,linear_lags,6.976744186046512
-Potatoes,linear_lags,11.627906976744185
+Onions,linear_lags,18.75
+Petrol Super,linear_lags,10.416666666666668
+Potatoes,linear_lags,12.5
 Powdered Milk NIDO 390 gm Polybag,linear_lags,0.0
 Pulse Gram,linear_lags,0.0
 Pulse Mash (Washed),linear_lags,0.0
@@ -250,42 +250,42 @@ Tea Lipton Yellow Label 190 gm Packet,linear_lags,0.0
 Tea Prepared Ordinary,linear_lags,0.0
 Telephone Call Charges,linear_lags,0.0
 Toilet Soap LIFEBUOY 115 gm,linear_lags,0.0
-Tomatoes,linear_lags,60.46511627906976
+Tomatoes,linear_lags,22.916666666666664
 Vegetable Ghee DALDA/HABIB 2.5 kg Tin,linear_lags,0.0
 Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,linear_lags,0.0
-Wheat Flour Bag,linear_lags,2.3255813953488373
-Bananas (Kela) Local,xgboost_lags,4.651162790697675
+Wheat Flour Bag,linear_lags,6.25
+Bananas (Kela) Local,xgboost_lags,6.25
 Beef with Bone (Average Quality),xgboost_lags,0.0
 Bread plain (Small Size),xgboost_lags,0.0
-Chicken Farm Broiler (Live),xgboost_lags,23.25581395348837
+Chicken Farm Broiler (Live),xgboost_lags,12.5
 Chilies Powder NATIONAL 200 gm Packet,xgboost_lags,0.0
 Cigarettes Capstan 20'S Packet,xgboost_lags,0.0
 Cooked Beef at Average Hotel,xgboost_lags,0.0
 Cooked Daal at Average Hotel,xgboost_lags,0.0
 "Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",xgboost_lags,0.0
 Curd (Dahi) Loose,xgboost_lags,0.0
-Eggs Hen (Farm),xgboost_lags,6.976744186046512
-Electricity Charges for Q1,xgboost_lags,6.976744186046512
+Eggs Hen (Farm),xgboost_lags,16.666666666666664
+Electricity Charges for Q1,xgboost_lags,8.333333333333332
 Energy Saver Philips 14 Watt,xgboost_lags,0.0
 Firewood Whole,xgboost_lags,0.0
-Garlic (Lehsun),xgboost_lags,4.651162790697675
+Garlic (Lehsun),xgboost_lags,4.166666666666666
 Gas Charges for Q1,xgboost_lags,0.0
 Gents Sandal Bata,xgboost_lags,0.0
-Gents Sponge Chappal Bata,xgboost_lags,2.3255813953488373
+Gents Sponge Chappal Bata,xgboost_lags,2.083333333333333
 Georgette (Average Quality),xgboost_lags,0.0
 Gur (Average Quality),xgboost_lags,0.0
-Hi-Speed Diesel,xgboost_lags,9.30232558139535
-LPG 11.67 kg Cylinder,xgboost_lags,20.930232558139537
-Ladies Sandal Bata,xgboost_lags,2.3255813953488373
+Hi-Speed Diesel,xgboost_lags,14.583333333333334
+LPG 11.67 kg Cylinder,xgboost_lags,16.666666666666664
+Ladies Sandal Bata,xgboost_lags,2.083333333333333
 Lawn Printed Gul Ahmed/Al Karam,xgboost_lags,0.0
 "Long Cloth 57"" Gul Ahmed/Al Karam",xgboost_lags,0.0
-Match Box,xgboost_lags,0.0
+Match Box,xgboost_lags,2.083333333333333
 Milk fresh (Un-boiled),xgboost_lags,0.0
 Mustard Oil (Average Quality),xgboost_lags,0.0
 Mutton (Average Quality),xgboost_lags,0.0
-Onions,xgboost_lags,39.53488372093023
-Petrol Super,xgboost_lags,11.627906976744185
-Potatoes,xgboost_lags,11.627906976744185
+Onions,xgboost_lags,54.166666666666664
+Petrol Super,xgboost_lags,12.5
+Potatoes,xgboost_lags,14.583333333333334
 Powdered Milk NIDO 390 gm Polybag,xgboost_lags,0.0
 Pulse Gram,xgboost_lags,0.0
 Pulse Mash (Washed),xgboost_lags,0.0
@@ -301,7 +301,7 @@ Tea Lipton Yellow Label 190 gm Packet,xgboost_lags,0.0
 Tea Prepared Ordinary,xgboost_lags,0.0
 Telephone Call Charges,xgboost_lags,0.0
 Toilet Soap LIFEBUOY 115 gm,xgboost_lags,0.0
-Tomatoes,xgboost_lags,11.627906976744185
+Tomatoes,xgboost_lags,16.666666666666664
 Vegetable Ghee DALDA/HABIB 2.5 kg Tin,xgboost_lags,0.0
 Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,xgboost_lags,0.0
-Wheat Flour Bag,xgboost_lags,11.627906976744185
+Wheat Flour Bag,xgboost_lags,8.333333333333332

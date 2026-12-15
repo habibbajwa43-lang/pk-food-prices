@@ -9,8 +9,8 @@ Bananas (Kela) Local,7,-1.751563184948459
 Bananas (Kela) Local,8,-1.310315721704336
 Bananas (Kela) Local,9,-4.926733834417762
 Bananas (Kela) Local,10,-1.5920464730355668
-Bananas (Kela) Local,11,0.44505299367511636
-Bananas (Kela) Local,12,0.29418737837620945
+Bananas (Kela) Local,11,0.38123570609810054
+Bananas (Kela) Local,12,0.30919735904967993
 Beef with Bone (Average Quality),1,0.10662161279350713
 Beef with Bone (Average Quality),2,0.5175127330131368
 Beef with Bone (Average Quality),3,0.4477409382171116
@@ -21,8 +21,8 @@ Beef with Bone (Average Quality),7,0.16260346265240422
 Beef with Bone (Average Quality),8,0.10781087560824965
 Beef with Bone (Average Quality),9,0.13611520197270854
 Beef with Bone (Average Quality),10,0.17490823169239242
-Beef with Bone (Average Quality),11,0.30226751849506467
-Beef with Bone (Average Quality),12,0.11728899708915996
+Beef with Bone (Average Quality),11,0.26594269147031113
+Beef with Bone (Average Quality),12,0.09383119767132797
 Bread plain (Small Size),1,0.10786271575967456
 Bread plain (Small Size),2,-0.35114801112560157
 Bread plain (Small Size),3,0.2734356948351224
@@ -33,8 +33,8 @@ Bread plain (Small Size),7,0.09341536477478485
 Bread plain (Small Size),8,-0.036701507008951584
 Bread plain (Small Size),9,0.24770615453681977
 Bread plain (Small Size),10,0.270944893225732
-Bread plain (Small Size),11,0.13215937923202067
-Bread plain (Small Size),12,0.06862043629384251
+Bread plain (Small Size),11,0.1358788941321502
+Bread plain (Small Size),12,0.09562634983740104
 Chicken Farm Broiler (Live),1,-0.3251222538991083
 Chicken Farm Broiler (Live),2,-0.37885871233751534
 Chicken Farm Broiler (Live),3,3.718537952464618
@@ -45,8 +45,8 @@ Chicken Farm Broiler (Live),7,1.4780660881499053
 Chicken Farm Broiler (Live),8,3.1846792633735577
 Chicken Farm Broiler (Live),9,-4.3653784576425
 Chicken Farm Broiler (Live),10,0.5335155583700316
-Chicken Farm Broiler (Live),11,0.019610103687620985
-Chicken Farm Broiler (Live),12,3.829136544952638
+Chicken Farm Broiler (Live),11,0.7084185761967603
+Chicken Farm Broiler (Live),12,1.9717705143616104
 Chilies Powder NATIONAL 200 gm Packet,1,0.26750249919505364
 Chilies Powder NATIONAL 200 gm Packet,2,0.20822133245022023
 Chilies Powder NATIONAL 200 gm Packet,3,0.0
@@ -58,7 +58,7 @@ Chilies Powder NATIONAL 200 gm Packet,8,0.12617509700383334
 Chilies Powder NATIONAL 200 gm Packet,9,0.0
 Chilies Powder NATIONAL 200 gm Packet,10,0.06482514138898503
 Chilies Powder NATIONAL 200 gm Packet,11,0.0
-Chilies Powder NATIONAL 200 gm Packet,12,1.1373495821697
+Chilies Powder NATIONAL 200 gm Packet,12,0.90987966573576
 Cigarettes Capstan 20'S Packet,1,0.03924262257497091
 Cigarettes Capstan 20'S Packet,2,0.18599866244478624
 Cigarettes Capstan 20'S Packet,3,0.185939820717973
@@ -69,8 +69,8 @@ Cigarettes Capstan 20'S Packet,7,0.11159165465287833
 Cigarettes Capstan 20'S Packet,8,0.043160541165898625
 Cigarettes Capstan 20'S Packet,9,0.0
 Cigarettes Capstan 20'S Packet,10,0.029732284169036272
-Cigarettes Capstan 20'S Packet,11,0.02783425934678421
-Cigarettes Capstan 20'S Packet,12,0.07583845549883339
+Cigarettes Capstan 20'S Packet,11,0.02087569451008816
+Cigarettes Capstan 20'S Packet,12,0.06067076439906672
 Cooked Beef at Average Hotel,1,0.0
 Cooked Beef at Average Hotel,2,0.02533169544314262
 Cooked Beef at Average Hotel,3,0.03080375626857146
@@ -81,8 +81,8 @@ Cooked Beef at Average Hotel,7,0.17384011894185925
 Cooked Beef at Average Hotel,8,0.10049540845029625
 Cooked Beef at Average Hotel,9,0.06745278749296091
 Cooked Beef at Average Hotel,10,0.05153975622449861
-Cooked Beef at Average Hotel,11,0.1986090546600039
-Cooked Beef at Average Hotel,12,0.08635540878088044
+Cooked Beef at Average Hotel,11,0.20025005196383874
+Cooked Beef at Average Hotel,12,0.06908432702470435
 Cooked Daal at Average Hotel,1,0.07980888331012181
 Cooked Daal at Average Hotel,2,0.02082137557009034
 Cooked Daal at Average Hotel,3,0.08153975423904614
@@ -93,8 +93,8 @@ Cooked Daal at Average Hotel,7,0.22401290067310065
 Cooked Daal at Average Hotel,8,0.03867966491111208
 Cooked Daal at Average Hotel,9,0.004373059571904925
 Cooked Daal at Average Hotel,10,0.15181786343163786
-Cooked Daal at Average Hotel,11,0.04194559057191485
-Cooked Daal at Average Hotel,12,0.1028939741470003
+Cooked Daal at Average Hotel,11,0.051483977402370464
+Cooked Daal at Average Hotel,12,0.08454757133490531
 "Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",1,0.31054838228497417
 "Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",2,-0.1184251389931501
 "Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",3,-0.09377562201131617
@@ -105,8 +105,8 @@ Cooked Daal at Average Hotel,12,0.1028939741470003
 "Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",8,0.01896810635833024
 "Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",9,0.06753974983363387
 "Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",10,0.12859740659661092
-"Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",11,0.5144869682499437
-"Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",12,0.7554568772200176
+"Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",11,0.42676098535118595
+"Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",12,0.7225951169743805
 Curd (Dahi) Loose,1,0.0
 Curd (Dahi) Loose,2,0.04305471828105478
 Curd (Dahi) Loose,3,-0.09296242627548912
@@ -117,8 +117,8 @@ Curd (Dahi) Loose,7,0.28833577761742113
 Curd (Dahi) Loose,8,0.07445499592524385
 Curd (Dahi) Loose,9,0.064326248874369
 Curd (Dahi) Loose,10,0.15810856007630777
-Curd (Dahi) Loose,11,0.049792469429466024
-Curd (Dahi) Loose,12,0.034536190757261664
+Curd (Dahi) Loose,11,0.047943085507048025
+Curd (Dahi) Loose,12,0.03571411677081748
 Eggs Hen (Farm),1,-3.643061536294763
 Eggs Hen (Farm),2,-2.9034467549736154
 Eggs Hen (Farm),3,-1.5602682386045674
@@ -129,8 +129,8 @@ Eggs Hen (Farm),7,1.9488381766999296
 Eggs Hen (Farm),8,-0.09260297106212789
 Eggs Hen (Farm),9,0.793965410762909
 Eggs Hen (Farm),10,1.056559868538906
-Eggs Hen (Farm),11,1.5170528463809556
-Eggs Hen (Farm),12,-0.031943254297794876
+Eggs Hen (Farm),11,2.6836330490468336
+Eggs Hen (Farm),12,1.0471959771414507
 Electricity Charges for Q1,1,-0.877055804191056
 Electricity Charges for Q1,2,1.7914924873835698
 Electricity Charges for Q1,3,0.7410853621846875
@@ -141,8 +141,8 @@ Electricity Charges for Q1,7,1.6592938343621366
 Electricity Charges for Q1,8,-0.925828186131647
 Electricity Charges for Q1,9,1.3472700741706949
 Electricity Charges for Q1,10,-0.36320046374286624
-Electricity Charges for Q1,11,2.410144461817485
-Electricity Charges for Q1,12,0.2066162743901312
+Electricity Charges for Q1,11,2.2486283584826334
+Electricity Charges for Q1,12,0.16529301951210496
 Energy Saver Philips 14 Watt,1,0.0
 Energy Saver Philips 14 Watt,2,0.0
 Energy Saver Philips 14 Watt,3,0.11335467830531076
@@ -154,7 +154,7 @@ Energy Saver Philips 14 Watt,8,0.0
 Energy Saver Philips 14 Watt,9,0.029066025239643523
 Energy Saver Philips 14 Watt,10,0.22567984765232393
 Energy Saver Philips 14 Watt,11,0.0
-Energy Saver Philips 14 Watt,12,0.07774671966360724
+Energy Saver Philips 14 Watt,12,0.062197375730885796
 Firewood Whole,1,0.35045949713687463
 Firewood Whole,2,0.01541359693293387
 Firewood Whole,3,0.058342669106214995
@@ -165,8 +165,8 @@ Firewood Whole,7,0.21144221437991106
 Firewood Whole,8,0.09255445399580786
 Firewood Whole,9,0.12200286301856655
 Firewood Whole,10,0.5199996990489372
-Firewood Whole,11,0.6034728302504572
-Firewood Whole,12,0.4281795825472057
+Firewood Whole,11,0.5913355185080589
+Firewood Whole,12,0.41231848459201365
 Garlic (Lehsun),1,0.32761449165368717
 Garlic (Lehsun),2,2.255221002535457
 Garlic (Lehsun),3,-2.287527953105317
@@ -177,8 +177,8 @@ Garlic (Lehsun),7,1.9892155420173818
 Garlic (Lehsun),8,0.6884041570472621
 Garlic (Lehsun),9,0.5946776224559414
 Garlic (Lehsun),10,1.139135809944128
-Garlic (Lehsun),11,1.0346369560997402
-Garlic (Lehsun),12,0.4695413921961267
+Garlic (Lehsun),11,1.1002183235673701
+Garlic (Lehsun),12,0.6045538630882774
 Gas Charges for Q1,1,0.0
 Gas Charges for Q1,2,0.0
 Gas Charges for Q1,3,0.0
@@ -225,8 +225,8 @@ Georgette (Average Quality),7,0.0
 Georgette (Average Quality),8,0.007464915121824234
 Georgette (Average Quality),9,0.10308486593422206
 Georgette (Average Quality),10,0.053828751645778154
-Georgette (Average Quality),11,0.2188804774034578
-Georgette (Average Quality),12,0.01583063996224432
+Georgette (Average Quality),11,0.2799675860390316
+Georgette (Average Quality),12,0.012664511969795456
 Gur (Average Quality),1,-0.2188964469200716
 Gur (Average Quality),2,-0.21918903148155922
 Gur (Average Quality),3,0.10063428286254394
@@ -237,8 +237,8 @@ Gur (Average Quality),7,0.44798924339874097
 Gur (Average Quality),8,0.24322681950740277
 Gur (Average Quality),9,0.16442963523156662
 Gur (Average Quality),10,-0.09923753372004544
-Gur (Average Quality),11,-0.49540071643359657
-Gur (Average Quality),12,-0.24395362452390712
+Gur (Average Quality),11,-0.412269919292263
+Gur (Average Quality),12,-0.27313254992029634
 Hi-Speed Diesel,1,-0.10947537204150314
 Hi-Speed Diesel,2,1.005768900263393
 Hi-Speed Diesel,3,2.2071249761645872
@@ -249,8 +249,8 @@ Hi-Speed Diesel,7,1.091925079923124
 Hi-Speed Diesel,8,-1.1110987097231684
 Hi-Speed Diesel,9,1.3806125598434305
 Hi-Speed Diesel,10,-0.2473179506240829
-Hi-Speed Diesel,11,0.196117682986389
-Hi-Speed Diesel,12,-0.8418832202880422
+Hi-Speed Diesel,11,-0.7527083799440486
+Hi-Speed Diesel,12,-1.051788513470946
 LPG 11.67 kg Cylinder,1,-0.3239074980322343
 LPG 11.67 kg Cylinder,2,-0.47046513232527065
 LPG 11.67 kg Cylinder,3,3.811351122402029
@@ -261,8 +261,8 @@ LPG 11.67 kg Cylinder,7,-3.0069830211409965
 LPG 11.67 kg Cylinder,8,-0.039872798874174276
 LPG 11.67 kg Cylinder,9,1.4828221324748925
 LPG 11.67 kg Cylinder,10,2.0009668922538637
-LPG 11.67 kg Cylinder,11,2.296247242353348
-LPG 11.67 kg Cylinder,12,0.42974845818868346
+LPG 11.67 kg Cylinder,11,0.5149792181444586
+LPG 11.67 kg Cylinder,12,0.34016923493418005
 Ladies Sandal Bata,1,0.0
 Ladies Sandal Bata,2,0.0
 Ladies Sandal Bata,3,0.0
@@ -273,7 +273,7 @@ Ladies Sandal Bata,7,0.0
 Ladies Sandal Bata,8,0.0
 Ladies Sandal Bata,9,0.0
 Ladies Sandal Bata,10,0.0
-Ladies Sandal Bata,11,4.913666002154018
+Ladies Sandal Bata,11,3.685249501615514
 Ladies Sandal Bata,12,0.0
 Lawn Printed Gul Ahmed/Al Karam,1,0.0
 Lawn Printed Gul Ahmed/Al Karam,2,0.056096957242546264
@@ -285,7 +285,7 @@ Lawn Printed Gul Ahmed/Al Karam,7,0.002437129682597572
 Lawn Printed Gul Ahmed/Al Karam,8,0.04847066557943647
 Lawn Printed Gul Ahmed/Al Karam,9,0.05359897302416039
 Lawn Printed Gul Ahmed/Al Karam,10,0.03284321184479986
-Lawn Printed Gul Ahmed/Al Karam,11,0.002603353130729384
+Lawn Printed Gul Ahmed/Al Karam,11,0.0019525148480470378
 Lawn Printed Gul Ahmed/Al Karam,12,0.0
 "Long Cloth 57"" Gul Ahmed/Al Karam",1,0.0
 "Long Cloth 57"" Gul Ahmed/Al Karam",2,0.15350334742382232
@@ -298,7 +298,7 @@ Lawn Printed Gul Ahmed/Al Karam,12,0.0
 "Long Cloth 57"" Gul Ahmed/Al Karam",9,0.04265601057568125
 "Long Cloth 57"" Gul Ahmed/Al Karam",10,0.03635999614349895
 "Long Cloth 57"" Gul Ahmed/Al Karam",11,0.0
-"Long Cloth 57"" Gul Ahmed/Al Karam",12,0.012352079799238247
+"Long Cloth 57"" Gul Ahmed/Al Karam",12,0.009881663839390598
 Match Box,1,0.0
 Match Box,2,0.0
 Match Box,3,0.0
@@ -309,8 +309,8 @@ Match Box,7,0.09554212804811613
 Match Box,8,0.0
 Match Box,9,0.0
 Match Box,10,0.0
-Match Box,11,0.01759479561826982
-Match Box,12,0.0
+Match Box,11,0.05265946959565245
+Match Box,12,0.4465715058374231
 Milk fresh (Un-boiled),1,0.03849665376329803
 Milk fresh (Un-boiled),2,0.0986672039959835
 Milk fresh (Un-boiled),3,-0.07642626252399864
@@ -321,8 +321,8 @@ Milk fresh (Un-boiled),7,0.22499730205396418
 Milk fresh (Un-boiled),8,0.05030154601781689
 Milk fresh (Un-boiled),9,0.05038361074011233
 Milk fresh (Un-boiled),10,0.07504236298126314
-Milk fresh (Un-boiled),11,0.06463359517574732
-Milk fresh (Un-boiled),12,0.03567564669474388
+Milk fresh (Un-boiled),11,0.0507368211469128
+Milk fresh (Un-boiled),12,0.028540517355795103
 Mustard Oil (Average Quality),1,0.0896598023582218
 Mustard Oil (Average Quality),2,-0.17916509483262288
 Mustard Oil (Average Quality),3,-0.017936179284527842
@@ -333,8 +333,8 @@ Mustard Oil (Average Quality),7,-0.10896767902645264
 Mustard Oil (Average Quality),8,0.48253564085043443
 Mustard Oil (Average Quality),9,0.10592467437142705
 Mustard Oil (Average Quality),10,0.22462409544509077
-Mustard Oil (Average Quality),11,0.7500472918132889
-Mustard Oil (Average Quality),12,0.3767258544304264
+Mustard Oil (Average Quality),11,0.5857154213511222
+Mustard Oil (Average Quality),12,0.3038261838360157
 Mutton (Average Quality),1,0.051565057008540194
 Mutton (Average Quality),2,0.43337286620351856
 Mutton (Average Quality),3,0.4695873845844023
@@ -345,8 +345,8 @@ Mutton (Average Quality),7,0.11941177904359
 Mutton (Average Quality),8,0.07575726947091077
 Mutton (Average Quality),9,0.1820338307958358
 Mutton (Average Quality),10,0.104358593940048
-Mutton (Average Quality),11,0.17066602821198787
-Mutton (Average Quality),12,0.08919457590680357
+Mutton (Average Quality),11,0.1469199429577313
+Mutton (Average Quality),12,0.07135566072544286
 Onions,1,-6.319980129946696
 Onions,2,-0.9259311769780898
 Onions,3,-2.2619474166131748
@@ -357,8 +357,8 @@ Onions,7,3.682528746770508
 Onions,8,8.699299757319423
 Onions,9,3.667775687121022
 Onions,10,6.165362806205665
-Onions,11,-3.6591363996867403
-Onions,12,-5.499666762905042
+Onions,11,-5.681669495306951
+Onions,12,-6.11407899674445
 Petrol Super,1,-0.23827984319485296
 Petrol Super,2,0.24191895164452637
 Petrol Super,3,2.689183866014999
@@ -369,8 +369,8 @@ Petrol Super,7,-0.5731128227927673
 Petrol Super,8,-0.04963128917842008
 Petrol Super,9,1.5936282932202617
 Petrol Super,10,-0.31697042006007786
-Petrol Super,11,-0.3139124948860644
-Petrol Super,12,0.09191891982768263
+Petrol Super,11,-1.415437560954088
+Petrol Super,12,0.10385541681267262
 Potatoes,1,-8.187985714883617
 Potatoes,2,-2.7683713412259445
 Potatoes,3,-1.6828365088278563
@@ -381,8 +381,8 @@ Potatoes,7,2.3707509463437137
 Potatoes,8,-0.5172330444564777
 Potatoes,9,-0.9163955465493645
 Potatoes,10,-0.05331496799018221
-Potatoes,11,0.355082328023906
-Potatoes,12,-3.9163864160738804
+Potatoes,11,1.1766915499836696
+Potatoes,12,-2.4167412726758997
 Powdered Milk NIDO 390 gm Polybag,1,0.05078492710073768
 Powdered Milk NIDO 390 gm Polybag,2,0.047150148259422764
 Powdered Milk NIDO 390 gm Polybag,3,0.007113816428860886
@@ -393,8 +393,8 @@ Powdered Milk NIDO 390 gm Polybag,7,0.17596814802456784
 Powdered Milk NIDO 390 gm Polybag,8,0.06446124014499732
 Powdered Milk NIDO 390 gm Polybag,9,0.028909501020579764
 Powdered Milk NIDO 390 gm Polybag,10,0.05558590978435938
-Powdered Milk NIDO 390 gm Polybag,11,0.04029637601453078
-Powdered Milk NIDO 390 gm Polybag,12,0.09933035086988617
+Powdered Milk NIDO 390 gm Polybag,11,1.2633890030440872e-05
+Powdered Milk NIDO 390 gm Polybag,12,0.03820191429640296
 Pulse Gram,1,-1.084556055580066
 Pulse Gram,2,-0.8765687950712864
 Pulse Gram,3,-0.9637204853113035
@@ -405,8 +405,8 @@ Pulse Gram,7,-0.003941528576065778
 Pulse Gram,8,0.7028149906025627
 Pulse Gram,9,0.2235118247804313
 Pulse Gram,10,0.5551804914126425
-Pulse Gram,11,-1.5340494697427054
-Pulse Gram,12,-1.0485174062901503
+Pulse Gram,11,-1.1071104557497824
+Pulse Gram,12,-0.8189700238252672
 Pulse Mash (Washed),1,-0.2012460497202095
 Pulse Mash (Washed),2,0.4013438779755907
 Pulse Mash (Washed),3,-0.16407094313847237
@@ -417,8 +417,8 @@ Pulse Mash (Washed),7,-0.18969549165125166
 Pulse Mash (Washed),8,-0.25900264037251874
 Pulse Mash (Washed),9,0.28571642991324087
 Pulse Mash (Washed),10,0.11655538855714909
-Pulse Mash (Washed),11,-0.3655574444575846
-Pulse Mash (Washed),12,-0.6885432707117611
+Pulse Mash (Washed),11,-0.259533193539944
+Pulse Mash (Washed),12,-0.4804740987862743
 Pulse Masoor (Washed),1,-0.42039304170017106
 Pulse Masoor (Washed),2,-0.3393518368318582
 Pulse Masoor (Washed),3,-0.35611702902039744
@@ -429,8 +429,8 @@ Pulse Masoor (Washed),7,-0.00702249681881817
 Pulse Masoor (Washed),8,-0.022986200648611455
 Pulse Masoor (Washed),9,0.24657850371658796
 Pulse Masoor (Washed),10,0.02270073728775786
-Pulse Masoor (Washed),11,-0.20282744819209875
-Pulse Masoor (Washed),12,-0.4450371435725353
+Pulse Masoor (Washed),11,-0.15087865867033923
+Pulse Masoor (Washed),12,-0.3959722806072197
 Pulse Moong (Washed),1,0.6209262260755111
 Pulse Moong (Washed),2,-0.1641235762198101
 Pulse Moong (Washed),3,-0.2121602033013703
@@ -441,8 +441,8 @@ Pulse Moong (Washed),7,-0.8795563910013016
 Pulse Moong (Washed),8,-0.5568196128386105
 Pulse Moong (Washed),9,0.18480645551651742
 Pulse Moong (Washed),10,-0.09409054631655585
-Pulse Moong (Washed),11,0.09040173476379346
-Pulse Moong (Washed),12,0.21755259882105804
+Pulse Moong (Washed),11,-0.0019044525827386731
+Pulse Moong (Washed),12,0.11836344281793919
 Rice Basmati Broken (Average Quality),1,0.20578247975573835
 Rice Basmati Broken (Average Quality),2,-0.018836847466774387
 Rice Basmati Broken (Average Quality),3,-0.20131624404796655
@@ -453,8 +453,8 @@ Rice Basmati Broken (Average Quality),7,0.20106387136581638
 Rice Basmati Broken (Average Quality),8,0.012150608168615129
 Rice Basmati Broken (Average Quality),9,0.549628770516486
 Rice Basmati Broken (Average Quality),10,-0.13243070889667022
-Rice Basmati Broken (Average Quality),11,-0.21000743667867441
-Rice Basmati Broken (Average Quality),12,-0.18805904001856222
+Rice Basmati Broken (Average Quality),11,-0.05724392140464829
+Rice Basmati Broken (Average Quality),12,-0.24760019360755336
 Rice IRRI-6/9 (Sindh/Punjab),1,0.05371194039398119
 Rice IRRI-6/9 (Sindh/Punjab),2,-0.24081454225747256
 Rice IRRI-6/9 (Sindh/Punjab),3,-0.05785888282766605
@@ -465,8 +465,8 @@ Rice IRRI-6/9 (Sindh/Punjab),7,0.12613672586763158
 Rice IRRI-6/9 (Sindh/Punjab),8,-0.026745431710151202
 Rice IRRI-6/9 (Sindh/Punjab),9,0.38093386775831517
 Rice IRRI-6/9 (Sindh/Punjab),10,-0.09655697256280117
-Rice IRRI-6/9 (Sindh/Punjab),11,-0.10381947243493567
-Rice IRRI-6/9 (Sindh/Punjab),12,-0.22106619782172876
+Rice IRRI-6/9 (Sindh/Punjab),11,-0.07786460432620176
+Rice IRRI-6/9 (Sindh/Punjab),12,-0.176852958257383
 Salt Powdered (NATIONAL/SHAN) 800 gm Packet,1,-0.39691973724353957
 Salt Powdered (NATIONAL/SHAN) 800 gm Packet,2,-0.1888018046286688
 Salt Powdered (NATIONAL/SHAN) 800 gm Packet,3,0.0034707760878216476
@@ -477,8 +477,8 @@ Salt Powdered (NATIONAL/SHAN) 800 gm Packet,7,0.0
 Salt Powdered (NATIONAL/SHAN) 800 gm Packet,8,0.005130281396914516
 Salt Powdered (NATIONAL/SHAN) 800 gm Packet,9,-0.11263149413444085
 Salt Powdered (NATIONAL/SHAN) 800 gm Packet,10,0.01377126201511849
-Salt Powdered (NATIONAL/SHAN) 800 gm Packet,11,-0.478813966851277
-Salt Powdered (NATIONAL/SHAN) 800 gm Packet,12,-0.2527574864043314
+Salt Powdered (NATIONAL/SHAN) 800 gm Packet,11,-0.35911047513845773
+Salt Powdered (NATIONAL/SHAN) 800 gm Packet,12,-0.01967572503343007
 Shirting (Average Quality),1,0.1862156714806673
 Shirting (Average Quality),2,0.24060235381145878
 Shirting (Average Quality),3,0.04558822023247311
@@ -489,8 +489,8 @@ Shirting (Average Quality),7,0.11190665843452408
 Shirting (Average Quality),8,0.017589149536978432
 Shirting (Average Quality),9,0.05983139003350457
 Shirting (Average Quality),10,0.23802403941704367
-Shirting (Average Quality),11,0.11434343947849257
-Shirting (Average Quality),12,0.20313711855650673
+Shirting (Average Quality),11,0.14895212910529904
+Shirting (Average Quality),12,0.1625096948452054
 Sufi Washing Soap 250 gm Cake,1,0.04330491098001765
 Sufi Washing Soap 250 gm Cake,2,0.008525634069278532
 Sufi Washing Soap 250 gm Cake,3,0.0
@@ -501,8 +501,8 @@ Sufi Washing Soap 250 gm Cake,7,0.13329749268278235
 Sufi Washing Soap 250 gm Cake,8,0.03780023275120614
 Sufi Washing Soap 250 gm Cake,9,0.21374087186279978
 Sufi Washing Soap 250 gm Cake,10,0.05696655256166785
-Sufi Washing Soap 250 gm Cake,11,0.11065311919503291
-Sufi Washing Soap 250 gm Cake,12,0.13619550868887442
+Sufi Washing Soap 250 gm Cake,11,0.09855485377923134
+Sufi Washing Soap 250 gm Cake,12,0.15309136584198413
 Sugar Refined,1,0.6902086629481019
 Sugar Refined,2,0.2304981172479792
 Sugar Refined,3,0.6710704888498342
@@ -513,8 +513,8 @@ Sugar Refined,7,-0.18271544530755968
 Sugar Refined,8,0.028348888298390662
 Sugar Refined,9,0.03809786380005731
 Sugar Refined,10,-0.12775010019511707
-Sugar Refined,11,-0.021391557115574895
-Sugar Refined,12,-1.6581179278737257
+Sugar Refined,11,-0.0773381444356088
+Sugar Refined,12,-1.5798194474522909
 Tea Lipton Yellow Label 190 gm Packet,1,0.0
 Tea Lipton Yellow Label 190 gm Packet,2,-1.4271135493714726
 Tea Lipton Yellow Label 190 gm Packet,3,-0.8778624454608752
@@ -525,7 +525,7 @@ Tea Lipton Yellow Label 190 gm Packet,7,0.24678427674719394
 Tea Lipton Yellow Label 190 gm Packet,8,0.19165760827632994
 Tea Lipton Yellow Label 190 gm Packet,9,-0.0002796014002548475
 Tea Lipton Yellow Label 190 gm Packet,10,0.000781459101840586
-Tea Lipton Yellow Label 190 gm Packet,11,-0.018986551732661873
+Tea Lipton Yellow Label 190 gm Packet,11,-0.014239913799496406
 Tea Lipton Yellow Label 190 gm Packet,12,0.0
 Tea Prepared Ordinary,1,0.1283062960811865
 Tea Prepared Ordinary,2,0.0
@@ -537,8 +537,8 @@ Tea Prepared Ordinary,7,0.07835946986019415
 Tea Prepared Ordinary,8,0.17938887617087174
 Tea Prepared Ordinary,9,0.007581501369635646
 Tea Prepared Ordinary,10,0.12726248999457693
-Tea Prepared Ordinary,11,0.21092081308235044
-Tea Prepared Ordinary,12,0.06963806311819365
+Tea Prepared Ordinary,11,0.2053558633118291
+Tea Prepared Ordinary,12,0.06906852298180333
 Telephone Call Charges,1,0.0
 Telephone Call Charges,2,0.0
 Telephone Call Charges,3,0.0
@@ -561,8 +561,8 @@ Toilet Soap LIFEBUOY 115 gm,7,0.2545800004097565
 Toilet Soap LIFEBUOY 115 gm,8,1.245801174899197
 Toilet Soap LIFEBUOY 115 gm,9,0.29739786048674777
 Toilet Soap LIFEBUOY 115 gm,10,0.14413249639860287
-Toilet Soap LIFEBUOY 115 gm,11,-0.15918924896343414
-Toilet Soap LIFEBUOY 115 gm,12,0.05462636241223562
+Toilet Soap LIFEBUOY 115 gm,11,-0.1193919367225756
+Toilet Soap LIFEBUOY 115 gm,12,0.043701089929788495
 Tomatoes,1,-8.73711642723868
 Tomatoes,2,-5.69309001215621
 Tomatoes,3,5.9858739838423825
@@ -573,8 +573,8 @@ Tomatoes,7,9.881224620123161
 Tomatoes,8,2.4446381903983627
 Tomatoes,9,0.8820363392867958
 Tomatoes,10,-3.578325047984707
-Tomatoes,11,5.833580811361758
-Tomatoes,12,-5.508452443308842
+Tomatoes,11,0.008224720192218093
+Tomatoes,12,-6.367199139161102
 Vegetable Ghee DALDA/HABIB 2.5 kg Tin,1,0.25053664178757984
 Vegetable Ghee DALDA/HABIB 2.5 kg Tin,2,-0.24503716594324043
 Vegetable Ghee DALDA/HABIB 2.5 kg Tin,3,-0.025325124752328954
@@ -585,8 +585,8 @@ Vegetable Ghee DALDA/HABIB 2.5 kg Tin,7,0.10499940736333536
 Vegetable Ghee DALDA/HABIB 2.5 kg Tin,8,0.03610357409524756
 Vegetable Ghee DALDA/HABIB 2.5 kg Tin,9,0.05434914620259246
 Vegetable Ghee DALDA/HABIB 2.5 kg Tin,10,0.2540293436751833
-Vegetable Ghee DALDA/HABIB 2.5 kg Tin,11,0.6127348610585158
-Vegetable Ghee DALDA/HABIB 2.5 kg Tin,12,0.9234975415346125
+Vegetable Ghee DALDA/HABIB 2.5 kg Tin,11,0.5576816299522596
+Vegetable Ghee DALDA/HABIB 2.5 kg Tin,12,0.8304022980543113
 Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,1,0.21188290026305626
 Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,2,-0.14455357548016634
 Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,3,-0.02051436636911763
@@ -597,8 +597,8 @@ Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,7,0.123108465258
 Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,8,0.05761772789149022
 Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,9,0.030777904713896742
 Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,10,0.3785762332143298
-Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,11,0.8114592156044549
-Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,12,0.45408579381243097
+Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,11,0.6927269077620608
+Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,12,0.4248210291589327
 Wheat Flour Bag,1,1.0089452256633535
 Wheat Flour Bag,2,-1.1012986007862269
 Wheat Flour Bag,3,-0.4348307710877908
@@ -609,5 +609,5 @@ Wheat Flour Bag,7,0.5692995931349731
 Wheat Flour Bag,8,2.812773206093633
 Wheat Flour Bag,9,1.4529663481702482
 Wheat Flour Bag,10,1.4825682833756575
-Wheat Flour Bag,11,-0.31662270199561443
-Wheat Flour Bag,12,0.09954224504482578
+Wheat Flour Bag,11,0.6644828343199756
+Wheat Flour Bag,12,0.19210140011489685
