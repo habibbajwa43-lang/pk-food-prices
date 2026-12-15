@@ -5,8 +5,10 @@ Inputs (both are used when present):
   1. data/raw/reports/*.xlsx
      "SPI Report (Excel)" files downloaded by hand (9 weeks, Jul–Sep 2026).
   2. data/raw/pbs_report_extract/  (payload.txt + meta.txt)
+  3. data/raw/pbs_report_extract_dec2026/new_reports_nov_dec_2026.csv  (5 later reports,
+     weeks ending 12-11-2026 to 10-12-2026, read in the browser the same way; see its README)
      The "Page 2" price table of all 52 SPI Report Excel files PBS lists in its
-     archive (weeks ending 23-10-2025 to 05-11-2026). See
+     archive on 12-11-2026 (weeks ending 23-10-2025 to 05-11-2026). See
      data/raw/pbs_report_extract/README.md for how it was made and checked.
 
 Output: data/clean/spi_national_weekly.csv
@@ -33,6 +35,7 @@ import pandas as pd
 
 RAW = Path("data/raw/reports")
 EXTRACT = Path("data/raw/pbs_report_extract")
+NEW = Path("data/raw/pbs_report_extract_dec2026/new_reports_nov_dec_2026.csv")   # 5 reports, 12-11 to 10-12-2026
 OUT = Path("data/clean/spi_national_weekly.csv")
 DATE = r"(\d{2}-\d{2}-\d{4})"
 ROLES = ["current", "previous", "year_ago"]
@@ -99,6 +102,8 @@ def main():
         parts.append(pd.concat([parse_report(f) for f in files], ignore_index=True))
     if (EXTRACT / "payload.txt").exists():
         parts.append(parse_extract(EXTRACT))
+    if NEW.exists():
+        parts.append(pd.read_csv(NEW, parse_dates=["week_ending"], dayfirst=True))
     raw = pd.concat(parts, ignore_index=True)
     raw["item"] = raw["item"].replace(ITEM_FIX)
 

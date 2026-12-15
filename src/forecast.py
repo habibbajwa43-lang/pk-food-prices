@@ -324,7 +324,7 @@ def main():
             abl.append(score(dd, ["h", "model"]).assign(scope=scope + " (Eid weeks only)", features=lab))
     abl = pd.concat(abl, ignore_index=True)
     abl.to_csv(OUT / "calendar_ablation.csv", index=False)
-    res.to_csv(OUT / "backtest_predictions.csv", index=False)
+    res.to_csv(OUT / "backtest_predictions.csv", index=False, float_format="%.6g")
 
     scopes = [res[res.item.isin(STAPLES)].assign(scope="8 staples"),
               res.assign(scope=f"all {res.item.nunique()} items")]

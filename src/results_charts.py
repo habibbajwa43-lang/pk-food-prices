@@ -48,13 +48,18 @@ for ax, item in zip(axes.flat, STAPLES):
     ax.grid(axis="y", color=GRID, lw=0.8)
     ax.tick_params(axis="x", labelrotation=45, labelsize=8)
     ax.set_ylabel(f"Rs per {s.unit.iloc[0]}", fontsize=8)
-fig.suptitle("In two years potatoes halved, wheat flour rose 60%, and tomato prices spiked three times",
+def _chg(it):
+    v = nat[nat.item == it].sort_values("week_ending").price_avg
+    return (v.iloc[-1] / v.iloc[0] - 1) * 100
+fig.suptitle(f"In two years potatoes fell {abs(_chg('Potatoes')):.0f}%, wheat flour rose {_chg('Wheat Flour Bag'):.0f}%, "
+             "and tomato prices spiked three times",
              fontsize=14, color=INK, x=0.01, ha="left")
 fig.tight_layout(rect=(0, 0.03, 1, 0.95))
 finish(fig, "results_1_staples_history.png",
-       f"Weekly national average prices, 24 Oct 2024 to 5 Nov 2026. {SRC}")
+       f"Weekly national average prices, {nat.week_ending.min():%d %b %Y} to {nat.week_ending.max():%d %b %Y}. {SRC}")
 
 # 2. Error vs the naive baseline, by horizon
+NT = pd.read_csv(OUT / "backtest_predictions.csv", usecols=["h", "origin_week"]).query("h == 1").origin_week.nunique()
 s = pd.read_csv(OUT / "metrics_summary.csv")
 s = s[s.scope == "8 staples"]
 order = ["arima", "linear_lags", "ets", "xgboost_lags"]
@@ -75,12 +80,14 @@ ax.set_ylim(-11, 31)
 ax.set_ylabel("Error (MAE) vs “same as last week”, %\n(below 0 = better)")
 ax.legend(frameon=False, ncol=4, loc="upper right")
 ax.grid(axis="y", color=GRID, lw=0.8)
-ax.set_title("For staples, ARIMA beats “same as last week” at every horizon (4–7% lower error)",
+ar = s[s.model == "arima"]["MAE_vs_naive_%"]
+ax.set_title(f"For staples, ARIMA beats “same as last week” at every horizon "
+             f"({abs(ar.max()):.0f}–{abs(ar.min()):.0f}% lower error)",
              fontsize=13, color=INK, loc="left")
 sn = s[(s.model == "seasonal_naive") & (s.h == 1)]["MAE_vs_naive_%"].iloc[0]
 fig.tight_layout(rect=(0, 0.1, 1, 1))
 finish(fig, "results_2_error_by_horizon.png",
-       f"8 staples, rolling-origin backtest, 43 test weeks (Jan–Nov 2026). Most of the gain comes from wheat flour, the costliest staple.\nSeasonal naive not shown ({sn:+.0f}%).\n{SRC}")
+       f"8 staples, rolling-origin backtest, {NT} test weeks (Jan–Dec 2026). Most of the gain comes from wheat flour, the costliest staple.\nSeasonal naive not shown ({sn:+.0f}%).\n{SRC}")
 
 # 3. Predictability
 p = pd.read_csv(OUT / "item_predictability.csv").head(12).iloc[::-1]
@@ -92,7 +99,7 @@ ax.set_xlabel("Typical weekly price change (standard deviation, %)")
 ax.grid(axis="x", color=GRID, lw=0.8)
 ax.set_title("Tomato prices move about 22% in a typical week, more than twice any other item",
              fontsize=13, color=INK, loc="left")
-finish(fig, "results_3_predictability.png", f"12 most volatile of 51 SPI items, Oct 2024–Nov 2026. {SRC}")
+finish(fig, "results_3_predictability.png", f"12 most volatile of 51 SPI items, Oct 2024–Dec 2026. {SRC}")
 
 # 4. Range coverage
 c = pd.read_csv(OUT / "interval_coverage.csv")
@@ -113,5 +120,5 @@ ax.grid(axis="y", color=GRID, lw=0.8)
 ax.set_title("Naive and ARIMA ranges are close to honest; the regression models are over-confident",
              fontsize=13, color=INK, loc="left")
 fig.tight_layout(rect=(0, 0.06, 1, 1))
-finish(fig, "results_4_range_coverage.png", f"All 51 items, backtest Jan–Nov 2026. {SRC}")
+finish(fig, "results_4_range_coverage.png", f"All 51 items, backtest Jan–Dec 2026. {SRC}")
 print("saved results charts to", FIG)
