@@ -135,7 +135,7 @@
       <div><div class="stat-label">Next week, ${M[m].name}</div><div class="stat-val">${rs(f1[1])}</div>
         <div class="stat-sub">80% range ${rs(f1[2], 0)} to ${rs(f1[3], 0)}</div></div>
       <div><div class="stat-label">Over two years</div><div class="stat-val">${pct((now / first - 1) * 100, 0)}</div>
-        <div class="stat-sub">from ${rs(first)} in ${shortDate(D.meta.first)} ${D.meta.first.slice(0, 4)}</div></div>
+        <div class="stat-sub">from ${rs(first)} on ${fmtDate(D.meta.first)}</div></div>
       <div><div class="stat-label">Typical weekly move</div><div class="stat-val">±${vol.toFixed(1)}%</div>
         <div class="stat-sub">Best method here, 1 week ahead: ${best ? M[best[0]].long : "–"}</div></div>`;
     renderBacktest();
