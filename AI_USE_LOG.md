@@ -29,5 +29,11 @@ was missing: ETS and ARIMA (orders chosen by AIC on pre-2026 weeks), an Eid/Rama
 test, ACF chart and Ljung-Box residual check (`src/stationarity.py`), updated charts, the "Model checks"
 dashboard tab and an updated `reports/8_model_results.md`. Eid dates were taken from Pakistani news
 reports of the Ruet-e-Hilal announcements. All numbers are copied from the script outputs.
+
+**2026-12-16.** Used Claude to read the five newer SPI Reports (12-11 to 10-12-2026) through our own web
+browser and add them (`data/raw/pbs_report_extract_dec2026/`, checked by per-file sums and against prices
+we already had), re-run all models on 107 weeks, score the forecasts the dashboard showed on 05-11-2026
+against the real prices (`src/live_check.py`), and generate the results report from the outputs
+(`src/write_results_report.py`).
 [What we checked ourselves: write here, e.g. re-ran the pipeline, compared a few prices with the
 PBS Excel files on the website, opened every dashboard tab, read the results summary.]

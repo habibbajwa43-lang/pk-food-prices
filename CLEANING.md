@@ -38,10 +38,18 @@ With the full archive the gas item appears under three labels: "Gas Charges for 
 Of 3,060 item-weeks reported more than once, all agree to the paisa except Electricity Charges for Q1, week ending 20-11-2025: Rs 4.83 in one report and Rs 5.40 in the other. We keep the value from the report where that week is the "current" week, following the rule in entry 4. We did not average the two, because one of them is PBS's own figure for that week and the other is a later restatement; one cell is affected.
 
 **9. Six weeks end on a Wednesday; five two-week gaps (no change).**
-2025-06-04, 2025-08-13, 2025-12-24, 2026-02-04, 2026-03-11 and 2026-03-18 end on a Wednesday (96 of 102 end on a Thursday), likely around public holidays. Five times PBS published no report for a week (e.g. 2026-05-21 to 2026-06-04, around Eid ul-Adha), leaving 13–14 day gaps. We did not shift dates or fill the missing weeks with invented prices; the models treat "next week" as "next published week", so at most one week is skipped.
+2025-06-04, 2025-08-13, 2025-12-24, 2026-02-04, 2026-03-11 and 2026-03-18 end on a Wednesday (96 of 102 end on a Thursday; 101 of 107 after entry 11), likely around public holidays. Five times PBS published no report for a week (e.g. 2026-05-21 to 2026-06-04, around Eid ul-Adha), leaving 13–14 day gaps. We did not shift dates or fill the missing weeks with invented prices; the models treat "next week" as "next published week", so at most one week is skipped.
 
 **10. Assignment 1 charts pinned to their original weeks (no change to the charts).**
 `src/eda_charts.py` now filters to the 19 weeks used in Assignment 1, so the EDA v1 charts and their numbers (e.g. onions +162.8% year on year) are unchanged after the new data was added.
+
+**11. Five newer weeks added (16-12-2026).** PBS has published five more weekly reports (weeks ending
+12-11, 19-11, 26-11, 03-12 and 10-12-2026). They were read in the browser the same way as the archive
+(see `data/raw/pbs_report_extract_dec2026/README.md`) and added by `src/parse_reports.py`: 107 weeks,
+5,457 rows. Check: the 255 overlapping item-weeks (each report's "previous week" and "same week last
+year" columns versus prices we already had) all agree to the paisa. The forecasts the dashboard showed
+on 05-11-2026 were kept unchanged in `reports/model_outputs/archive/` before re-running the models, so
+they can be scored honestly against these weeks.
 
 ## Six-things check
 

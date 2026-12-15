@@ -19,7 +19,7 @@ import streamlit as st
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "reports" / "model_outputs"
-RETRIEVED = "12 November 2026"
+RETRIEVED = "16 December 2026"
 STAPLES = ["Onions", "Tomatoes", "Potatoes", "Sugar Refined", "Wheat Flour Bag",
            "Eggs Hen (Farm)", "Chicken Farm Broiler (Live)", "Pulse Masoor (Washed)"]
 NAME = {"naive": "Naive (same as last week)", "arima": "ARIMA", "ets": "ETS (exponential smoothing)",
@@ -47,6 +47,7 @@ def load():
         "pred": r("item_predictability.csv"), "season": r("seasonality.csv"),
         "adf": r("stationarity.csv"), "lb": r("residual_check.csv"),
         "abl": r("calendar_ablation.csv"), "orders": r("arima_orders.csv"),
+        "live": r("live_check.csv"), "live_d": r("live_check_detail.csv", parse_dates=["forecast_week"]),
     }
 
 
@@ -118,7 +119,7 @@ with t_over:
 1. **“Same as last week” is very hard to beat.** It is the baseline every method has to beat.
 2. **ARIMA beats it for the 8 staples at every horizon**: {abs(sst[('arima', 1)]):.1f}% lower error
    one week ahead and {abs(sst[('arima', 4)]):.1f}% four weeks ahead (lowest of all methods 1–3 weeks ahead).
-   Most of the rupee gain comes from wheat flour, the costliest staple; naive is still best for chicken, onions and tomatoes. Across all 51 items it is level one week ahead
+   Most of the rupee gain comes from wheat flour, the costliest staple; naive is still best for chicken, masoor and tomatoes. Across all 51 items it is level one week ahead
    ({sa[('arima', 1)]:+.1f}%) and {abs(sa[('arima', 4)]):.1f}% better four weeks ahead.
 3. **Linear regression also beats it for staples** ({sst[('linear_lags', 1)]:+.1f}% one week ahead, {sst[('linear_lags', 4)]:+.1f}% four weeks ahead),
    mostly thanks to wheat flour, but is worse across all items ({sa[('linear_lags', 1)]:+.1f}%). **ETS** is close to naive; **XGBoost** is worse; “same week last year” is far worse.
@@ -181,7 +182,8 @@ with t_fc:
 # ---------------- Evaluation ----------------
 with t_eval:
     st.subheader("How each model did on weeks it had never seen")
-    st.write("**Rolling-origin backtest.** For each of 43 test weeks (January–November 2026), the models "
+    st.write("**Rolling-origin backtest.** For each of "
+             f"{D['bt'][D['bt'].h == 1].origin_week.nunique()} test weeks (January–December 2026), the models "
              "were trained only on earlier weeks and then asked to forecast ahead. Nothing was shuffled.")
     hz = st.select_slider("Forecast horizon", options=[1, 2, 3, 4], value=1,
                           format_func=lambda x: f"{x} week{'s' if x > 1 else ''} ahead")
@@ -294,6 +296,32 @@ with t_chk:
 - **Inputs known in advance**: all features are past prices or calendar dates, so nothing from the future is used.
 """)
 
+    st.markdown("**5. After launch: were the forecasts from 5 November right?**")
+    lv = D["live"]
+    st.write("This dashboard first went live with forecasts made from the week ending 5 November 2026. "
+             "PBS has since published the four weeks they were for, so we can score them. Nothing was "
+             "refitted before this check. It is one forecast date only, so it is a small test.")
+    lt = lv[lv.scope == "8 staples"].copy()
+    lt["model"] = lt.model.map(NAME)
+    pv = lt.pivot_table(index="model", columns="target_week", values="MAE").round(1)
+    pv.columns = [f"{c} ({h} wk)" for c, h in zip(pv.columns, sorted(lt.h.unique()))]
+    st.dataframe(pv, width="stretch")
+    ld = D["live_d"][(D["live_d"].item == item) & (D["live_d"].model == model)].sort_values("h")
+    if not ld.empty:
+        st.dataframe(ld.assign(**{"Week": ld.forecast_week.dt.date, "Forecast (Rs)": ld.forecast.round(2),
+                                  "Actual (Rs)": ld.actual.round(2),
+                                  "80% range": ld.lo80.round(1).astype(str) + " – " + ld.hi80.round(1).astype(str),
+                                  "Inside range": ld.inside80.map({True: "yes", False: "no"})})
+                     [["Week", "Forecast (Rs)", "Actual (Rs)", "80% range", "Inside range"]],
+                     hide_index=True, width="stretch")
+    st.caption("MAE in rupees, 8 staples. One week ahead every method except XGBoost and seasonal naive beat naive. "
+               "XGBoost, the weakest model in the 48-week backtest, happened to do best 2–4 weeks ahead here, which "
+               "shows how noisy a single forecast date is; the backtest is the fairer test. "
+               "Three and four weeks ahead the errors were large: in November tomatoes fell by about half and "
+               "wheat flour rose about 11%, a shock no method saw coming, and the 80% ranges held only half of the "
+               "staple prices. This is the lecture's point: a range covers normal ups and downs, not shocks, so the "
+               "error must be watched after launch and the models refitted every week.")
+
 # ---------------- Insights ----------------
 with t_ins:
     c1, c2 = st.columns(2)
@@ -368,7 +396,7 @@ p and q chosen by AIC, both on the log price of each item. Pooled machine learni
 flag (XGBoost also sees the change versus a year ago). Models 5–6 predict the percentage change, so all 51
 items share one model. Eid and Ramadan flags were tested and left out because they did not help.
 
-**Validation.** Rolling-origin backtest, 43 test weeks (Jan–Nov 2026), horizons 1–4 weeks.
+**Validation.** Rolling-origin backtest, {D['bt'][D['bt'].h == 1].origin_week.nunique()} test weeks (Jan–Dec 2026), horizons 1–4 weeks.
 Rows are never shuffled; every input uses only earlier weeks.
 
 **Limitations.**

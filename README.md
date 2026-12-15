@@ -15,15 +15,16 @@ consumer-protection groups watching prices).
 Pakistan Bureau of Statistics (PBS), Weekly Sensitive Price Indicator (SPI):
 https://www.pbs.gov.pk/price-statistics/ (51 items, 50 markets, 17 cities).
 - **National prices:** all 52 SPI Report Excel files in PBS's archive (weeks ending
-  23-10-2025 to 05-11-2026) plus their "same week last year" column → **102 weeks,
-  24-10-2024 to 05-11-2026**. See `data/raw/pbs_report_extract/README.md` and `reports/ACQUISITION.md`.
+  23-10-2025 to 05-11-2026) plus their "same week last year" column, and 5 later reports
+  (12-11-2026 to 10-12-2026, `data/raw/pbs_report_extract_dec2026/`) → **107 weeks,
+  24-10-2024 to 10-12-2026**. See `data/raw/pbs_report_extract/README.md` and `reports/ACQUISITION.md`.
 - **City prices:** 6 weekly Annexure files (10-09-2026 to 15-10-2026).
 Raw files are kept unchanged in `data/raw/`.
 
 ## Results in one paragraph
-Six methods were compared on a rolling-origin backtest over 43 weeks of 2026: naive ("same as
+Six methods were compared on a rolling-origin backtest over 48 weeks of 2026: naive ("same as
 last week"), seasonal naive, ETS, ARIMA, linear regression and XGBoost. For the 8 staple foods,
-ARIMA had the lowest error, 4–7% below naive at 1–4 weeks ahead (most of the gain comes from
+ARIMA had the lowest error 1–3 weeks ahead, 4–6% below naive at 1–4 weeks ahead (most of the gain comes from
 wheat flour); across all 51 items it was level with naive one week ahead and slightly better
 2–4 weeks ahead. XGBoost and "same week last year" did worse. Naive and ARIMA gave close-to-honest
 80% price ranges; sudden >5% rises were mostly not predictable. Eid/Ramadan flags were tested and
@@ -46,6 +47,8 @@ python src/confounder_check.py
 python src/forecast.py           # 6 models, backtest, Eid test, ranges, alerts -> reports/model_outputs/ (~2 min)
 python src/results_charts.py     # results charts -> reports/figures/results_*.png
 python src/stationarity.py       # ADF, ACF and residual checks -> results_5 chart, stationarity.csv
+python src/live_check.py         # scores the forecasts saved on 05-11-2026 against the real later weeks
+python src/write_results_report.py   # writes reports/8_model_results.md from the outputs
 python -m pytest -q              # 7 sanity tests
 streamlit run app.py             # dashboard at http://localhost:8501
 ```
